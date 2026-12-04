@@ -2340,7 +2340,7 @@ $social .= "<a href='mailto:?subject=".preg_replace("/ /","%20","$title0&body=$u
 <div id='sticky-push'></div>
 </div>
 <div id='sticky-foot'> 	
-<div id='tail' role='contentinfo'><a href='/Publisher' title='Contact Nainoia, Inc'>The world's first Holy Bible untranslation!</a> (<a href='/Accessibility' title='Accessibility'>Accessibility</a>)</div>
+<div id='tail' role='contentinfo'><a href='/Publisher' title='Contact Nainoia, Inc'>The world's first Holy Bible untranslation!</a></div>
 </div>
 </div>
 <?
