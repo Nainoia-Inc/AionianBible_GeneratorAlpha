@@ -206,8 +206,8 @@ function AION_LOOP_PDF_POD($source, $destiny) {
 		'q_pdfjo'	=> FALSE,	// TRUE = do John PDFs
 		'q_epubc'	=> TRUE,	// TRUE = do ePub and covers
 		//'include'	=> "/Holy-Bible---.*(Sanskrit---Tamil-Script).*---Aionian-Edition\.noia$/",
-		//'include'	=> "/Holy-Bible---.*(Uyghur-Bible-Arabic|Arabic-Van-Dyck-Bible|Hebrew-Westminster-Leningrad).*---Aionian-Edition\.noia$/",
-		//'include'	=> "/Holy-Bible---.*(English---Aionian-Bible|Old-Persian-Version-Bible|Arabic-Van-Dyck-Bible).*---Aionian-Edition\.noia$/",
+		//'include'	=> "/Holy-Bible---.*(Aruamu).*---Aionian-Edition\.noia$/",
+		//'include'	=> "/Holy-Bible---.*(Aruamu-Bible|Aionian-Bible|New-Arabic-Bible|Spanish---Free-for-the-World).*---Aionian-Edition\.noia$/",
 		//'include'	=> "/Holy-Bible---Spanish---Free-for-the-World---Aionian-Edition\.noia$/",
 		'include'	=> "/---Aionian-Edition\.noia$/",
 		'database'	=> $database,
@@ -353,7 +353,6 @@ function AION_LOOP_PDF_POD_DOIT($args) {
 	if (!fwrite($fp, "<?xml version='1.0' encoding='utf-8'?>\n")) { AION_ECHO("ERROR! fwrite: $DATA"); }
 	$NAME = $args['database']['T_VERSIONS'][$bible]['NAME'];
 	$NAMEENGLISH = $args['database']['T_VERSIONS'][$bible]['NAMEENGLISH'];
-	$forprint['LANGCHAP'] = (1 == $args['database']['T_NUMBERS'][$bible][1] ? "English (USA)" : (empty($forprint['LANGSPEED']) ? "Other" : $forprint['LANGSPEED']));
 	if(strpos($NAME,'"')!==FALSE || strpos($NAMEENGLISH,'"')!==FALSE) { AION_ECHO("ERROR! bible name quote problem! $NAME $NAMEENGLISH"); }
 	if (!fwrite($fp, '<bible NAME="'.$NAME.'" NAMEENGLISH="'.$NAMEENGLISH.'">'."\n")) { AION_ECHO("ERROR! fwrite: $DATA"); }
 	$current_book = NULL;
@@ -361,7 +360,7 @@ function AION_LOOP_PDF_POD_DOIT($args) {
 	$closetag = 'oldtest';
 	$database = array();
 	AION_FILE_DATA_GET( $args['filepath'], 'T_BIBLE', $database, array('INDEX','BOOK','CHAPTER','VERSE'), FALSE );
-	AION_FILE_BIBLE_RESORT( $forprint, $database );
+	AION_FILE_BIBLE_RESORT( $versions, $database );
 	AION_GLOSSARY_REFERENCES_GET( $bible, $database, $args );
 	$forprint['GENESIS']	= 'Genesis 1-4';
 	$forprint['JOHN']		= 'John 1-21';
@@ -408,7 +407,7 @@ function AION_LOOP_PDF_POD_DOIT($args) {
 			$BOOKENGLISH = $args['database']['T_BOOKS']['ENGLISH'][$BOOKX];
 			$BOOK = $args['database']['T_BOOKS'][$bible][$BOOKX];
 			if($BOOK=='NULL') { AION_ECHO("ERROR! book name == NULL! $BOOK $BOOKENGLISH"); }
-			$LANGSPEED = ($BOOK == $BOOKENGLISH ? "English (USA)" : (empty($forprint['LANGSPEED']) ? "Other" : $forprint['LANGSPEED']));
+			$LANGSPEED = $versions['LANGUAGECODEISO'];
 			if(strpos($BOOK,'"')!==FALSE || strpos($BOOKENGLISH,'"')!==FALSE) { AION_ECHO("ERROR! book name quote problem! $BOOK $BOOKENGLISH"); }
 			$CHAPTER = $args['database']['T_NUMBERS'][$bible][(int)$verse['CHAPTER']];
 			$GoTwentyTwo = (empty($TwentyTwo[$verse['BOOK']]) ? "" : "GO");
@@ -464,8 +463,7 @@ function AION_LOOP_PDF_POD_DOIT($args) {
 	}
 	if (!fwrite($fp, "</chapter>\n</$closetag>\n</bible>\n")) { AION_ECHO("ERROR! fwrite: $DATA"); }
 	if(!fclose($fp)) { AION_ECHO("ERROR! fclose: $DATA"); }
-	$langspeed	= trim(!empty($forprint['LANGSPEED']) ? $forprint['LANGSPEED'] : "English (USA)" );
-	AION_GLOSSARY_REFERENCES_PUT( $bible, $database, $args, !empty($forprint['ISBNLU22']), $langspeed);
+	AION_GLOSSARY_REFERENCES_PUT( $bible, $database, $args, !empty($forprint['ISBNLU22']), $versions['LANGUAGECODEISO']);
 	AION_ECHO("SPEEDATA $bible: BIBLE CREATION SUCCESS! $DATA");
 
 	// Thai special attention
@@ -829,21 +827,21 @@ EOT;
 
 
 /*** LAYOUT POD */
-function foreignlink($search,$replace,$replaceplus,$font,$langforeign,$langenglish,$text,$langspeed,$rtl) {
+function foreignlink($search,$replace,$replaceplus,$font,$langforeign,$language,$text,$langspeed,$rtl) {
 // add link	to foreign translation
 $count = 0;
-if (empty($langforeign) || $langforeign=='English') {
+if (empty($langforeign) || $langforeign=='English' || $language=='English') {
 	$count = 1;
 }
-else if ($langforeign==$langenglish) {
+else if ($langforeign==$language) {
 	$text = preg_replace(
 		'/(<Fontface fontfamily=\'FF-Pref\'><U><Value>AionianBible\.or)/',
 		"<Fontface fontfamily='FF-Pref'><Value>$langforeign at </Value></Fontface>$1",
 		$text,-1,$count);
 }
 else if ($rtl=="TRUE") {
-	$text = preg_replace('/^(<Paragraph )/',"$1 bidi='yes' direction='ltr' ",$text,-1,$count);
-	if ($count!=1) { AION_ECHO("ERROR! Problem editing RTL header link: $langenglish $search count=$count"); }
+	$text = preg_replace('/(<Paragraph )/',"$1 bidi='yes' direction='ltr' ",$text,1,$count);
+	if ($count!=1) { AION_ECHO("ERROR! Problem editing RTL header link: $language $search count=$count"); }
 	$count = 0;
 	$text = preg_replace(
 		'/(<Fontface fontfamily=\'FF-Pref\'><U><Value>AionianBible\.or)/',
@@ -856,7 +854,7 @@ else {
 		"<Span $langspeed><Fontface fontfamily='FF-Pre2'><Value>$langforeign</Value></Fontface></Span><Fontface fontfamily='FF-Pref'><Value> at </Value></Fontface>$1",
 		$text,-1,$count);
 }
-if ($count!=1) { AION_ECHO("ERROR! Problem editing header link: $langenglish $search count=$count"); }
+if ($count!=1) { AION_ECHO("ERROR! Problem editing header link: $language $search count=$count"); }
 // swap english page title with foreign
 $count = 0;
 if (empty($replace) || (empty($replaceplus) && $search==$replace)) {
@@ -871,7 +869,7 @@ else if ($font=='FOREIGN') {
 else {
 	$text = preg_replace("#<Value>$search</Value><Br />#","<Span $langspeed><Value>$replace$replaceplus</Value></Span><Br />",$text,1,$count);
 }
-if ($count!=1) { AION_ECHO("ERROR! Problem editing header:  $langenglish $search count=$count"); }
+if ($count!=1) { AION_ECHO("ERROR! Problem editing header:  $language $search count=$count"); }
 return $text;
 }
 function hyperlink(&$text, $notedlink="") {
@@ -915,13 +913,14 @@ function hyperlink(&$text, $notedlink="") {
 function AION_LOOP_PDF_POD_LAYOUT_BODY($versions,$forprint,$default,$newtonly,$format,$numarialfont,$outpdf) {
 global $speedata_version;
 // settings	
+$langforeign= (!empty($versions['LANGUAGE'])		? trim($versions['LANGUAGE'])			: 'English'		);
+$language	= trim(!empty($versions['LANGUAGEENGLISH'])	? $versions['LANGUAGEENGLISH']		: 'English'		);
+$langiso	= (!empty($versions['LANGUAGECODEISO'])	? trim($versions['LANGUAGECODEISO'])	: 'en-US'		);
+$langspeed	= "language='$langiso'";
+
+$bible		= $forprint['BIBLE'];
 $bcopyright	= (empty($versions['ABCOPYRIGHT'])		? ("Creative Commons Attribution 4.0 International, 2018-".date("Y")) : $versions['ABCOPYRIGHT']);
-$langforeign= (!empty($versions['LANGUAGE'])		? trim($versions['LANGUAGE']): NULL						);
-$langenglish= (!empty($versions['LANGUAGEENGLISH'])	? trim($versions['LANGUAGEENGLISH']): NULL				);
 $country	= (!empty($versions['COUNTRY'])			? trim($versions['COUNTRY']): NULL						);
-$language	= trim(!empty($forprint['LANGUAGE'])	? $forprint['LANGUAGE']		: $default['LANGUAGE']		);
-$langspeed	= trim(!empty($forprint['LANGSPEED'])	? "language='".$forprint['LANGSPEED']."'"	: ""		);
-$langchap	= trim(!empty($forprint['LANGCHAP'])	? "language='".$forprint['LANGCHAP']."'"	: ""		);
 $yesnew		= trim(!empty($forprint['YESNEW'])		? $forprint['YESNEW']		: $default['YESNEW']		);
 $rtl		= trim(!empty($forprint['RTL'])			? $forprint['RTL']			: $default['RTL']			);
 $column1	= trim(!empty($forprint['COLUMN1'])		? $forprint['COLUMN1']		: ''						);
@@ -1066,8 +1065,8 @@ $rom1_1		= trim(!empty($forprint['ROM1_1'])		? $forprint['ROM1_1']		: $default['
 $mat28_19	= trim(!empty($forprint['MAT28_19'])	? $forprint['MAT28_19']		: $default['MAT28_19']		);
 // references
 if ($language=="Hebrew") {
-	$front = "</Value><Span language='English (USA)'><Fontface fontfamily='FF-Pixt'><Value> ( </Value></Fontface></Span><Value>";
-	$back   = "</Value><Span language='English (USA)'><Fontface fontfamily='FF-Pixt'><Value> ) </Value></Fontface></Span><Value>";
+	$front = "</Value><Span language='en-US'><Fontface fontfamily='FF-Pixt'><Value> ( </Value></Fontface></Span><Value>";
+	$back   = "</Value><Span language='en-US'><Fontface fontfamily='FF-Pixt'><Value> ) </Value></Fontface></Span><Value>";
 	$joh3_16_b	= $front.trim($forprint['JOH3_16_B'])	.$back;
 	$gen3_24_b	= $front.trim($forprint['GEN3_24_B'])	.$back;
 	$luk23_34_b	= $front.trim($forprint['LUK23_34_B'])	.$back;
@@ -1092,45 +1091,44 @@ else {
 }
 // cover words
 $w_worl	=
-	($w_font=='FOREIGN' && !empty($w_worl)
+	($w_font=='FOREIGN' && !empty($w_worl) && $w_worl != $default['W_WORL']
 	? "<Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_worl</Value></Fontface></Span>"
-	: (!empty($w_worl)
+	: (!empty($w_worl) && $w_worl != $default['W_WORL']
 	? "<Span $langspeed><Value>$w_worl</Value></Span>"
-	: "<Span language='English (USA)'><Value>The world’s first Holy Bible untranslation</Value></Span>"));
+	: "<Value>The World’s First Holy Bible Untranslation</Value>"));
 $w_free	=
-	($w_font=='FOREIGN' && !empty($w_free)
+	($w_font=='FOREIGN' && !empty($w_free) && $w_free != $default['W_FREE']
 	? "<Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_free</Value></Fontface></Span>"
-	: (!empty($w_free)
+	: (!empty($w_free) && $w_free != $default['W_FREE']
 	? "<Span $langspeed><Value>$w_free</Value></Span>"
-	: "<Span language='English (USA)'><Value>100% free to copy and print</Value></Span>"));
-$w_akaEng = FALSE;
+	: "<Value>100% Free to Copy and Print</Value>"));
 $w_aka	=
-	($w_font=='FOREIGN' && !empty($w_aka)
+	($w_font=='FOREIGN' && !empty($w_aka) && $w_aka != $default['W_AKA']
 	? "<Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_aka</Value></Fontface></Span>"
-	: (!empty($w_aka)
+	: (!empty($w_aka) && $w_aka != $default['W_AKA']
 	? "<Span $langspeed><Value>$w_aka</Value></Span>"
-	: ($w_akaEng="<Span language='English (USA)'><Value>also known as</Value></Span>")));	
+	: "<Value>Also Known As</Value>"));
 $w_purp	=
 	($w_purp=="SKIP"
 	? ""
-	: ($rtl=='TRUE' && !empty($w_purp)
-	? "<Span language='English (USA)'><Value> \" </Value></Span><Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_purp</Value></Fontface></Span><Span language='English (USA)'><Value> \" </Value></Span>"
-	: ($w_font=='FOREIGN' && !empty($w_purp)
-	? "<Span language='English (USA)'><Value> “ </Value></Span><Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_purp</Value></Fontface></Span><Span language='English (USA)'><Value> ”</Value></Span>"
-	: (!empty($w_purp)
-	? "<Span language='English (USA)'><Value> “ </Value></Span><Span $langspeed><Value>$w_purp</Value></Span><Span language='English (USA)'><Value> ”</Value></Span>"
-	: "<Span language='English (USA)'><Value> “ The Purple Bible ”</Value></Span>"))));
+	: ($rtl=='TRUE' && !empty($w_purp) && $w_purp != $default['W_PURP']
+	? "<Value> \" </Value><Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_purp</Value></Fontface></Span><Value> \" </Value>"
+	: ($w_font=='FOREIGN' && !empty($w_purp) && $w_purp != $default['W_PURP']
+	? "<Value> “ </Value><Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_purp</Value></Fontface></Span><Value> ”</Value>"
+	: (!empty($w_purp) && $w_purp != $default['W_PURP']
+	? "<Span $langspeed><Value> “ $w_purp ”</Value></Span>"
+	: "<Value> “ The Purple Bible ”</Value>"))));
 $w_akapurp = (empty($w_purp) ? $w_aka : "$w_aka".($w_budge ? "<Br />" : "<Value> </Value>")."$w_purp");
 // arial font for numbers, percents, hyphen, space
-if ($w_font=='FOREIGN' && (!($w_free=preg_replace("/([\-0-9:% ]{3,})/","</Value><Span language='English (USA)'><Fontface fontfamily='FF-Btex'><Value> $1 </Value></Fontface></Span><Value>",$w_free,-1,$count)) || $count>1)) { AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
+if ($w_font=='FOREIGN' && (!($w_free=preg_replace("/([\-0-9:% ]{3,})/","</Value><Fontface fontfamily='FF-Btex'><Value> $1 </Value></Fontface><Value>",$w_free,-1,$count)) || $count>1)) { AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
 // fix the preface and other headers
-$history	= foreignlink($default['W_HIST'],	$w_hist,	"",		$w_font,	$langforeign,	$langenglish,	$history,	$langspeed, $rtl);
-$pref		= foreignlink($default['W_PREF'],	$w_pref,	"",		$w_font,	$langforeign,	$langenglish,	$pref,		$langspeed, $rtl);
-$read		= foreignlink($default['W_READ'],	$w_read,	"",		$w_font,	$langforeign,	$langenglish,	$read,		$langspeed, $rtl);
-$glos1		= foreignlink($default['W_GLOS'],	$w_glos,	"",		$w_font,	$langforeign,	$langenglish,	$glos1,		$langspeed, $rtl);
-$glos3		= foreignlink($default['W_GLOS'],	$w_glos,	" +",	$w_font,	"",				$langenglish,	$glos3,		$langspeed, $rtl);
-$loff		= foreignlink($default['W_DESTINY'],$w_dest,	"",		$w_font,	$langforeign,	$langenglish,	$loff,		$langspeed, $rtl);
-$verses		= foreignlink($default['W_VERSES'],	$w_verses,	"",		$w_font,	$langforeign,	$langenglish,	$verses,	$langspeed, $rtl);
+$history	= foreignlink($default['W_HIST'],	$w_hist,	"",		$w_font,	$langforeign,	$language,	$history,	$langspeed, $rtl);
+$pref		= foreignlink($default['W_PREF'],	$w_pref,	"",		$w_font,	$langforeign,	$language,	$pref,		$langspeed, $rtl);
+$read		= foreignlink($default['W_READ'],	$w_read,	"",		$w_font,	$langforeign,	$language,	$read,		$langspeed, $rtl);
+$glos1		= foreignlink($default['W_GLOS'],	$w_glos,	"",		$w_font,	$langforeign,	$language,	$glos1,		$langspeed, $rtl);
+$glos3		= foreignlink($default['W_GLOS'],	$w_glos,	" +",	$w_font,	"",				$language,	$glos3,		$langspeed, $rtl);
+$loff		= foreignlink($default['W_DESTINY'],$w_dest,	"",		$w_font,	$langforeign,	$language,	$loff,		$langspeed, $rtl);
+$verses		= foreignlink($default['W_VERSES'],	$w_verses,	"",		$w_font,	$langforeign,	$language,	$verses,	$langspeed, $rtl);
 // add the PDF hyperlinks
 $bibleurl = preg_replace("/Holy-Bible---/","",$versions['BIBLE']);
 $link_tor = "<Value>TOR Anonymously and </Value>";
@@ -1156,142 +1154,133 @@ if (($format=="READ" || $format=="STUDY")) {
 if (!($glos3=preg_replace("#<Value>/Bibles/English---Aionian-Bible/Noted#","<Value>/Bibles/$bibleurl/Noted",$glos3,-1,$count)) || $count!=1) { AION_ECHO("ERROR! $bible: Glossary + preg_replace()"); }
 // old and new testament fonts
 $w_old2 =
-	(!empty($w_old) && $w_font=='FOREIGN'
-	? "<Span $langspeed><Fontface fontfamily='FF-TocF'><Value>$w_old</Value></Fontface></Span>"
-	: (!empty($w_old)
-	? "<Span $langspeed><Fontface fontfamily='FF-TocF'><Value>$w_old</Value></Fontface></Span>"
-	: "<Span language='English (USA)'><Fontface fontfamily='FF-Toc2'><Value>OLD TESTAMENT</Value></Fontface></Span>"));
+	(!empty($w_old) && $w_old != $default['W_OLD']
+	? "<Fontface fontfamily='FF-TocF'><Value>$w_old</Value></Fontface>"
+	: "<Span language='en-US'><Fontface fontfamily='FF-TocF'><Value>{$default['W_OLD']}</Value></Fontface></Span>");
 $w_old =
-	(!empty($w_old) && $w_font=='FOREIGN'
-	? "<Span $langspeed><Fontface fontfamily='FF-HeaF'><Value>$w_old</Value></Fontface></Span>"
-	: (!empty($w_old)
-	? "<Span $langspeed><Fontface fontfamily='FF-HeaF'><Value>$w_old</Value></Fontface></Span>"
-	: "<Span language='English (USA)'><Fontface fontfamily='FF-Head'><Value>OLD TESTAMENT</Value></Fontface></Span>"));
+	(!empty($w_old) && $w_old != $default['W_OLD']
+	? "<Fontface fontfamily='FF-HeaF'><Value>$w_old</Value></Fontface>"
+	: "<Span language='en-US'><Fontface fontfamily='FF-HeaF'><Value>{$default['W_OLD']}</Value></Fontface></Span>");
 $w_new2 =
-	(!empty($w_new) && $w_font=='FOREIGN'
-	? "<Span $langspeed><Fontface fontfamily='FF-TocF'><Value>$w_new</Value></Fontface></Span>"
-	: (!empty($w_new)
-	? "<Span $langspeed><Fontface fontfamily='FF-TocF'><Value>$w_new</Value></Fontface></Span>"
-	: "<Span language='English (USA)'><Fontface fontfamily='FF-Toc2'><Value>NEW TESTAMENT</Value></Fontface></Span>"));
+	(!empty($w_new) && $w_new != $default['W_NEW']
+	? "<Fontface fontfamily='FF-TocF'><Value>$w_new</Value></Fontface>"
+	: "<Span language='en-US'><Fontface fontfamily='FF-TocF'><Value>{$default['W_NEW']}</Value></Fontface></Span>");
 $w_new =
-	(!empty($w_new) && $w_font=='FOREIGN'
-	? "<Span $langspeed><Fontface fontfamily='FF-HeaF'><Value>$w_new</Value></Fontface></Span>"
-	: (!empty($w_new)
-	? "<Span $langspeed><Fontface fontfamily='FF-HeaF'><Value>$w_new</Value></Fontface></Span>"
-	: "<Span language='English (USA)'><Fontface fontfamily='FF-Head'><Value>NEW TESTAMENT</Value></Fontface></Span>"));
+	(!empty($w_new) && $w_new != $default['W_NEW']
+	? "<Fontface fontfamily='FF-HeaF'><Value>$w_new</Value></Fontface>"
+	: "<Span language='en-US'><Fontface fontfamily='FF-HeaF'><Value>{$default['W_NEW']}</Value></Fontface></Span>");
 $w_toc =
-	(!empty($w_toc) && $w_font=='FOREIGN'
-	? "<Span $langspeed><Fontface fontfamily='FF-HeaF'><Value>$w_toc</Value></Fontface></Span>"
-	: (!empty($w_toc)
-	? "<Span $langspeed><Fontface fontfamily='FF-HeaF'><Value>$w_toc</Value></Fontface></Span>"
-	: "<Span language='English (USA)'><Fontface fontfamily='FF-Head'><Value>Table of Contents</Value></Fontface></Span>"));
-// toc appendix
-if ($format=='PODJO') {
-if ($w_apdx == $default['W_APDX']) {
-	$w_app = "<Span language='English (USA)'><Value>$w_pref</Value><Br /><Value>Genesis 1-4</Value><Br /><Value>John 1-21</Value><Br /><Value>Revelation 19-22</Value><Br /><Value>$w_verses</Value><Br /><Value>$w_read</Value><Br /><Value>$w_glos</Value><Br /><Value>$w_map</Value><Br /><Value>$w_hist</Value><Br /><Value>$w_dest</Value><Br /><Value>$w_ilus, Doré</Value></Span>";
+	(!empty($w_toc) && $w_toc != $default['W_TOC']
+	? "<Fontface fontfamily='FF-HeaF'><Value>$w_toc</Value></Fontface>"
+	: "<Span language='en-US'><Fontface fontfamily='FF-HeaF'><Value>{$default['W_TOC']}</Value></Fontface></Span>");
+// toc appendix, john intro
+if ($format=='PODJO') { // JOHN TOC default language is English
+	$w_apdx	 	= ($w_apdx	== $default['W_APDX']	? "<Value>{$w_apdx}</Value>"	: "<Span {$langspeed}><B><Value>{$w_apdx}</Value></B></Span>");
+	$w_pref		= ($w_pref	== $default['W_PREF']	? "<Value>{$w_pref}</Value>"	: "<Span {$langspeed}><Value>{$w_pref}</Value></Span>");
+	$w_verses	= ($w_verses== $default['W_VERSES']	? "<Value>{$w_verses}</Value>"	: "<Span {$langspeed}><Value>{$w_verses}</Value></Span>");
+	$w_read		= ($w_read	== $default['W_READ']	? "<Value>{$w_read}</Value>"	: "<Span {$langspeed}><Value>{$w_read}</Value></Span>");
+	$w_glos		= ($w_glos	== $default['W_GLOS']	? "<Value>{$w_glos}</Value>"	: "<Span {$langspeed}><Value>{$w_glos}</Value></Span>");
+	$w_map		= ($w_map	== $default['W_MAP']	? "<Value>{$w_map}</Value>"		: "<Span {$langspeed}><Value>{$w_map}</Value></Span>");
+	$w_hist		= ($w_hist	== $default['W_HIST']	? "<Value>{$w_hist}</Value>"	: "<Span {$langspeed}><Value>{$w_hist}</Value></Span>");
+	$w_dest		= ($w_dest	== $default['W_DESTINY']? "<Value>{$w_dest}</Value>"	: "<Span {$langspeed}><Value>{$w_dest}</Value></Span>");
+	$w_ilus		= ($w_ilus	== $default['W_ILUS']	? "<Value>{$w_ilus}</Value>"	: "<Span {$langspeed}><Value>{$w_ilus}</Value></Span>");
+	if ($rtl=="TRUE" || $w_font=='FOREIGN') { $w_app = "<Fontface fontfamily='FF-TocF'>{$w_pref}<Br /><Value>{$forprint['GENESIS']} 1-4</Value><Br /><Value>{$forprint['JOHN']} 1-21</Value><Br /><Value>{$forprint['REVELATION']} 19-22</Value><Br />{$w_verses}<Br />{$w_read}<Br />{$w_glos}<Br />{$w_map}<Br />{$w_dest}<Br />{$w_ilus}</Fontface>"; }
+	else { $w_app = "{$w_pref}<Br /><Value>{$forprint['GENESIS']} 1-4</Value><Br /><Value>{$forprint['JOHN']} 1-21</Value><Br /><Value>{$forprint['REVELATION']} 19-22</Value><Br />{$w_verses}<Br />{$w_read}<Br />{$w_glos}<Br />{$w_map}<Br />{$w_dest}<Br />{$w_ilus}"; }
+	if ($rtl=="TRUE") {	$w_app = $w_app . "<Span language='fr'><Value>&#xa0;Doré&#xa0;</Value></Span>"; }
+	else {				$w_app = $w_app . "<Span language='fr'><Value>, Doré</Value></Span>"; }
 }
-else if ($rtl=="TRUE") {
-	$w_app = "<Span $langspeed><Fontface fontfamily='FF-TocF'><Value>$w_pref</Value><Br /><Value>{$forprint['GENESIS']} 1-4</Value><Br /><Value>{$forprint['JOHN']} 1-21</Value><Br /><Value>{$forprint['REVELATION']} 19-22</Value><Br /><Value>$w_verses</Value><Br /><Value>$w_read</Value><Br /><Value>$w_glos</Value><Br /><Value>$w_map</Value><Br /><Value>$w_dest</Value><Br /><Value>$w_ilus</Value></Fontface></Span><Span language='English (USA)'><Value>&#xa0;Doré&#xa0;</Value></Span>";
-}
-else if ($w_font=='FOREIGN') {
-	$w_app = "<Span $langspeed><Fontface fontfamily='FF-TocF'><Value>$w_pref</Value><Br /><Value>{$forprint['GENESIS']} 1-4</Value><Br /><Value>{$forprint['JOHN']} 1-21</Value><Br /><Value>{$forprint['REVELATION']} 19-22</Value><Br /><Value>$w_verses</Value><Br /><Value>$w_read</Value><Br /><Value>$w_glos</Value><Br /><Value>$w_map</Value><Br /><Value>$w_dest</Value><Br /><Value>$w_ilus</Value></Fontface></Span><Span language='English (USA)'><Value>, Doré</Value></Span>";
-}
-else {
-	$w_app = "<Span $langspeed><Value>$w_pref</Value><Br /><Value>{$forprint['GENESIS']} 1-4</Value><Br /><Value>{$forprint['JOHN']} 1-21</Value><Br /><Value>{$forprint['REVELATION']} 19-22</Value><Br /><Value>$w_verses</Value><Br /><Value>$w_read</Value><Br /><Value>$w_glos</Value><Br /><Value>$w_map</Value><Br /><Value>$w_dest</Value><Br /><Value>$w_ilus</Value></Span><Span language='English (USA)'><Value>, Doré</Value></Span>";
-}
-}
-else {
-if ($w_apdx == $default['W_APDX']) {
-	$w_app = "<Span language='English (USA)'><B><Value>$w_apdx</Value></B><Br /><Value>$w_read</Value><Br /><Value>$w_glos</Value><Br /><Value>$w_map</Value><Br /><Value>$w_dest</Value><Br /><Value>$w_ilus, Doré</Value></Span>";
-}
-else if ($rtl=="TRUE") {
-	$w_app = "<Span $langspeed><Fontface fontfamily='FF-TocF'><B><Value>$w_apdx</Value></B><Br /><Value>$w_read</Value><Br /><Value>$w_glos</Value><Br /><Value>$w_map</Value><Br /><Value>$w_dest</Value><Br /><Value>$w_ilus</Value></Fontface></Span><Span language='English (USA)'><Value>&#xa0;Doré&#xa0;</Value></Span>";
-}
-else if ($w_font=='FOREIGN') {
-	$w_app = "<Span $langspeed><Fontface fontfamily='FF-TocF'><B><Value>$w_apdx</Value></B><Br /><Value>$w_read</Value><Br /><Value>$w_glos</Value><Br /><Value>$w_map</Value><Br /><Value>$w_dest</Value><Br /><Value>$w_ilus</Value></Fontface></Span><Span language='English (USA)'><Value>, Doré</Value></Span>";
-}
-else {
-	$w_app = "<Span $langspeed><B><Value>$w_apdx</Value></B><Br /><Value>$w_read</Value><Br /><Value>$w_glos</Value><Br /><Value>$w_map</Value><Br /><Value>$w_dest</Value><Br /><Value>$w_ilus</Value></Span><Span language='English (USA)'><Value>, Doré</Value></Span>";
-}
+else { // TOC default language is Bible language
+	$w_apdx	 	= ($w_apdx	!= $default['W_APDX']	? "<B><Value>{$w_apdx}</Value></B>"	: "<Span language='en-US'><B><Value>{$w_apdx}</Value></B></Span>");
+	$w_pref		= ($w_pref	!= $default['W_PREF']	? "<Value>{$w_pref}</Value>"		: "<Span language='en-US'><Value>{$w_pref}</Value></Span>");
+	$w_verses	= ($w_verses!= $default['W_VERSES']	? "<Value>{$w_verses}</Value>"		: "<Span language='en-US'><Value>{$w_verses}</Value></Span>");
+	$w_read		= ($w_read	!= $default['W_READ']	? "<Value>{$w_read}</Value>"		: "<Span language='en-US'><Value>{$w_read}</Value></Span>");
+	$w_glos		= ($w_glos	!= $default['W_GLOS']	? "<Value>{$w_glos}</Value>"		: "<Span language='en-US'><Value>{$w_glos}</Value></Span>");
+	$w_map		= ($w_map	!= $default['W_MAP']	? "<Value>{$w_map}</Value>"			: "<Span language='en-US'><Value>{$w_map}</Value></Span>");
+	$w_hist		= ($w_hist	!= $default['W_HIST']	? "<Value>{$w_hist}</Value>"		: "<Span language='en-US'><Value>{$w_hist}</Value></Span>");
+	$w_dest		= ($w_dest	!= $default['W_DESTINY']? "<Value>{$w_dest}</Value>"		: "<Span language='en-US'><Value>{$w_dest}</Value></Span>");
+	$w_ilus		= ($w_ilus	!= $default['W_ILUS']	? "<Value>{$w_ilus}</Value>"		: "<Span language='en-US'><Value>{$w_ilus}</Value></Span>");
+	if ($rtl=="TRUE" || $w_font=='FOREIGN') { $w_app = "<Fontface fontfamily='FF-TocF'>$w_apdx<Br />{$w_read}<Br />{$w_glos}<Br />{$w_map}<Br />{$w_dest}<Br />{$w_ilus}</Fontface>"; }
+	else { $w_app = "$w_apdx<Br />{$w_read}<Br />{$w_glos}<Br />{$w_map}<Br />{$w_dest}<Br />{$w_ilus}"; }
+	if ($rtl=="TRUE") {	$w_app = $w_app . "<Span language='fr'><Value>&#xa0;Doré&#xa0;</Value></Span>"; }
+	else {				$w_app = $w_app . "<Span language='fr'><Value>, Doré</Value></Span>"; }
 }
 // fix pix verses
 $gen3_24 =
 	($v_font=='FOREIGN' && !empty($gen3_24)
-	? "<Paragraph $langspeed textformat='center' fontfamily='FF-PixF' $bidi_center><I><Value>$gen3_24</Value></I><Br /><Value>$gen3_24_b</Value></Paragraph>"
-	: (!empty($gen3_24) && $language
-	? "<Paragraph $langspeed textformat='center' fontfamily='FF-Pixt' $bidi_center><I><Value>$gen3_24</Value></I><Br /><Value>$gen3_24_b</Value></Paragraph>"
+	? "<Paragraph textformat='center' fontfamily='FF-PixF' $bidi_center><I><Value>$gen3_24</Value></I><Br /><Value>$gen3_24_b</Value></Paragraph>"
+	: (!empty($gen3_24) && $language != 'English'
+	? "<Paragraph textformat='center' fontfamily='FF-Pixt' $bidi_center><I><Value>$gen3_24</Value></I><Br /><Value>$gen3_24_b</Value></Paragraph>"
 	: (!empty($gen3_24)
-	? "<Paragraph language='English (USA)' textformat='center' fontfamily='FF-Pixx'><B><Value>Adam and Eve Driven Out of the Garden of Eden</Value></B></Paragraph><Paragraph textformat='center' fontfamily='FF-Pixt'><I><Value>$gen3_24</Value></I><Br /><Value>$gen3_24_b</Value></Paragraph>"
-	: "<Paragraph language='English (USA)' textformat='center' fontfamily='FF-Pixx'><B><Value>Adam and Eve Driven Out of the Garden of Eden</Value></B></Paragraph><Paragraph textformat='center' fontfamily='FF-Pixt'><I><Value>“So he drove out the man; and he placed cherubim at the east of the garden of Eden,</Value><Br /><Value>and a flaming sword which turned every way, to guard the way to the tree of life.”</Value></I><Br /><Value>Genesis 3:24</Value></Paragraph>")));
+	? "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pixx'><B><Value>Adam and Eve Driven Out of the Garden of Eden</Value></B></Paragraph><Paragraph textformat='center' fontfamily='FF-Pixt'><I><Value>$gen3_24</Value></I><Br /><Value>$gen3_24_b</Value></Paragraph>"
+	: "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pixx'><B><Value>Adam and Eve Driven Out of the Garden of Eden</Value></B></Paragraph><Paragraph language='en-US' textformat='center' fontfamily='FF-Pixt'><I><Value>“So he drove out the man; and he placed cherubim at the east of the garden of Eden,</Value><Br /><Value>and a flaming sword which turned every way, to guard the way to the tree of life.”</Value></I><Br /><Value>Genesis 3:24</Value></Paragraph>")));
 
 $luk23_34 = 
 	($v_font=='FOREIGN' && !empty($luk23_34)
-	? "<Paragraph $langspeed textformat='center' fontfamily='FF-PixF' $bidi_center><I><Value>$luk23_34</Value></I><Br /><Value>$luk23_34_b</Value></Paragraph>"
-	: (!empty($luk23_34) && $language
-	? "<Paragraph $langspeed textformat='center' fontfamily='FF-Pixt' $bidi_center><I><Value>$luk23_34</Value></I><Br /><Value>$luk23_34_b</Value></Paragraph>"
+	? "<Paragraph textformat='center' fontfamily='FF-PixF' $bidi_center><I><Value>$luk23_34</Value></I><Br /><Value>$luk23_34_b</Value></Paragraph>"
+	: (!empty($luk23_34) && $language != 'English'
+	? "<Paragraph textformat='center' fontfamily='FF-Pixt' $bidi_center><I><Value>$luk23_34</Value></I><Br /><Value>$luk23_34_b</Value></Paragraph>"
 	: (!empty($luk23_34)
-	? "<Paragraph language='English (USA)' textformat='center' fontfamily='FF-Pixx'><B><Value>The Crucifixion</Value></B></Paragraph><Paragraph textformat='center' fontfamily='FF-Pixt'><I><Value>$luk23_34</Value></I><Br /><Value>$luk23_34_b</Value></Paragraph>"
-	: "<Paragraph language='English (USA)' textformat='center' fontfamily='FF-Pixx'><B><Value>The Crucifixion</Value></B></Paragraph><Paragraph textformat='center' fontfamily='FF-Pixt'><I><Value>“Jesus said, ‘Father, forgive them, for they don’t know what they are doing.’</Value><Br /><Value>Dividing his garments among them, they cast lots.”</Value></I><Br /><Value>Luke 23:34</Value></Paragraph>")));
+	? "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pixx'><B><Value>The Crucifixion</Value></B></Paragraph><Paragraph textformat='center' fontfamily='FF-Pixt'><I><Value>$luk23_34</Value></I><Br /><Value>$luk23_34_b</Value></Paragraph>"
+	: "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pixx'><B><Value>The Crucifixion</Value></B></Paragraph><Paragraph language='en-US' textformat='center' fontfamily='FF-Pixt'><I><Value>“Jesus said, ‘Father, forgive them, for they don’t know what they are doing.’</Value><Br /><Value>Dividing his garments among them, they cast lots.”</Value></I><Br /><Value>Luke 23:34</Value></Paragraph>")));
 	
 $rev21_2_3 =
 	($v_font=='FOREIGN' && !empty($rev21_2_3)
-	? "<Paragraph $langspeed textformat='center' fontfamily='FF-PixF' $bidi_center><I><Value>$rev21_2_3</Value></I><Br /><Value>$rev21_2_3_b</Value></Paragraph>"
-	: (!empty($rev21_2_3) && $language
-	? "<Paragraph $langspeed textformat='center' fontfamily='FF-Pixt' $bidi_center><I><Value>$rev21_2_3</Value></I><Br /><Value>$rev21_2_3_b</Value></Paragraph>"
+	? "<Paragraph textformat='center' fontfamily='FF-PixF' $bidi_center><I><Value>$rev21_2_3</Value></I><Br /><Value>$rev21_2_3_b</Value></Paragraph>"
+	: (!empty($rev21_2_3) && $language != 'English'
+	? "<Paragraph textformat='center' fontfamily='FF-Pixt' $bidi_center><I><Value>$rev21_2_3</Value></I><Br /><Value>$rev21_2_3_b</Value></Paragraph>"
 	: (!empty($rev21_2_3)
-	? "<Paragraph language='English (USA)' textformat='center' fontfamily='FF-Pixx'><B><Value>The New Jerusalem</Value></B></Paragraph><Paragraph textformat='center' fontfamily='FF-Pixt'><I><Value>$rev21_2_3</Value></I><Br /><Value>$rev21_2_3_b</Value></Paragraph>"
-	: "<Paragraph language='English (USA)' textformat='center' fontfamily='FF-Pixx'><B><Value>The New Jerusalem</Value></B></Paragraph><Paragraph textformat='center' fontfamily='FF-Pixt'><I><Value>“I saw the holy city, New Jerusalem, coming down out of heaven from God, prepared like a bride adorned for her husband. I heard a loud voice out of heaven saying, ‘Behold, God’s dwelling is with people, and he will dwell with them, and they will be his people,</Value><Br /><Value>and God himself will be with them as their God.’”</Value></I><Br /><Value>Revelation 21:2-3</Value></Paragraph>")));
+	? "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pixx'><B><Value>The New Jerusalem</Value></B></Paragraph><Paragraph textformat='center' fontfamily='FF-Pixt'><I><Value>$rev21_2_3</Value></I><Br /><Value>$rev21_2_3_b</Value></Paragraph>"
+	: "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pixx'><B><Value>The New Jerusalem</Value></B></Paragraph><Paragraph language='en-US' textformat='center' fontfamily='FF-Pixt'><I><Value>“I saw the holy city, New Jerusalem, coming down out of heaven from God, prepared like a bride adorned for her husband. I heard a loud voice out of heaven saying, ‘Behold, God’s dwelling is with people, and he will dwell with them, and they will be his people,</Value><Br /><Value>and God himself will be with them as their God.’”</Value></I><Br /><Value>Revelation 21:2-3</Value></Paragraph>")));
 	
 $heb11_8 =
 	($v_font=='FOREIGN' && !empty($heb11_8)
-	? "<Paragraph $langspeed textformat='center' fontfamily='FF-PmaF' $bidi_center><I><Value>$heb11_8</Value></I><Value> - $heb11_8_b</Value></Paragraph>"
+	? "<Paragraph textformat='center' fontfamily='FF-PmaF' $bidi_center><I><Value>$heb11_8</Value></I><Value> - $heb11_8_b</Value></Paragraph>"
 	: (!empty($heb11_8)
-	? "<Paragraph $langspeed textformat='center' fontfamily='FF-Pmap'><I><Value>$heb11_8</Value></I><Value> - $heb11_8_b</Value></Paragraph>"
-	: "<Paragraph language='English (USA)' textformat='center' fontfamily='FF-Pmap'><I><Value>“By faith, Abraham, when he was called, obeyed to go out to the place which he was to receive for an inheritance. He went out, not knowing where he went”</Value></I><Br /><Value>Hebrews 11:8</Value></Paragraph>"));
+	? "<Paragraph textformat='center' fontfamily='FF-Pmap'><I><Value>$heb11_8</Value></I><Value> - $heb11_8_b</Value></Paragraph>"
+	: "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pmap'><I><Value>“By faith, Abraham, when he was called, obeyed to go out to the place which he was to receive for an inheritance. He went out, not knowing where he went”</Value></I><Br /><Value>Hebrews 11:8</Value></Paragraph>"));
 	
 $exo13_17 =
 	($v_font=='FOREIGN' && !empty($exo13_17)
-	? "<Paragraph $langspeed textformat='center' fontfamily='FF-PmaF' $bidi_center><I><Value>$exo13_17</Value></I><Value> - $exo13_17_b</Value></Paragraph>"
+	? "<Paragraph textformat='center' fontfamily='FF-PmaF' $bidi_center><I><Value>$exo13_17</Value></I><Value> - $exo13_17_b</Value></Paragraph>"
 	: (!empty($exo13_17)
-	? "<Paragraph $langspeed textformat='center' fontfamily='FF-Pmap'><I><Value>$exo13_17</Value></I><Value> - $exo13_17_b</Value></Paragraph>"
-	: "<Paragraph language='English (USA)' textformat='center' fontfamily='FF-Pmap'><I><Value>“When Pharaoh had let the people go, God didn’t lead them by the way of the land of the Philistines, although that was near;</Value><Br /><Value>for God said, ‘Lest perhaps the people change their minds when they see war, and they return to Egypt’” </Value></I><Value> Exodus 13:17</Value></Paragraph>"));
+	? "<Paragraph textformat='center' fontfamily='FF-Pmap'><I><Value>$exo13_17</Value></I><Value> - $exo13_17_b</Value></Paragraph>"
+	: "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pmap'><I><Value>“When Pharaoh had let the people go, God didn’t lead them by the way of the land of the Philistines, although that was near;</Value><Br /><Value>for God said, ‘Lest perhaps the people change their minds when they see war, and they return to Egypt’” </Value></I><Value> Exodus 13:17</Value></Paragraph>"));
 	
 $mar10_45 =
 	($v_font=='FOREIGN' && !empty($mar10_45)
-	? "<Paragraph $langspeed textformat='center' fontfamily='FF-PmaF' $bidi_center><I><Value>$mar10_45</Value></I><Value> - $mar10_45_b</Value></Paragraph>"
+	? "<Paragraph textformat='center' fontfamily='FF-PmaF' $bidi_center><I><Value>$mar10_45</Value></I><Value> - $mar10_45_b</Value></Paragraph>"
 	: (!empty($mar10_45)
-	? "<Paragraph $langspeed textformat='center' fontfamily='FF-Pmap'><I><Value>$mar10_45</Value></I><Value> - $mar10_45_b</Value></Paragraph>"
-	: "<Paragraph language='English (USA)' textformat='center' fontfamily='FF-Pmap'><I><Value>“For the Son of Man also came not to be served, but to serve, and to give his life as a ransom for many”</Value></I><Br /><Value>Mark 10:45</Value></Paragraph>"));
+	? "<Paragraph textformat='center' fontfamily='FF-Pmap'><I><Value>$mar10_45</Value></I><Value> - $mar10_45_b</Value></Paragraph>"
+	: "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pmap'><I><Value>“For the Son of Man also came not to be served, but to serve, and to give his life as a ransom for many”</Value></I><Br /><Value>Mark 10:45</Value></Paragraph>"));
 	
 $rom1_1 =
 	($v_font=='FOREIGN' && !empty($rom1_1)
-	? "<Paragraph $langspeed textformat='center' fontfamily='FF-PmaF' $bidi_center><I><Value>$rom1_1</Value></I><Value> - $rom1_1_b</Value></Paragraph>"
+	? "<Paragraph textformat='center' fontfamily='FF-PmaF' $bidi_center><I><Value>$rom1_1</Value></I><Value> - $rom1_1_b</Value></Paragraph>"
 	: (!empty($rom1_1)
-	? "<Paragraph $langspeed textformat='center' fontfamily='FF-Pmap'><I><Value>$rom1_1</Value></I><Value> - $rom1_1_b</Value></Paragraph>"
-	: "<Paragraph language='English (USA)' textformat='center' fontfamily='FF-Pmap'><I><Value>“Paul, a servant of Jesus Christ, called to be an apostle, set apart for the Good News of God”</Value></I><Br /><Value>Romans 1:1</Value></Paragraph>"));
+	? "<Paragraph textformat='center' fontfamily='FF-Pmap'><I><Value>$rom1_1</Value></I><Value> - $rom1_1_b</Value></Paragraph>"
+	: "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pmap'><I><Value>“Paul, a servant of Jesus Christ, called to be an apostle, set apart for the Good News of God”</Value></I><Br /><Value>Romans 1:1</Value></Paragraph>"));
 	
 $mat28_19 =
 	($v_font=='FOREIGN' && !empty($mat28_19)
-	? "<Paragraph $langspeed textformat='center' fontfamily='FF-PmaF' $bidi_center><I><Value>$mat28_19</Value></I><Value> - $mat28_19_b</Value></Paragraph>"
+	? "<Paragraph textformat='center' fontfamily='FF-PmaF' $bidi_center><I><Value>$mat28_19</Value></I><Value> - $mat28_19_b</Value></Paragraph>"
 	: (!empty($mat28_19)
-	? "<Paragraph $langspeed textformat='center' fontfamily='FF-Pmap'><I><Value>$mat28_19</Value></I><Value> - $mat28_19_b</Value></Paragraph>"
-	: "<Paragraph language='English (USA)' textformat='center' fontfamily='FF-Pmap'><I><Value>“Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit”</Value></I><Br /><Value>Matthew 28:19</Value></Paragraph>"));
+	? "<Paragraph textformat='center' fontfamily='FF-Pmap'><I><Value>$mat28_19</Value></I><Value> - $mat28_19_b</Value></Paragraph>"
+	: "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pmap'><I><Value>“Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit”</Value></I><Br /><Value>Matthew 28:19</Value></Paragraph>"));
 	
 // arial font for numbers, percents, hyphen, space
-if ($v_font=='FOREIGN' && (!($gen3_24=preg_replace("/([\-0-9:%, ]{3,})/","</Value><Span language='English (USA)'><Fontface fontfamily='FF-Pixt'><Value> </Value><Value>$1</Value><Value> </Value></Fontface></Span><Value>",$gen3_24,-1,$count)) || $count>1)) {		AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
-if ($v_font=='FOREIGN' && (!($luk23_34=preg_replace("/([\-0-9:%, ]{3,})/","</Value><Span language='English (USA)'><Fontface fontfamily='FF-Pixt'><Value> </Value><Value>$1</Value><Value> </Value></Fontface></Span><Value>",$luk23_34,-1,$count)) || $count>1)) {		AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
-if ($v_font=='FOREIGN' && (!($rev21_2_3=preg_replace("/([\-0-9:%, ]{3,})/","</Value><Span language='English (USA)'><Fontface fontfamily='FF-Pixt'><Value> </Value><Value>$1</Value><Value> </Value></Fontface></Span><Value>",$rev21_2_3,-1,$count)) || $count>1)) {	AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
-if ($v_font=='FOREIGN' && (!($heb11_8=preg_replace("/([\-0-9:%, ]{3,})/","</Value><Span language='English (USA)'><Fontface fontfamily='FF-Pixt'><Value> </Value><Value>$1</Value><Value> </Value></Fontface></Span><Value>",$heb11_8,-1,$count)) || $count>1)) {		AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
-if ($v_font=='FOREIGN' && (!($exo13_17=preg_replace("/([\-0-9:%, ]{3,})/","</Value><Span language='English (USA)'><Fontface fontfamily='FF-Pixt'><Value> </Value><Value>$1</Value><Value> </Value></Fontface></Span><Value>",$exo13_17,-1,$count)) || $count>1)) {		AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
-if ($v_font=='FOREIGN' && (!($mar10_45=preg_replace("/([\-0-9:%, ]{3,})/","</Value><Span language='English (USA)'><Fontface fontfamily='FF-Pixt'><Value> </Value><Value>$1</Value><Value> </Value></Fontface></Span><Value>",$mar10_45,-1,$count)) || $count>1)) {		AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
-if ($v_font=='FOREIGN' && (!($rom1_1=preg_replace("/([\-0-9:%, ]{3,})/","</Value><Span language='English (USA)'><Fontface fontfamily='FF-Pixt'><Value> </Value><Value>$1</Value><Value> </Value></Fontface></Span><Value>",$rom1_1,-1,$count)) || $count>1)) {			AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
-if ($v_font=='FOREIGN' && (!($mat28_19=preg_replace("/([\-0-9:%, ]{3,})/","</Value><Span language='English (USA)'><Fontface fontfamily='FF-Pixt'><Value> </Value><Value>$1</Value><Value> </Value></Fontface></Span><Value>",$mat28_19,-1,$count)) || $count>1)) {		AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
+if ($v_font=='FOREIGN' && (!($gen3_24=preg_replace("/([\-0-9:%, ]{3,})/","</Value><Span language='en-US'><Fontface fontfamily='FF-Pixt'><Value> </Value><Value>$1</Value><Value> </Value></Fontface></Span><Value>",$gen3_24,-1,$count)) || $count>1)) {		AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
+if ($v_font=='FOREIGN' && (!($luk23_34=preg_replace("/([\-0-9:%, ]{3,})/","</Value><Span language='en-US'><Fontface fontfamily='FF-Pixt'><Value> </Value><Value>$1</Value><Value> </Value></Fontface></Span><Value>",$luk23_34,-1,$count)) || $count>1)) {		AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
+if ($v_font=='FOREIGN' && (!($rev21_2_3=preg_replace("/([\-0-9:%, ]{3,})/","</Value><Span language='en-US'><Fontface fontfamily='FF-Pixt'><Value> </Value><Value>$1</Value><Value> </Value></Fontface></Span><Value>",$rev21_2_3,-1,$count)) || $count>1)) {	AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
+if ($v_font=='FOREIGN' && (!($heb11_8=preg_replace("/([\-0-9:%, ]{3,})/","</Value><Span language='en-US'><Fontface fontfamily='FF-Pixt'><Value> </Value><Value>$1</Value><Value> </Value></Fontface></Span><Value>",$heb11_8,-1,$count)) || $count>1)) {		AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
+if ($v_font=='FOREIGN' && (!($exo13_17=preg_replace("/([\-0-9:%, ]{3,})/","</Value><Span language='en-US'><Fontface fontfamily='FF-Pixt'><Value> </Value><Value>$1</Value><Value> </Value></Fontface></Span><Value>",$exo13_17,-1,$count)) || $count>1)) {		AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
+if ($v_font=='FOREIGN' && (!($mar10_45=preg_replace("/([\-0-9:%, ]{3,})/","</Value><Span language='en-US'><Fontface fontfamily='FF-Pixt'><Value> </Value><Value>$1</Value><Value> </Value></Fontface></Span><Value>",$mar10_45,-1,$count)) || $count>1)) {		AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
+if ($v_font=='FOREIGN' && (!($rom1_1=preg_replace("/([\-0-9:%, ]{3,})/","</Value><Span language='en-US'><Fontface fontfamily='FF-Pixt'><Value> </Value><Value>$1</Value><Value> </Value></Fontface></Span><Value>",$rom1_1,-1,$count)) || $count>1)) {			AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
+if ($v_font=='FOREIGN' && (!($mat28_19=preg_replace("/([\-0-9:%, ]{3,})/","</Value><Span language='en-US'><Fontface fontfamily='FF-Pixt'><Value> </Value><Value>$1</Value><Value> </Value></Fontface></Span><Value>",$mat28_19,-1,$count)) || $count>1)) {		AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
 // fonts
 $fonts = AION_LOOP_PDF_POD_FONTS($font,$bsize,$bleading,$tsize,$tleading,$rsize,$rleading,$size,$leading,$numarialfont,$footsize,$backvl,$backtl,$backal,$backll,$headfont,$pixtext,$pixlead,$intext,$inlead);
-$versenumberlanguage = ($numarialfont ? "language='English (USA)'" : "" );
 // options
 $versionsMETA = "Holy Bible Aionian Edition, $versionE";
-$keywordsMETA = (empty($language) ? "English" : $language) . ", Holy Bible, Christian, Scriptures, Aionian, Aion, Aionios, eleese, Hades, Gehenna, Tartarus, Abyss, Lake of Fire, Aiōn, Aiōnios, eleēsē, Aïdios, Sheol, Hadēs, Geenna, Tartaroō, Abyssos, Limnē Pyr, Purple Bible, Untranslation";
+$keywordsMETA = "$language, Holy Bible, Christian, Scriptures, Aionian, Aion, Aionios, eleese, Hades, Gehenna, Tartarus, Abyss, Lake of Fire, Aiōn, Aiōnios, eleēsē, Aïdios, Sheol, Hadēs, Geenna, Tartaroō, Abyssos, Limnē Pyr, Purple Bible, Untranslation";
 // title page
 $versionFO_TI = "<Span $langspeed><Fontface fontfamily='$versionff'><Value>$version</Value></Fontface></Span>";
 $versionEN_TI = ($version == $versionE ? "" : "<Br /><Fontface fontfamily='FF-VerE'><Value>$versionE</Value></Fontface>" );
@@ -1332,6 +1321,7 @@ $testflag = "_$format";
 $allbooks = ($format=='POD22' || $format=='PODJO' ? 'false()' : 'true()');
 // online and study format
 $onlineformat = (($format=="READ" || $format=="STUDY") ? "true()" : "false()" );
+$onlineaccessibility = (($format=="READ" || $format=="STUDY") ? "<Value>Accessible: PDF/UA and WCAG AA</Value><Br />" : "");
 $pdfua = (($format=="READ" || $format=="STUDY") ? 'format="PDF/UA"' : '' );
 $rotated = (($format=="READ") ? "true()" : "false()" );
 $studyformat = (($format=="STUDY") ? "true()" : "false()" );
@@ -1524,9 +1514,8 @@ $helpneeded = "<Value>We pray for a modern Creative Commons translation in every
 return <<<EOT
 <?xml version="1.0" encoding="UTF-8"?>
 <Layout xmlns="urn:speedata.de:2009/publisher/en" xmlns:sd="urn:speedata:2009/publisher/functions/en">
-<PDFOptions author="Nainoia Inc" creator="ABCMS" producer="$speedata_version" title="$versionsMETA" copyright="$bcopyright" subject="The World's First Holy Bible Untranslation, the Gospel of Jesus Christ" keywords="$keywordsMETA" displaymode="bookmarks" pagelayout="singlepage" $pdfua/>
-<Options reportmissingglyphs="warning" mainlanguage="English (USA)" />
-<Options html="off"/>
+<PDFOptions author="Nainoia Inc" creator="ABCMS" producer="$speedata_version" title="$versionsMETA" copyright="$bcopyright" subject="The World’s First Holy Bible Untranslation, the Gospel of Jesus Christ" keywords="$keywordsMETA" displaymode="bookmarks" pagelayout="singlepage" $pdfua/>
+<Options reportmissingglyphs="warning" html="off" mainlanguage="$langiso" />
 $fonts
 
 <!-- DEFINE FORMATS -->
@@ -1704,19 +1693,19 @@ $fonts
 		<Case test="$onlineformat">
 			<Bookmark level="1" select="'Title Page'" open="no" />
 			<PlaceObject row="0 in" column="0 in" allocate="no"><Image file='$PIX_COVER' height='11in' width='8.5in' clip='yes' role='Artifact' /></PlaceObject>
-			<PlaceObject row="7" column="1"><Textblock><Paragraph textformat="right" color="white">
+			<PlaceObject row="7" column="1"><Textblock language="en-US"><Paragraph textformat="right" color="white">
 				<Fontface fontfamily="FF-Holy"><Value>Holy Bible</Value></Fontface><Br />
 				<Fontface fontfamily="FF-Aion"><Value>Aionian </Value></Fontface>
 				<Fontface fontfamily="FF-AioE"><Value>Edition</Value></Fontface>
 				<Fontface fontfamily="FF-AioR"><Value>®</Value></Fontface>
 			</Paragraph></Textblock></PlaceObject>
 
-			<PlaceObject row="62" column="1"><Textblock><Paragraph language="English (USA)" textformat="right" color="white" role="H1" $bidi_title>
+			<PlaceObject row="62" column="1"><Textblock language="en-US"><Paragraph textformat="right" color="white" role="H1" $bidi_title>
 				$versionFO_TI
 				$versionEN_TI
 				$versionNT_TI
 			</Paragraph></Textblock></PlaceObject>
-			<PlaceObject row="$MARGIN_ONLINE_BLURB_NUDGE" column="1"><Textblock><Paragraph language="English (USA)" textformat="right" color="white" fontfamily="FF-Btex" $bidi_right>
+			<PlaceObject row="$MARGIN_ONLINE_BLURB_NUDGE" column="1"><Textblock language="en-US"><Paragraph textformat="right" color="white" fontfamily="FF-Btex" $bidi_right>
 				<Value>AionianBible.org</Value><Br />
 				$w_worl<Br />
 				$w_free<Br />
@@ -1729,13 +1718,13 @@ $fonts
 			</Case></Switch>	
 			<ClearPage openon="right" pagetype="$page1colright" />
 			<Bookmark level="1" select="'Title Page'" open="no" />
-			<PlaceObject row="7" column="1"><Textblock><Paragraph textformat="$TITLEJUSTIFICATION">
+			<PlaceObject row="7" column="1"><Textblock language="en-US"><Paragraph textformat="$TITLEJUSTIFICATION">
 				<Fontface fontfamily="FF-Holy"><Value>Holy Bible</Value></Fontface><Br />
 				<Fontface fontfamily="FF-Aion"><Value>Aionian </Value></Fontface>
 				<Fontface fontfamily="FF-AioE"><Value>Edition</Value></Fontface>
 				<Fontface fontfamily="FF-AioR"><Value>®</Value></Fontface>
 			</Paragraph></Textblock></PlaceObject>
-			<PlaceObject row="66" column="1"><Textblock><Paragraph language="English (USA)" textformat="$TITLEJUSTIFICATION" $bidi_title>
+			<PlaceObject row="66" column="1"><Textblock language="en-US"><Paragraph textformat="$TITLEJUSTIFICATION" $bidi_title>
 				$versionFO_TI
 				$versionEN_TI
 				$versionNT_TI
@@ -1747,23 +1736,24 @@ $fonts
 	<!-- BIBLE COPYRIGHT -->
 	<ClearPage openon="left" pagetype="$page1colleft" />
 	<Bookmark level="1" select="'Copyright'" open="no" />
-	<PlaceObject row="$copyright_row" column="1"><Textblock>
+	<PlaceObject row="$copyright_row" column="1"><Textblock language="en-US">
 <Switch><Case test="'$format'='PODJO'">
 	<Paragraph textformat="center">$w_toc<Br /></Paragraph>
-	<Paragraph textformat="center" $bidi_plain>$w_app</Paragraph>
+	<Paragraph fontfamily='FF-Toc2' textformat="center" $bidi_plain>$w_app</Paragraph>
 	$extension_top
 </Case></Switch>
-		<Paragraph language="English (USA)" textformat="center" $bidi_title><Fontface fontfamily='FF-Copy'>
+		<Paragraph textformat="center" $bidi_title><Fontface fontfamily='FF-Copy'>
 			<I><Value>Holy Bible Aionian Edition®</Value></I><Br />
 			$versionFO_CP
 			$versionEN_CP
 			$versionNT_CP
-			<Br /><Value>Language: $langenglish</Value>
+			<Br /><Value>Language: $language</Value>
 			<Br /><Value>$country</Value>
 		</Fontface></Paragraph><Paragraph textformat="centerpad"><Fontface fontfamily='FF-Copy'>
 			$versionSS_CP
 		</Fontface></Paragraph><Paragraph textformat="centerpad"><Fontface fontfamily='FF-Copy'>
 			<Value>Formatted by $speedata_version</Value><Br />
+			$onlineaccessibility
 			<Value>100% Free to Copy and Print</Value><Br />
 			$link_tor $link_ab
 		</Fontface></Paragraph><Paragraph textformat="centerpad"><Fontface fontfamily='FF-Copy'>
@@ -1785,7 +1775,7 @@ $fonts
 <Switch><Case test="'$format'!='PODJO'">
 	<!-- VICTORY -->
 	<ClearPage openon="right" pagetype="$page1colright" />
-	<PlaceObject row="50" column="1"><Textblock><Paragraph textformat="center"><Fontface fontfamily='FF-Copy'>
+	<PlaceObject row="50" column="1"><Textblock language="en-US"><Paragraph textformat="center"><Fontface fontfamily='FF-Copy'>
 		<I><Value>Celebrate Jesus Christ’s victory of grace!</Value></I>
 	</Fontface></Paragraph></Textblock></PlaceObject>
 </Case></Switch>
@@ -1793,15 +1783,15 @@ $fonts
 	<!-- BIBLE PREFACE -->
 	<Switch>
 		<Case test="'$format'='PODJO'">
-			<ClearPage openon="right" pagetype="$page1colright" /><Bookmark level="1" select="'$bm_pref'" open="no" /><Output area="area1col"><Text>$pref</Text></Output>
+			<ClearPage openon="right" pagetype="$page1colright" /><Bookmark level="1" select="'$bm_pref'" open="no" /><Output area="area1col">$pref</Output>
 		</Case>
 		<Case test="$keizer">
-			<ClearPage openon="left" pagetype="$page1colleft" /><Bookmark level="1" select="'$bm_pref'" open="no" /><Output area="area1col"><Text>$pref</Text></Output>
-			<ClearPage openon="right" pagetype="$page1colright"  /><Output area="area1col"><Text>$pref2</Text></Output>
+			<ClearPage openon="left" pagetype="$page1colleft" /><Bookmark level="1" select="'$bm_pref'" open="no" /><Output area="area1col">$pref</Output>
+			<ClearPage openon="right" pagetype="$page1colright"  /><Output area="area1col">$pref2</Output>
 		</Case>
 		<Otherwise>
 			<ClearPage openon="left" pagetype="$page1colleft"  />
-			<ClearPage openon="right" pagetype="$page1colright" /><Bookmark level="1" select="'$bm_pref'" open="no" /><Output area="area1col"><Text>$pref</Text></Output>
+			<ClearPage openon="right" pagetype="$page1colright" /><Bookmark level="1" select="'$bm_pref'" open="no" /><Output area="area1col">$pref</Output>
 		</Otherwise>
 	</Switch>
 	<Message select="concat('ABPROOFER $outpdf PREFACE ',sd:current-page())" />
@@ -1811,7 +1801,7 @@ $fonts
 	<!-- HISTORY -->
 	<ClearPage openon="left" pagetype="$page1colleft" />
 	<Bookmark level="1" select="'$bm_hist'" open="no" />
-	<Output area="area1col"><Text>$history</Text></Output>
+	<Output area="area1col">$history</Output>
 	<Message select="concat('ABPROOFER $outpdf HISTORY ',sd:current-page())" />
 
 	<!-- BIBLE TOC -->
@@ -1832,7 +1822,7 @@ $fonts
 <Switch><Case test="'$format'!='PODJO'">
 		<ClearPage openon="right" pagetype="$page1colright" />
 		<Bookmark level="1" select="'$bm_old'" open="no" />
-		<PlaceObject row="1" column="1"><Textblock><Paragraph language="Other" textformat="$TITLEJUSTIFICATION" role="H1">$w_old</Paragraph></Textblock></PlaceObject>
+		<PlaceObject row="1" column="1"><Textblock><Paragraph textformat="$TITLEJUSTIFICATION" role="H1">$w_old</Paragraph></Textblock></PlaceObject>
 		<Message select="concat('ABPROOFER $outpdf OT-INTRO ',sd:current-page())" />
 </Case>
 <Otherwise>
@@ -1840,7 +1830,7 @@ $fonts
 </Otherwise>
 </Switch>
 		<ClearPage openon="left" pagetype="$page1colleft" />
-		<PlaceObject row="1" column="1"><Image file='$PIX_OLD' width='$MARGIN_SINGLE_WIDTH' description='Old Testament, Adam and Eve expelled from Eden' /></PlaceObject>
+		<PlaceObject row="1" column="1"><Image file='$PIX_OLD' width='$MARGIN_SINGLE_WIDTH' description='Old Testament, Adam and Eve expelled from Eden in Genesis 3:24' language='en-US' /></PlaceObject>
 		<PlaceObject row="105" column="5"><Textblock width="69">$gen3_24</Textblock></PlaceObject>
 		<Message select="concat('ABPROOFER $outpdf OT-PIX ',sd:current-page())" />
 	</Case>
@@ -1864,7 +1854,7 @@ $fonts
 <Switch><Case test="'$format'!='PODJO'">
 		<ClearPage openon="right" pagetype="$page1colright" skippagetype="$page1colleft" />
 		<Bookmark level="1" select="'$bm_new'" open="no" />
-		<PlaceObject row="1" column="1"><Textblock><Paragraph language="Other" textformat="$TITLEJUSTIFICATION" role="H1">$w_new</Paragraph></Textblock></PlaceObject>
+		<PlaceObject row="1" column="1"><Textblock><Paragraph textformat="$TITLEJUSTIFICATION" role="H1">$w_new</Paragraph></Textblock></PlaceObject>
 		<Message select="concat('ABPROOFER $outpdf NT-INTRO ',sd:current-page())" />
 </Case>
 <Otherwise>
@@ -1872,7 +1862,7 @@ $fonts
 </Otherwise>
 </Switch>
 		<ClearPage openon="left" pagetype="$page1colleft" />
-		<PlaceObject row="1" column="1"><Image file='$PIX_NEW' width='$MARGIN_SINGLE_WIDTH' description='New Testament, Christ crucified' /></PlaceObject>
+		<PlaceObject row="1" column="1"><Image file='$PIX_NEW' width='$MARGIN_SINGLE_WIDTH' description='New Testament, Christ crucified in Luke 23:34' language='en-US' /></PlaceObject>
 		<PlaceObject row="105" column="5"><Textblock width="69">$luk23_34</Textblock></PlaceObject>
 		<Message select="concat('ABPROOFER $outpdf NT-PIX ',sd:current-page())" />
 	</Case>
@@ -1896,7 +1886,7 @@ $fonts
 	<ClearPage openon="left" pagetype="page1colleft66" skippagetype="page1colright66"/>
 	<Bookmark level="1" select="'$bm_verses'" open="no" />
 	<Message select="concat('ABPROOFER $outpdf VERSES ',sd:current-page())" />
-	<Output area="area1col"><Text>$verses</Text></Output>
+	<Output area="area1col">$verses</Output>
 	<ProcessNode select="oldtest" mode="oldbiblebook"/>	
 	<ProcessNode select="newtest" mode="newbiblebook"/>
 	<SetVariable variable="newpagetype" select="'page1col'"/>
@@ -1905,7 +1895,7 @@ $fonts
 	<!-- BIBLE PICTURE -->
 	<ClearPage openon="left" pagetype="$page1colleft" skippagetype="$page1colright"/>	
 	<Bookmark level="1" select="'$bm_apdx'" open="no" />
-	<PlaceObject row="1" column="1"><Image file='$PIX_END' width='$MARGIN_SINGLE_WIDTH' description='Glory and The New Jerusalem' /></PlaceObject>
+	<PlaceObject row="1" column="1"><Image file='$PIX_END' width='$MARGIN_SINGLE_WIDTH' description='Future Glory and The New Jerusalem in Revelation 21:2-3' language='en-US' /></PlaceObject>
 	<PlaceObject row="105" column="5"><Textblock width="69">$rev21_2_3</Textblock></PlaceObject>
 	<Message select="concat('ABPROOFER $outpdf END-PIX ',sd:current-page())" />
 </Otherwise>
@@ -1914,17 +1904,17 @@ $fonts
 	<!-- READERS GUIDE -->
 	<ClearPage openon="right" pagetype="$page1colright" />
 	<Bookmark level="1" select="'$bm_read'" open="no" />
-	<Output area="area1col"><Text>$read</Text></Output>
+	<Output area="area1col">$read</Output>
 	<Message select="concat('ABPROOFER $outpdf READERS ',sd:current-page())" />
 
 	<!-- BIBLE GLOSSARY -->
 	<ClearPage openon="left" pagetype="$page1colleft" />
 	<Bookmark level="1" select="'$bm_glos'" open="no" />
-	<Output area="area1col"><Text>$glos1</Text></Output>
+	<Output area="area1col">$glos1</Output>
 	<Message select="concat('ABPROOFER $outpdf GLOSSARY1 ',sd:current-page())" />
 	
 	<ClearPage openon="right" pagetype="$page1colright" />
-	<Output area="area1col"><Text>$glos2</Text></Output>
+	<Output area="area1col">$glos2</Output>
 	<Message select="concat('ABPROOFER $outpdf GLOSSARY2 ',sd:current-page())" />
 
 <!-- NOT JOHNNY -->
@@ -1932,7 +1922,7 @@ $fonts
 	<!-- BIBLE GLOSSARY+ -->
 	<SetVariable variable="newpagetype" select="'page2colref'"/>
 	<ClearPage openon="left" pagetype="page2colleftref" />
-	<Output area="area1colref"><Text>$glos3</Text></Output>
+	<Output area="area1colref">$glos3</Output>
 	<Bookmark level="1" select="'$bm_glos +'" open="no" />
 	<Message select="concat('ABPROOFER $outpdf GLOSSARYA ',sd:current-page())" />
 	<LoadDataset name="references_dataset"/>
@@ -1949,91 +1939,91 @@ $fonts
 		<Case test="$rotated">
 			<ClearPage openon="left" pagetype="$page1colleftrotated"/>
 			<Bookmark level="1" select="'$bm_map'" open="no" />
-			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt' allocate='no'><Image file='$PIX_MAP_ABRAHAM' height='$MARGIN_MAPS_WIDTH' width='$MARGIN_MAPS_HEIGHT' clip='no' rotate='90' description="Abraham's journeys" /></PlaceObject>
+			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt' allocate='no'><Image file='$PIX_MAP_ABRAHAM' height='$MARGIN_MAPS_WIDTH' width='$MARGIN_MAPS_HEIGHT' clip='no' rotate='90' description="Abraham’s journeys to the Promised Land as mentioned in Hebrews 11:8" language='en-US' /></PlaceObject>
 			<PlaceObject row="$MARGIN_MAPS_COLUMN" column="1" allocate="no"><Textblock width='$MARGIN_MAPS_HEIGHT_W'>$heb11_8</Textblock></PlaceObject>
 			<Message select="concat('ABPROOFER $outpdf MAP1 ',sd:current-page())" />
 
 			<ClearPage openon="right" pagetype="$page1colrightrotated"/>
-			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_MAP_EXODUS' height='$MARGIN_MAPS_WIDTH' width='$MARGIN_MAPS_HEIGHT' clip='no' rotate='90' description="Israel's Exodus" /></PlaceObject>
+			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_MAP_EXODUS' height='$MARGIN_MAPS_WIDTH' width='$MARGIN_MAPS_HEIGHT' clip='no' rotate='90' description="Israel’s Exodus from Egypt to the Promised Land as mentioned in Exodus 13:17" language='en-US' /></PlaceObject>
 			<PlaceObject row="$MARGIN_MAPS_COLUMN" column="1" allocate="no"><Textblock width='$MARGIN_MAPS_HEIGHT_W'>$exo13_17</Textblock></PlaceObject>
 			<Message select="concat('ABPROOFER $outpdf MAP2 ',sd:current-page())" />
 
 			<ClearPage openon="left" pagetype="$page1colleft"/>
-			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt' allocate='no'><Image file='$PIX_MAP_JESUS' height='$MARGIN_MAPS_HEIGHT' width='$MARGIN_MAPS_WIDTH' clip='no' description="Jesus' journeys" /></PlaceObject>
+			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt' allocate='no'><Image file='$PIX_MAP_JESUS' height='$MARGIN_MAPS_HEIGHT' width='$MARGIN_MAPS_WIDTH' clip='no' description="Jesus’ journeys throughout Judea as described in the New Testament and Mark 10:45" language='en-US' /></PlaceObject>
 			<PlaceObject row="$MARGIN_MAPS_HEIGHT" column="$MARGIN_MAPS_COLUMN" rotate="-90" allocate="no"><Textblock width='$MARGIN_MAPS_HEIGHT_W'>$mar10_45</Textblock></PlaceObject>
 			<Message select="concat('ABPROOFER $outpdf MAP3 ',sd:current-page())" />
 
 			<ClearPage openon="right" pagetype="$page1colrightrotated"/>
-			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt' allocate='no'><Image file='$PIX_MAP_PAUL' height='$MARGIN_MAPS_WIDTH' width='$MARGIN_MAPS_HEIGHT' clip='no' rotate='90' description="Paul's missionary journeys" /></PlaceObject>
+			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt' allocate='no'><Image file='$PIX_MAP_PAUL' height='$MARGIN_MAPS_WIDTH' width='$MARGIN_MAPS_HEIGHT' clip='no' rotate='90' description="Paul’s missionary journeys throughout the Mediterranean as described in Acts and Romans 1:1" language='en-US' /></PlaceObject>
 			<PlaceObject row="$MARGIN_MAPS_COLUMN" column="1" allocate="no"><Textblock width='$MARGIN_MAPS_HEIGHT_W'>$rom1_1</Textblock></PlaceObject>
 			<Message select="concat('ABPROOFER $outpdf MAP4 ',sd:current-page())" />
 
 			<ClearPage openon="left" pagetype="$page1colleftrotated"/>
-			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_TIMEA' height='$MARGIN_MAPS_WIDTH_TIME' width='$MARGIN_MAPS_HEIGHT_TIME' clip='no' description='History past' /></PlaceObject>
+			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_TIMEA' height='$MARGIN_MAPS_WIDTH_TIME' width='$MARGIN_MAPS_HEIGHT_TIME' clip='no' description="History past timeline from Creation to Christ’s first advent to Christ’s second advent" language='en-US' /></PlaceObject>
 			<Message select="concat('ABPROOFER $outpdf TIMEA ',sd:current-page())" />
 
 			<ClearPage openon="right" pagetype="$page1colrightrotated"/>
-			<PlaceObject row="1" column="1" background='full' background-color='white' ><Image file='$PIX_TIMEB' height='$MARGIN_MAPS_WIDTH_TIME' width='$MARGIN_MAPS_HEIGHT_TIME' clip='no' description='History future' /></PlaceObject>
+			<PlaceObject row="1" column="1" background='full' background-color='white' ><Image file='$PIX_TIMEB' height='$MARGIN_MAPS_WIDTH_TIME' width='$MARGIN_MAPS_HEIGHT_TIME' clip='no' description='History future chart intersecting the locations of God the Father, God the Son, God the Spirit, believing mankind, unbelieving mankind, righteous angels, and fallen angels from eternity past to eternity future' language='en-US' /></PlaceObject>
 			<Message select="concat('ABPROOFER $outpdf TIMEB ',sd:current-page())" />
 
 			<!-- LAKE OF FIRE -->
 			<ClearPage openon="left" pagetype="$page1colleft" />
 			<Bookmark level="1" select="'$bm_loff'" open="no" />
-			<Output area="area1col"><Text>$loff</Text></Output>
+			<Output area="area1col">$loff</Output>
 			<Message select="concat('ABPROOFER $outpdf LAKEOFFIRE ',sd:current-page())" />
 
 			<ClearPage openon="right" pagetype="$page1colrightrotated"/>
-			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_MAP_WORLD' height='$MARGIN_MAPS_WIDTH' width='$MARGIN_MAPS_HEIGHT' clip='no' rotate='90' description='Great Commission world map' /></PlaceObject>
+			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_MAP_WORLD' height='$MARGIN_MAPS_WIDTH' width='$MARGIN_MAPS_HEIGHT' clip='no' rotate='90' description='Great Commission world map and command from Matthew 28:19' language='en-US' /></PlaceObject>
 			<PlaceObject row="$MARGIN_MAPS_COLUMN" column="1" allocate="no"><Textblock width='$MARGIN_MAPS_HEIGHT_W'>$mat28_19</Textblock></PlaceObject>
 			<Message select="concat('ABPROOFER $outpdf MAP5 ',sd:current-page())" />
 		</Case>
 		<Otherwise>
 			<ClearPage openon="left" pagetype="$page1colleft"/>
 			<Bookmark level="1" select="'$bm_map'" open="no" />
-			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_MAP_ABRAHAM' height='$MARGIN_MAPS_HEIGHT' width='$MARGIN_MAPS_WIDTH' clip='no' description="Abraham's journeys" /></PlaceObject>
+			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_MAP_ABRAHAM' height='$MARGIN_MAPS_HEIGHT' width='$MARGIN_MAPS_WIDTH' clip='no' description="Abraham’s journeys to the Promised Land as mentioned in Hebrews 11:8" language='en-US' /></PlaceObject>
 			<PlaceObject row="$MARGIN_MAPS_HEIGHT" column="$MARGIN_MAPS_COLUMN" rotate="-90" allocate="no"><Textblock width='$MARGIN_MAPS_HEIGHT_W'>$heb11_8</Textblock></PlaceObject>
 			<Message select="concat('ABPROOFER $outpdf MAP1 ',sd:current-page())" />
 
 			<ClearPage openon="right" pagetype="$page1colright"/>
-			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_MAP_EXODUS' height='$MARGIN_MAPS_HEIGHT' width='$MARGIN_MAPS_WIDTH' clip='no' description="Israel's Exodus" /></PlaceObject>
+			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_MAP_EXODUS' height='$MARGIN_MAPS_HEIGHT' width='$MARGIN_MAPS_WIDTH' clip='no' description="Israel’s Exodus from Egypt to the Promised Land as mentioned in Exodus 13:17" language='en-US' /></PlaceObject>
 			<PlaceObject row="$MARGIN_MAPS_HEIGHT" column="$MARGIN_MAPS_COLUMN" rotate="-90" allocate="no"><Textblock width='$MARGIN_MAPS_HEIGHT_W'>$exo13_17</Textblock></PlaceObject>
 			<Message select="concat('ABPROOFER $outpdf MAP2 ',sd:current-page())" />
 
 			<ClearPage openon="left" pagetype="$page1colleft"/>
-			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_MAP_JESUS' height='$MARGIN_MAPS_HEIGHT' width='$MARGIN_MAPS_WIDTH' clip='no' description="Jesus' journeys" /></PlaceObject>
+			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_MAP_JESUS' height='$MARGIN_MAPS_HEIGHT' width='$MARGIN_MAPS_WIDTH' clip='no' description="Jesus’ journeys throughout Judea as described in the New Testament and Mark 10:45" language='en-US' /></PlaceObject>
 			<PlaceObject row="$MARGIN_MAPS_HEIGHT" column="$MARGIN_MAPS_COLUMN" rotate="-90" allocate="no"><Textblock width='$MARGIN_MAPS_HEIGHT_W'>$mar10_45</Textblock></PlaceObject>
 			<Message select="concat('ABPROOFER $outpdf MAP3 ',sd:current-page())" />
 
 			<ClearPage openon="right" pagetype="$page1colright"/>
-			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_MAP_PAUL' height='$MARGIN_MAPS_HEIGHT' width='$MARGIN_MAPS_WIDTH' clip='no' description="Paul's missionary journeys" /></PlaceObject>
+			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_MAP_PAUL' height='$MARGIN_MAPS_HEIGHT' width='$MARGIN_MAPS_WIDTH' clip='no' description="Paul’s missionary journeys throughout the Mediterranean as described in Acts and Romans 1:1" language='en-US' /></PlaceObject>
 			<PlaceObject row="$MARGIN_MAPS_HEIGHT" column="$MARGIN_MAPS_COLUMN" rotate="-90" allocate="no"><Textblock width='$MARGIN_MAPS_HEIGHT_W'>$rom1_1</Textblock></PlaceObject>
 			<Message select="concat('ABPROOFER $outpdf MAP4 ',sd:current-page())" />
 
 			<Switch>
 				<Case test="$studyformat">
 					<ClearPage openon="left" pagetype="$page1colleft"/>
-					<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_TIMEA' height='$MARGIN_MAPS_HEIGHT_TIME' width='$MARGIN_MAPS_WIDTH_TIME' clip='no' rotate='-90'  description="History past" /></PlaceObject>
+					<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_TIMEA' height='$MARGIN_MAPS_HEIGHT_TIME' width='$MARGIN_MAPS_WIDTH_TIME' clip='no' rotate='-90'  description="History past timeline from Creation to Christ’s first advent to Christ’s second advent" language='en-US' /></PlaceObject>
 					<Message select="concat('ABPROOFER $outpdf TIMEA ',sd:current-page())" />
 
 					<ClearPage openon="right" pagetype="$page1colright"/>
-					<PlaceObject row="1" column="1" background='full' background-color='white' ><Image file='$PIX_TIMEB' height='$MARGIN_MAPS_HEIGHT_TIME' width='$MARGIN_MAPS_WIDTH_TIME' clip='no' rotate='-90'  description="History future" /></PlaceObject>
+					<PlaceObject row="1" column="1" background='full' background-color='white' ><Image file='$PIX_TIMEB' height='$MARGIN_MAPS_HEIGHT_TIME' width='$MARGIN_MAPS_WIDTH_TIME' clip='no' rotate='-90'  description="History future chart intersecting the locations of God the Father, God the Son, God the Spirit, believing mankind, unbelieving mankind, righteous angels, and fallen angels from eternity past to eternity future" language='en-US' /></PlaceObject>
 					<Message select="concat('ABPROOFER $outpdf TIMEB ',sd:current-page())" />
 				</Case>			
 				<Otherwise>
 					<ClearPage openon="left" pagetype="$page1colleft"/>
-					<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_TIME1' height='$MARGIN_MAPS_HEIGHT_TIME' width='$MARGIN_MAPS_WIDTH_TIME' clip='no' description="History past, page 1 of 2" /></PlaceObject>
+					<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_TIME1' height='$MARGIN_MAPS_HEIGHT_TIME' width='$MARGIN_MAPS_WIDTH_TIME' clip='no' description="History past timeline from Creation to Christ’s first advent to Christ’s second advent, page 1 of 2" language='en-US' /></PlaceObject>
 					<Message select="concat('ABPROOFER $outpdf TIME1 ',sd:current-page())" />
 
 					<ClearPage openon="right" pagetype="$page1colright"/>
-					<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_TIME2' height='$MARGIN_MAPS_HEIGHT_TIME' width='$MARGIN_MAPS_WIDTH_TIME' clip='no' description="History past, page 2 of 2" /></PlaceObject>
+					<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_TIME2' height='$MARGIN_MAPS_HEIGHT_TIME' width='$MARGIN_MAPS_WIDTH_TIME' clip='no' description="History past timeline from Creation to Christ’s first advent to Christ’s second advent, page 2 of 2" language='en-US' /></PlaceObject>
 					<Message select="concat('ABPROOFER $outpdf TIME2 ',sd:current-page())" />
 
 					<ClearPage openon="left" pagetype="$page1colleft"/>
-					<PlaceObject row="1" column="1" background='full' background-color='white' ><Image file='$PIX_TIME3' height='$MARGIN_MAPS_HEIGHT_TIME' width='$MARGIN_MAPS_WIDTH_TIME' clip='no' description="History future, page 1 of 2" /></PlaceObject>
+					<PlaceObject row="1" column="1" background='full' background-color='white' ><Image file='$PIX_TIME3' height='$MARGIN_MAPS_HEIGHT_TIME' width='$MARGIN_MAPS_WIDTH_TIME' clip='no' description="History future chart intersecting the locations of God the Father, God the Son, God the Spirit, believing mankind, unbelieving mankind, righteous angels, and fallen angels from eternity past to eternity future, page 1 of 2" language='en-US' /></PlaceObject>
 					<Message select="concat('ABPROOFER $outpdf TIME3 ',sd:current-page())" />
 
 					<ClearPage openon="right" pagetype="$page1colright"/>
-					<PlaceObject row="1" column="1" background='full' background-color='white' ><Image file='$PIX_TIME4' height='$MARGIN_MAPS_HEIGHT_TIME' width='$MARGIN_MAPS_WIDTH_TIME' clip='no' description="History future, page 2 of 2" /></PlaceObject>
+					<PlaceObject row="1" column="1" background='full' background-color='white' ><Image file='$PIX_TIME4' height='$MARGIN_MAPS_HEIGHT_TIME' width='$MARGIN_MAPS_WIDTH_TIME' clip='no' description="History future chart intersecting the locations of God the Father, God the Son, God the Spirit, believing mankind, unbelieving mankind, righteous angels, and fallen angels from eternity past to eternity future, page 2 of 2" language='en-US' /></PlaceObject>
 					<Message select="concat('ABPROOFER $outpdf TIME4 ',sd:current-page())" />
 				</Otherwise>
 			</Switch>
@@ -2041,11 +2031,11 @@ $fonts
 			<!-- LAKE OF FIRE -->
 			<ClearPage openon="left" pagetype="$page1colleft" />
 			<Bookmark level="1" select="'$bm_loff'" open="no" />
-			<Output area="area1col"><Text>$loff</Text></Output>
+			<Output area="area1col">$loff</Output>
 			<Message select="concat('ABPROOFER $outpdf LAKEOFFIRE ',sd:current-page())" />
 		
 			<ClearPage openon="right" pagetype="$page1colright"/>
-			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_MAP_WORLD' height='$MARGIN_MAPS_HEIGHT' width='$MARGIN_MAPS_WIDTH' clip='no' description="Great Commission world map" /></PlaceObject>
+			<PlaceObject row="1" column="1" background='full' background-color='white' frame='solid' framecolor='black' rulewidth='1pt'><Image file='$PIX_MAP_WORLD' height='$MARGIN_MAPS_HEIGHT' width='$MARGIN_MAPS_WIDTH' clip='no' description="Great Commission world map and command from Matthew 28:19" language='en-US' /></PlaceObject>
 			<PlaceObject row="$MARGIN_MAPS_HEIGHT" column="$MARGIN_MAPS_COLUMN" rotate="-90" allocate="no"><Textblock width='$MARGIN_MAPS_HEIGHT_W'>$mat28_19</Textblock></PlaceObject>
 			<Message select="concat('ABPROOFER $outpdf MAP5 ',sd:current-page())" />
 		</Otherwise>
@@ -2083,7 +2073,7 @@ $fonts
 		<Case test="\$gotold='true'">
 			<PlaceObject row="8" column="$MARGIN_TOCS_LEFT" allocate="no"><Textblock fontfamily="FF-TOCS" textformat="toc" width="37"><Paragraph $bidi_table>
 				<B>$w_old2</B><Br /><Br />
-				<ForAll select="oldtoc"><Span language="{@LANG}"><Value select="@BOOK" /></Span><Value select="' '" /><HSpace leader="."/><Fontface fontfamily="FF-TNUM"><Value select="@PAGE" /></Fontface><Br /></ForAll>
+				<ForAll select="oldtoc"><Value select="@BOOK" /><Value select="' '" /><HSpace leader="."/><Fontface fontfamily="FF-TNUM"><Value select="@PAGE" /></Fontface><Br /></ForAll>
 			</Paragraph></Textblock></PlaceObject>
 		</Case>
 	</Switch>
@@ -2091,13 +2081,13 @@ $fonts
 		<Case test="\$gotold='true' and \$gotnew='true'">
 			<PlaceObject row="8" column="$MARGIN_TOCS_RIGHT" allocate="no"><Textblock fontfamily="FF-TOCS" textformat="toc" width="37"><Paragraph $bidi_table>
 				<B>$w_new2</B><Br /><Br />
-				<ForAll select="newtoc"><Span language="{@LANG}"><Value select="@BOOK" /></Span><Value select="' '" /><HSpace leader="."/><Fontface fontfamily="FF-TNUM"><Value select="@PAGE" /></Fontface><Br /></ForAll>
+				<ForAll select="newtoc"><Value select="@BOOK" /><Value select="' '" /><HSpace leader="."/><Fontface fontfamily="FF-TNUM"><Value select="@PAGE" /></Fontface><Br /></ForAll>
 			</Paragraph></Textblock></PlaceObject>
 		</Case>
 		<Case test="\$gotnew='true'">
 			<PlaceObject row="8" column="$MARGIN_TOCS_MID" allocate="no"><Textblock fontfamily="FF-TOCS" textformat="toc" width="37"><Paragraph $bidi_table>
 				<B>$w_new2</B><Br /><Br />
-				<ForAll select="newtoc"><Span language="{@LANG}"><Value select="@BOOK" /></Span><Value select="' '" /><HSpace leader="."/><Fontface fontfamily="FF-TNUM"><Value select="@PAGE" /></Fontface><Br /></ForAll>
+				<ForAll select="newtoc"><Value select="@BOOK" /><Value select="' '" /><HSpace leader="."/><Fontface fontfamily="FF-TNUM"><Value select="@PAGE" /></Fontface><Br /></ForAll>
 			</Paragraph></Textblock></PlaceObject>
 		</Case>
 	</Switch>
@@ -2141,7 +2131,7 @@ $fonts
 <Switch><Case test="'$format'='PODJO' and \$bookenglish='Revelation'">	
 	<!-- BIBLE PICTURE -->
 	<ClearPage openon="left" pagetype="$page1colleft" skippagetype="$page1colright"/>	
-	<PlaceObject row="1" column="1"><Image file='$PIX_END' width='$MARGIN_SINGLE_WIDTH' description="Glory and The New Jerusalem" /></PlaceObject>
+	<PlaceObject row="1" column="1"><Image file='$PIX_END' width='$MARGIN_SINGLE_WIDTH' description="Future Glory and The New Jerusalem in Revelation 21:2-3" language='en-US' /></PlaceObject>
 	<PlaceObject row="105" column="5"><Textblock width="69">$rev21_2_3</Textblock></PlaceObject>
 	<Message select="concat('ABPROOFER $outpdf END-PIX ',sd:current-page())" />
 </Case></Switch>
@@ -2170,11 +2160,11 @@ $fonts
 					<ForAll select="*">
 						<Switch>
 							<Case test="@V=1">						</Case>
-							<Case test="@class='vn' and @V!=1">		<Span $versenumberlanguage class='vn'><Fontface fontfamily="FF-Bnum"><B><Value select="."/></B></Fontface></Span></Case>
-							<Case test="@class='vna' and @V!=1">	<Span $versenumberlanguage class='vna'><Fontface fontfamily="FF-Bnum"><B><Value select="."/></B></Fontface></Span></Case>
+							<Case test="@class='vn' and @V!=1">		<Span class='vn'><Fontface fontfamily="FF-Bnum"><B><Value select="."/></B></Fontface></Span></Case>
+							<Case test="@class='vna' and @V!=1">	<Span class='vna'><Fontface fontfamily="FF-Bnum"><B><Value select="."/></B></Fontface></Span></Case>
 							<Case test="@class='v'">				<Span class='v'><Value select="."/></Span></Case>
 							<Case test="@class='va'">				<Span class='va'><Value select="."/></Span></Case>
-							<Case test="@class='vo'">				<Span language='English (USA)' class='vo'><Fontface fontfamily="FF-Bnot"><B><Value select="."/></B></Fontface></Span></Case>
+							<Case test="@class='vo'">				<Span language='en-US' class='vo'><Fontface fontfamily="FF-Bnot"><B><Value select="."/></B></Fontface></Span></Case>
 							<Otherwise>								<Message select="'ERROR, BAD DATA FILE TAG'" errorcode='1' exit='yes' /></Otherwise>
 						</Switch>
 					</ForAll>
@@ -2210,11 +2200,11 @@ $fonts
 				<ForAll select="*">
 					<Switch>
 						<Case test="empty(@R) or @R!=1"></Case>
-						<Case test="@class='vn'"><Span $versenumberlanguage class='vn'><Fontface fontfamily="FF-Bnum"><B><Value select="\$chap"/><Value select="':'"/><Value select="normalize-space(.)"/><Value>&#xa0;&#xa0;</Value></B></Fontface></Span></Case>
-						<Case test="@class='vna'"><Span $versenumberlanguage class='vna'><Fontface fontfamily="FF-Bnum"><B><Value select="\$chap"/><Value select="':'"/><Value select="normalize-space(.)"/><Value>&#xa0;&#xa0;</Value></B></Fontface></Span></Case>
+						<Case test="@class='vn'"><Span class='vn'><Fontface fontfamily="FF-Bnum"><B><Value select="\$chap"/><Value select="':'"/><Value select="normalize-space(.)"/><Value>&#xa0;&#xa0;</Value></B></Fontface></Span></Case>
+						<Case test="@class='vna'"><Span class='vna'><Fontface fontfamily="FF-Bnum"><B><Value select="\$chap"/><Value select="':'"/><Value select="normalize-space(.)"/><Value>&#xa0;&#xa0;</Value></B></Fontface></Span></Case>
 						<Case test="@class='v'"><Span class='v'><Value select="."/></Span></Case>
 						<Case test="@class='va'"><Span class='va'><Value select="."/></Span></Case>
-						<Case test="@class='vo'"><Span language='English (USA)' class='vo'><Fontface fontfamily="FF-Bnot"><B><Value select="."/></B></Fontface></Span></Case>
+						<Case test="@class='vo'"><Span language='en-US' class='vo'><Fontface fontfamily="FF-Bnot"><B><Value select="."/></B></Fontface></Span></Case>
 					</Switch>
 				</ForAll>
 			</Paragraph>
@@ -2289,8 +2279,12 @@ EOT;
 
 function AION_LOOP_PDF_POD_LAYOUT_EPUB($versions,$forprint,$default,$newtonly,$format,$numarialfont,$outpdf) {
 // settings	
-$language	= trim(!empty($forprint['LANGUAGE'])	? $forprint['LANGUAGE']		: $default['LANGUAGE']		);
-$langspeed	= trim(!empty($forprint['LANGSPEED'])	? "language='".$forprint['LANGSPEED']."'"	: ""		);
+$langforeign= (!empty($versions['LANGUAGE'])		? trim($versions['LANGUAGE'])			: 'English'		);
+$language	= trim(!empty($versions['LANGUAGEENGLISH'])	? $versions['LANGUAGEENGLISH']		: 'English'		);
+$langiso	= (!empty($versions['LANGUAGECODEISO'])	? trim($versions['LANGUAGECODEISO'])	: 'en-US'		);
+$langspeed	= "language='$langiso'";
+
+$bible		= $forprint['BIBLE'];
 $yesnew		= trim(!empty($forprint['YESNEW'])		? $forprint['YESNEW']		: $default['YESNEW']		);
 $rtl		= trim(!empty($forprint['RTL'])			? $forprint['RTL']			: $default['RTL']			);
 $font		= trim(!empty($forprint['FONT'])		? $forprint['FONT']			: $default['FONT']			);
@@ -2329,38 +2323,38 @@ $w_budge	= trim(!empty($forprint['W_BUDGE'])		? $forprint['W_BUDGE']		: $default
 $bidi_right	= ($rtl=="TRUE" && !empty($w_free.$w_aka) ? 'bidi="yes" direction="rtl"' : '' ); // very kludgey thing to do, but RTL bibles with default English free and aka must set this to ''
 $bidi_title	= ($rtl=="TRUE" ? 'bidi="yes"' : '' );
 // cover words
+// cover words
 $w_worl	=
-	($w_font=='FOREIGN' && !empty($w_worl)
+	($w_font=='FOREIGN' && !empty($w_worl) && $w_worl != $default['W_WORL']
 	? "<Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_worl</Value></Fontface></Span>"
-	: (!empty($w_worl)
+	: (!empty($w_worl) && $w_worl != $default['W_WORL']
 	? "<Span $langspeed><Value>$w_worl</Value></Span>"
-	: "<Span language='English (USA)'><Value>The world’s first Holy Bible untranslation</Value></Span>"));
+	: "<Value>The World’s First Holy Bible Untranslation</Value>"));
 $w_free	=
-	($w_font=='FOREIGN' && !empty($w_free)
+	($w_font=='FOREIGN' && !empty($w_free) && $w_free != $default['W_FREE']
 	? "<Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_free</Value></Fontface></Span>"
-	: (!empty($w_free)
+	: (!empty($w_free) && $w_free != $default['W_FREE']
 	? "<Span $langspeed><Value>$w_free</Value></Span>"
-	: "<Span language='English (USA)'><Value>100% free to copy and print</Value></Span>"));
-$w_akaEng = FALSE;
+	: "<Value>100% Free to Copy and Print</Value>"));
 $w_aka	=
-	($w_font=='FOREIGN' && !empty($w_aka)
+	($w_font=='FOREIGN' && !empty($w_aka) && $w_aka != $default['W_AKA']
 	? "<Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_aka</Value></Fontface></Span>"
-	: (!empty($w_aka)
+	: (!empty($w_aka) && $w_aka != $default['W_AKA']
 	? "<Span $langspeed><Value>$w_aka</Value></Span>"
-	: ($w_akaEng="<Span language='English (USA)'><Value>also known as</Value></Span>")));
+	: "<Value>Also Known As</Value>"));
 $w_purp	=
 	($w_purp=="SKIP"
 	? ""
-	: ($rtl=='TRUE' && !empty($w_purp)
-	? "<Span language='English (USA)'><Value> \" </Value></Span><Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_purp</Value></Fontface></Span><Span language='English (USA)'><Value> \" </Value></Span>"
-	: ($w_font=='FOREIGN' && !empty($w_purp)
-	? "<Span language='English (USA)'><Value> “ </Value></Span><Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_purp</Value></Fontface></Span><Span language='English (USA)'><Value> ”</Value></Span>"
-	: (!empty($w_purp)
-	? "<Span language='English (USA)'><Value> “ </Value></Span><Span $langspeed><Value>$w_purp</Value></Span><Span language='English (USA)'><Value> ”</Value></Span>"
-	: "<Span language='English (USA)'><Value> “ The Purple Bible ”</Value></Span>"))));
+	: ($rtl=='TRUE' && !empty($w_purp) && $w_purp != $default['W_PURP']
+	? "<Value> \" </Value><Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_purp</Value></Fontface></Span><Value> \" </Value>"
+	: ($w_font=='FOREIGN' && !empty($w_purp) && $w_purp != $default['W_PURP']
+	? "<Value> “ </Value><Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_purp</Value></Fontface></Span><Value> ”</Value>"
+	: (!empty($w_purp) && $w_purp != $default['W_PURP']
+	? "<Span $langspeed><Value> “ $w_purp ”</Value></Span>"
+	: "<Value> “ The Purple Bible ”</Value>"))));
 $w_akapurp = (empty($w_purp) ? $w_aka : "$w_aka".($w_budge ? "<Br />" : "<Value> </Value>")."$w_purp");
 // arial font for numbers, percents, hyphen, space
-if ($w_font=='FOREIGN' && (!($w_free=preg_replace("/([\-0-9:% ]{3,})/","</Value><Span language='English (USA)'><Fontface fontfamily='FF-Btex'><Value> $1 </Value></Fontface></Span><Value>",$w_free,-1,$count)) || $count>1)) { AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
+if ($w_font=='FOREIGN' && (!($w_free=preg_replace("/([\-0-9:% ]{3,})/","</Value><Span language='en-US'><Fontface fontfamily='FF-Btex'><Value> $1 </Value></Fontface></Span><Value>",$w_free,-1,$count)) || $count>1)) { AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
 // stuff
 $PIX_COVER = 'COVER-web.jpg';
 //$PIX_COVER = 'COVER.jpg';
@@ -2369,13 +2363,12 @@ $MARGIN_ONLINE_BLURB_NUDGE	= 115 - (empty($w_nudge) ? 0 : $w_nudge);
 $fonts = AION_LOOP_PDF_POD_FONTS($font,$bsize,$bleading,$tsize,$tleading,$rsize,$rleading,$size,$leading,$numarialfont,$footsize,$backvl,$backtl,$backal,$backll,$headfont,$pixtext,$pixlead,$intext,$inlead);
 // title page
 $versionFO_TI = "<Span $langspeed><Fontface fontfamily='$versionff'><Value>$version</Value></Fontface></Span>";
-$versionEN_TI = ($version == $versionE ? "" : "<Br /><Span language='English (USA)'><Fontface fontfamily='FF-VerE'><Value>$versionE</Value></Fontface></Span>" );
+$versionEN_TI = ($version == $versionE ? "" : "<Br /><Span language='en-US'><Fontface fontfamily='FF-VerE'><Value>$versionE</Value></Fontface></Span>" );
 
 return <<<EOT
 <?xml version="1.0" encoding="UTF-8"?>
 <Layout xmlns="urn:speedata.de:2009/publisher/en" xmlns:sd="urn:speedata:2009/publisher/functions/en">
-<Options reportmissingglyphs="warning" mainlanguage="English (USA)" />
-<Options html="off"/>
+<Options reportmissingglyphs="warning" html="off" mainlanguage="en-US" />
 $fonts
 
 <!-- DEFINE FORMATS -->
@@ -2398,11 +2391,11 @@ $fonts
 		<Fontface fontfamily="FF-AioE"><Value>Edition</Value></Fontface>
 		<Fontface fontfamily="FF-AioR"><Value>®</Value></Fontface>
 	</Paragraph></Textblock></PlaceObject>
-	<PlaceObject row="62" column="1"><Textblock><Paragraph language="English (USA)" textformat="right" color="white" $bidi_title>
+	<PlaceObject row="62" column="1"><Textblock><Paragraph textformat="right" color="white" $bidi_title>
 		$versionFO_TI
 		$versionEN_TI
 	</Paragraph></Textblock></PlaceObject>
-	<PlaceObject row="$MARGIN_ONLINE_BLURB_NUDGE" column="1"><Textblock><Paragraph language="English (USA)" textformat="right" color="white" fontfamily="FF-Btex" $bidi_right>
+	<PlaceObject row="$MARGIN_ONLINE_BLURB_NUDGE" column="1"><Textblock><Paragraph textformat="right" color="white" fontfamily="FF-Btex" $bidi_right>
 		<Value>AionianBible.org</Value><Br />
 		$w_worl<Br />
 		$w_free<Br />
@@ -2418,11 +2411,14 @@ EOT;
 
 function AION_LOOP_PDF_POD_LAYOUT_COPY($versions,$forprint,$default,$newtonly,$numarialfont) {
 global $speedata_version;
-// settings	
+// settings
+$langforeign= (!empty($versions['LANGUAGE'])		? trim($versions['LANGUAGE'])			: 'English'		);
+$language	= trim(!empty($versions['LANGUAGEENGLISH'])	? $versions['LANGUAGEENGLISH']		: 'English'		);
+$langiso	= (!empty($versions['LANGUAGECODEISO'])	? trim($versions['LANGUAGECODEISO'])	: 'en-US'		);
+$langspeed	= "language='$langiso'";
+
+$bible		= $forprint['BIBLE'];
 $bcopyright	= (empty($versions['ABCOPYRIGHT'])		? ("Creative Commons Attribution 4.0 International, 2018-".date("Y")) : $versions['ABCOPYRIGHT']);
-$language	= trim(!empty($forprint['LANGUAGE'])	? $forprint['LANGUAGE']		: $default['LANGUAGE']		);
-$langenglish= (!empty($versions['LANGUAGEENGLISH'])	? trim($versions['LANGUAGEENGLISH']): NULL				);
-$langspeed	= trim(!empty($forprint['LANGSPEED'])	? "language='".$forprint['LANGSPEED']."'"	: ""		);
 $country	= (!empty($versions['COUNTRY'])			? trim($versions['COUNTRY']): NULL						);
 $yesnew		= trim(!empty($forprint['YESNEW'])		? $forprint['YESNEW']		: $default['YESNEW']		);
 $rtl		= trim(!empty($forprint['RTL'])			? $forprint['RTL']			: $default['RTL']			);
@@ -2459,7 +2455,7 @@ $bidi_title	= ($rtl=="TRUE" ? 'bidi="yes"' : '' );
 $fonts = AION_LOOP_PDF_POD_FONTS($font,$bsize,$bleading,$tsize,$tleading,$rsize,$rleading,$size,$leading,$numarialfont,$footsize,$backvl,$backtl,$backal,$backll,$headfont,$pixtext,$pixlead,$intext,$inlead);
 // options
 $versionsMETA = "Holy Bible Aionian Edition, $versionE";
-$keywordsMETA = (empty($language) ? "English" : $language) . ", Holy Bible, Christian, Scriptures, Aionian, Aion, Aionios, eleese, Hades, Gehenna, Tartarus, Abyss, Lake of Fire, Aiōn, Aiōnios, eleēsē, Aïdios, Sheol, Hadēs, Geenna, Tartaroō, Abyssos, Limnē Pyr, Purple Bible, Untranslation";
+$keywordsMETA = "$language, Holy Bible, Christian, Scriptures, Aionian, Aion, Aionios, eleese, Hades, Gehenna, Tartarus, Abyss, Lake of Fire, Aiōn, Aiōnios, eleēsē, Aïdios, Sheol, Hadēs, Geenna, Tartaroō, Abyssos, Limnē Pyr, Purple Bible, Untranslation";
 // copyright
 $versionFO_CP = "<Span $langspeed><Fontface fontfamily='$copyff'><Value>$version</Value></Fontface></Span>";
 $versionEN_CP = ($version == $versionE ? "" : "<Br /><Fontface fontfamily='FF-Copy'><Value>$versionE</Value></Fontface>" );
@@ -2502,9 +2498,8 @@ $helpneeded = "<Value>We pray for a modern Creative Commons translation in every
 return <<<EOT
 <?xml version="1.0" encoding="UTF-8"?>
 <Layout xmlns="urn:speedata.de:2009/publisher/en" xmlns:sd="urn:speedata:2009/publisher/functions/en">
-<PDFOptions author="Nainoia Inc" creator="ABCMS" producer="$speedata_version" title="$versionsMETA" copyright="$bcopyright" subject="The World's First Holy Bible Untranslation, the Gospel of Jesus Christ" keywords="$keywordsMETA" displaymode="bookmarks" pagelayout="singlepage"/>
-<Options reportmissingglyphs="warning" mainlanguage="English (USA)" />
-<Options html="off"/>
+<PDFOptions author="Nainoia Inc" creator="ABCMS" producer="$speedata_version" title="$versionsMETA" copyright="$bcopyright" subject="The World’s First Holy Bible Untranslation, the Gospel of Jesus Christ" keywords="$keywordsMETA" displaymode="bookmarks" pagelayout="singlepage"/>
+<Options reportmissingglyphs="warning" html="off" mainlanguage="en-US" />
 $fonts
 
 <!-- DEFINE FORMATS -->
@@ -2538,12 +2533,12 @@ $fonts
 
 	<!-- BIBLE COPYRIGHT -->
 	<PlaceObject row="$copyright_row" column="1"><Textblock>
-		<Paragraph language="English (USA)" textformat="center" $bidi_title><Fontface fontfamily='FF-Copy'>
+		<Paragraph textformat="center" $bidi_title><Fontface fontfamily='FF-Copy'>
 			<I><Value>Holy Bible Aionian Edition®</Value></I><Br />
 			$versionFO_CP
 			$versionEN_CP
 			$versionNT_CP
-			<Br /><Value>Language: $langenglish</Value>
+			<Br /><Value>Language: $language</Value>
 			<Br /><Value>$country</Value>
 		</Fontface></Paragraph><Paragraph textformat="centerpad"><Fontface fontfamily='FF-Copy'>
 			$versionSS_CP
@@ -2575,11 +2570,14 @@ EOT;
 
 function AION_LOOP_PDF_POD_LAYOUT_COVR($versions,$forprint,$default,$bodyfile,$newtonly,$numarialfont,$isbnpix,$isbntype,$hardmargin) {
 global $speedata_version;
-// settings	
-$bcopyright	= (empty($versions['ABCOPYRIGHT'])		? ("Creative Commons Attribution 4.0 International, 2018-".date("Y")) : $versions['ABCOPYRIGHT']);
+// settings
+$langforeign= (!empty($versions['LANGUAGE'])		? trim($versions['LANGUAGE'])			: 'English'		);
+$language	= trim(!empty($versions['LANGUAGEENGLISH'])	? $versions['LANGUAGEENGLISH']		: 'English'		);
+$langiso	= (!empty($versions['LANGUAGECODEISO'])	? trim($versions['LANGUAGECODEISO'])	: 'en-US'		);
+$langspeed	= "language='$langiso'";
+
 $bible		= $forprint['BIBLE'];
-$language	= trim(!empty($forprint['LANGUAGE'])	? $forprint['LANGUAGE']		: $default['LANGUAGE']		);
-$langspeed	= trim(!empty($forprint['LANGSPEED'])	? "language='".$forprint['LANGSPEED']."'"	: ""		);
+$bcopyright	= (empty($versions['ABCOPYRIGHT'])		? ("Creative Commons Attribution 4.0 International, 2018-".date("Y")) : $versions['ABCOPYRIGHT']);
 $yesnew		= trim(!empty($forprint['YESNEW'])		? $forprint['YESNEW']		: $default['YESNEW']		);
 $rtl		= trim(!empty($forprint['RTL'])			? $forprint['RTL']			: $default['RTL']			);
 $font		= trim(!empty($forprint['FONT'])		? $forprint['FONT']			: $default['FONT']			);
@@ -2660,58 +2658,59 @@ $joh3_16 =
 	? "<Span $langspeed><Fontface fontfamily='FF-BakF'><Value>$joh3_16</Value></Fontface></Span>"
 	: (!empty($joh3_16)
 	? "<Span $langspeed><Fontface fontfamily='FF-BakV'><Value>$joh3_16</Value></Fontface></Span>"
-	: "<Span language='English (USA)'><Fontface fontfamily='FF-BakV'><Value>For God so loved the world</Value><Br /><Value>that he gave his only begotten Son</Value><Br /><Value>that whoever believes in him</Value><Br /><Value>should not perish, but have ...</Value></Fontface></Span>"));
+	: "<Fontface fontfamily='FF-BakV'><Value>For God so loved the world</Value><Br /><Value>that he gave his only begotten Son</Value><Br /><Value>that whoever believes in him</Value><Br /><Value>should not perish, but have ...</Value></Fontface>"));
 $w_life	=
 	($w_font=='FOREIGN' && !empty($w_life)
 	? "<Span $langspeed><Fontface fontfamily='FF-AioF'><Value>$w_life</Value></Fontface></Span>"
 	: (!empty($w_life)
 	? "<Span $langspeed><Fontface fontfamily='FF-AioL'><Value>$w_life</Value></Fontface></Span>"
-	: "<Span language='English (USA)'><Fontface fontfamily='FF-AioL'><Value>Life</Value></Fontface></Span>"));
+	: "<Fontface fontfamily='FF-AioL'><Value>Life</Value></Fontface>"));
 $w_life	=
 	($w_lifex
 	? "$w_life<Br /><Fontface fontfamily='FF-AioB'><Value>Aionian!</Value></Fontface>"
 	: ($rtl=="TRUE"
-	? "<Span language='English (USA)'><Fontface fontfamily='FF-AioB'><Value>Aionian</Value></Fontface></Span><Br /><Span language='English (USA)'><Fontface fontfamily='FF-AioX'><Value>!</Value></Fontface></Span>$w_life"
-	: "<Span language='English (USA)'><Fontface fontfamily='FF-AioB'><Value>Aionian</Value></Fontface></Span><Br />$w_life<Span language='English (USA)'><Fontface fontfamily='FF-AioX'><Value>!</Value></Fontface></Span>"));
+	? "<Fontface fontfamily='FF-AioB'><Value>Aionian</Value></Fontface><Br /><Fontface fontfamily='FF-AioX'><Value>!</Value></Fontface>$w_life"
+	: "<Fontface fontfamily='FF-AioB'><Value>Aionian</Value></Fontface><Br />$w_life<Fontface fontfamily='FF-AioX'><Value>!</Value></Fontface>"));
+// cover words
 $w_worl	=
-	($w_font=='FOREIGN' && !empty($w_worl)
+	($w_font=='FOREIGN' && !empty($w_worl) && $w_worl != $default['W_WORL']
 	? "<Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_worl</Value></Fontface></Span>"
-	: (!empty($w_worl)
+	: (!empty($w_worl) && $w_worl != $default['W_WORL']
 	? "<Span $langspeed><Value>$w_worl</Value></Span>"
-	: "<Span language='English (USA)'><Value>The world’s first Holy Bible untranslation</Value></Span>"));
+	: "<Value>The World’s First Holy Bible Untranslation</Value>"));
 $w_free	=
-	($w_font=='FOREIGN' && !empty($w_free)
+	($w_font=='FOREIGN' && !empty($w_free) && $w_free != $default['W_FREE']
 	? "<Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_free</Value></Fontface></Span>"
-	: (!empty($w_free)
+	: (!empty($w_free) && $w_free != $default['W_FREE']
 	? "<Span $langspeed><Value>$w_free</Value></Span>"
-	: "<Span language='English (USA)'><Value>100% free to copy and print</Value></Span>"));
+	: "<Value>100% Free to Copy and Print</Value>"));
 $w_aka	=
-	($w_font=='FOREIGN' && !empty($w_aka)
+	($w_font=='FOREIGN' && !empty($w_aka) && $w_aka != $default['W_AKA']
 	? "<Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_aka</Value></Fontface></Span><Br />"
-	: (!empty($w_aka)
+	: (!empty($w_aka) && $w_aka != $default['W_AKA']
 	? "<Span $langspeed><Value>$w_aka</Value></Span><Br />"
-	: '<Span language="English (USA)"><Value>also known as</Value></Span><Br />'));
+	: "<Value>Also Known As</Value><Br />"));
 $w_purp	=
 	($w_purp=="SKIP"
 	? ""
-	: ($rtl=='TRUE' && !empty($w_purp)
-	? "<Span language='English (USA)'><Value> \" </Value></Span><Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_purp</Value></Fontface></Span><Span language='English (USA)'><Value> \" </Value></Span>"	
-	: ($w_font=='FOREIGN' && !empty($w_purp)
-	? "<Span language='English (USA)'><Value>“ </Value></Span><Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_purp</Value></Fontface></Span><Span language='English (USA)'><Value> ”</Value></Span><Br />"
-	: (!empty($w_purp)
-	? "<Span language='English (USA)'><Value>“ </Value></Span><Span $langspeed><Value>$w_purp</Value></Span><Span language='English (USA)'><Value> ”</Value></Span><Br />"
-	: "<Span language='English (USA)'><Value>“ The Purple Bible ”</Value></Span><Br />"))));
+	: ($rtl=='TRUE' && !empty($w_purp) && $w_purp != $default['W_PURP']
+	? "<Value> \" </Value><Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_purp</Value></Fontface></Span><Value> \" </Value>"
+	: ($w_font=='FOREIGN' && !empty($w_purp) && $w_purp != $default['W_PURP']
+	? "<Value> “ </Value><Span $langspeed><Fontface fontfamily='FF-BteF'><Value>$w_purp</Value></Fontface></Span><Value> ”</Value>"
+	: (!empty($w_purp) && $w_purp != $default['W_PURP']
+	? "<Span $langspeed><Value> “ $w_purp ”</Value></Span>"
+	: "<Value> “ The Purple Bible ”</Value>"))));
 // arial font for numbers, percents, hyphen, space
-if ($w_font=='FOREIGN' && (!($w_free=preg_replace("/([\-0-9:% ]{3,})/","</Value><Span language='English (USA)'><Fontface fontfamily='FF-Btex'><Value> $1 </Value></Fontface></Span><Value>",$w_free,-1,$count)) || $count>1)) { AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
+if ($w_font=='FOREIGN' && (!($w_free=preg_replace("/([\-0-9:% ]{3,})/","</Value><Span language='en-US'><Fontface fontfamily='FF-Btex'><Value> $1 </Value></Fontface></Span><Value>",$w_free,-1,$count)) || $count>1)) { AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }
 // fonts
 $fonts = AION_LOOP_PDF_POD_FONTS($font,$bsize,$bleading,$tsize,$tleading,$rsize,$rleading,$size,$leading,$numarialfont,$footsize,$backvl,$backtl,$backal,$backll,$headfont,$pixtext,$pixlead,$intext,$inlead);
 // options
 $versionsMETA = "Holy Bible Aionian Edition, $versionE";
-$keywordsMETA = (empty($language) ? "English" : $language) . ", Holy Bible, Christian, Scriptures, Aionian, Aion, Aionios, eleese, Hades, Gehenna, Tartarus, Abyss, Lake of Fire, Aiōn, Aiōnios, eleēsē, Aïdios, Sheol, Hadēs, Geenna, Tartaroō, Abyssos, Limnē Pyr, Purple Bible, Untranslation";
+$keywordsMETA = "$language, Holy Bible, Christian, Scriptures, Aionian, Aion, Aionios, eleese, Hades, Gehenna, Tartarus, Abyss, Lake of Fire, Aiōn, Aiōnios, eleēsē, Aïdios, Sheol, Hadēs, Geenna, Tartaroō, Abyssos, Limnē Pyr, Purple Bible, Untranslation";
 // title page
 $versionFO_TI = "<Span $langspeed><Fontface fontfamily='$versionff'><Value>$version</Value></Fontface></Span>";
-$versionEN_TI = ($version == $versionE ? "" : "<Br /><Span language='English (USA)'><Fontface fontfamily='FF-VerE'><Value>$versionE</Value></Fontface></Span>" );
-$versionNT_TI = (!$newtonly ? "" : "<Br /><Span language='English (USA)'><Fontface fontfamily='FF-VerE'><Value>$newtonly</Value></Fontface></Span>");
+$versionEN_TI = ($version == $versionE ? "" : "<Br /><Fontface fontfamily='FF-VerE'><Value>$versionE</Value></Fontface>" );
+$versionNT_TI = (!$newtonly ? "" : "<Br /><Fontface fontfamily='FF-VerE'><Value>$newtonly</Value></Fontface>");
 // Binding version name
 $versionEN_BI = (!$newtonly ? $versionE : ($newtonly=="New Testament" ? "$versionE NT" : "$versionE 22"));
 // isbn
@@ -2727,9 +2726,8 @@ if ($rtl!="TRUE") {
 return <<<EOT
 <?xml version="1.0" encoding="UTF-8"?>
 <Layout xmlns="urn:speedata.de:2009/publisher/en" xmlns:sd="urn:speedata:2009/publisher/functions/en">
-<PDFOptions author="Nainoia Inc" creator="ABCMS" producer="$speedata_version" title="$versionsMETA" copyright="$bcopyright" subject="The World's First Holy Bible Untranslation, the Gospel of Jesus Christ" keywords="$keywordsMETA" displaymode="bookmarks" pagelayout="singlepage"/>
-<Options reportmissingglyphs="warning" mainlanguage="English (USA)" />
-<Options html="off"/>
+<PDFOptions author="Nainoia Inc" creator="ABCMS" producer="$speedata_version" title="$versionsMETA" copyright="$bcopyright" subject="The World’s First Holy Bible Untranslation, the Gospel of Jesus Christ" keywords="$keywordsMETA" displaymode="bookmarks" pagelayout="singlepage"/>
+<Options reportmissingglyphs="warning" html="off" mainlanguage="en-US" />
 $fonts
 
 <!-- DEFINE FORMATS -->
@@ -2806,18 +2804,18 @@ $fonts
 	<SetVariable variable="ylocation" select="(1.375 + $hardmargin)"/>
 	<PlaceObject row="{\$ylocation} in" column="{\$xlocation} in" background='full' background-color='purpledark' allocate="no">
 	<Table width='4.75in' stretch='max' padding='0.125in'><Tr><Td>
-	<Paragraph language="English (USA)" textformat="center" color='white' fontfamily="FF-Btex">
+	<Paragraph textformat="center" color='white' fontfamily="FF-Btex">
 	$joh3_16<Br />
 	$w_life<Br />
 	<Image width="4in" height="1pt" file="COVER-rule-purplelight.jpg" />
 	</Paragraph>
-	<Paragraph language="English (USA)" textformat="centerpad" color='white' fontfamily="FF-Btex">
+	<Paragraph textformat="centerpad" color='white' fontfamily="FF-Btex">
 	$w_worl<Br />
 	$w_free<Br />
 	<Value>AionianBible.org</Value><Br />
 	<Value>Nainoia Inc</Value>
 	</Paragraph>
-	<Paragraph language="English (USA)" textformat="centerpad" color='white' fontfamily="FF-Btex">
+	<Paragraph textformat="centerpad" color='white' fontfamily="FF-Btex">
 	$w_aka
 	$w_purp
 	</Paragraph></Td></Tr></Table>
@@ -2948,11 +2946,11 @@ $fonts
 
 	<!-- TITLE continued -->
 	<SetVariable variable="ylocation" select="(7.125 + $hardmargin)"/>
-	<PlaceObject row="{\$ylocation} in" column="0 in" allocate="no"><Textblock width='{\$xlocation} in'><Paragraph language="English (USA)" textformat="right" color='white' $bidi_title>
+	<PlaceObject row="{\$ylocation} in" column="0 in" allocate="no"><Textblock width='{\$xlocation} in'><Paragraph textformat="right" color='white' $bidi_title>
 		$versionFO_TI
 		$versionEN_TI
 		$versionNT_TI
-		<Br /><Span language='English (USA)'><Fontface fontfamily='FF-VerE'><I><Value>- Nainoia Inc</Value></I></Fontface></Span>
+		<Br /><Fontface fontfamily='FF-VerE'><I><Value>- Nainoia Inc</Value></I></Fontface>
 	</Paragraph></Textblock></PlaceObject>
 	
 </Record>
@@ -2963,9 +2961,8 @@ else {
 return <<<EOT
 <?xml version="1.0" encoding="UTF-8"?>
 <Layout xmlns="urn:speedata.de:2009/publisher/en" xmlns:sd="urn:speedata:2009/publisher/functions/en">
-<PDFOptions author="Nainoia Inc" creator="ABCMS" producer="$speedata_version" title="$versionsMETA" copyright="$bcopyright" subject="The World's First Holy Bible Untranslation, the Gospel of Jesus Christ" keywords="$keywordsMETA" displaymode="bookmarks" pagelayout="singlepage"/>
-<Options reportmissingglyphs="warning" mainlanguage="English (USA)" />
-<Options html="off"/>
+<PDFOptions author="Nainoia Inc" creator="ABCMS" producer="$speedata_version" title="$versionsMETA" copyright="$bcopyright" subject="The World’s First Holy Bible Untranslation, the Gospel of Jesus Christ" keywords="$keywordsMETA" displaymode="bookmarks" pagelayout="singlepage"/>
+<Options reportmissingglyphs="warning" html="off" mainlanguage="en-US" />
 $fonts
 
 <!-- DEFINE FORMATS -->
@@ -3048,11 +3045,11 @@ $fonts
 
 	<!-- TITLE continued -->
 	<SetVariable variable="ylocation" select="(7.125 + $hardmargin)"/>
-	<PlaceObject row="{\$ylocation} in" column="{\$xlocation} in" allocate="no"><Textblock width='5.5in'><Paragraph language="English (USA)" textformat="left" color='white' $bidi_title>
+	<PlaceObject row="{\$ylocation} in" column="{\$xlocation} in" allocate="no"><Textblock width='5.5in'><Paragraph textformat="left" color='white' $bidi_title>
 		$versionFO_TI
 		$versionEN_TI
 		$versionNT_TI
-		<Br /><Span language='English (USA)'><Fontface fontfamily='FF-VerE'><I><Value>- Nainoia Inc</Value></I></Fontface></Span>
+		<Br /><Fontface fontfamily='FF-VerE'><I><Value>- Nainoia Inc</Value></I></Fontface>
 	</Paragraph></Textblock></PlaceObject>
 	
 	<!-- BINDING -->
@@ -3168,18 +3165,18 @@ $fonts
 	<SetVariable variable="ylocation" select="(1.375 + $hardmargin)"/>
 	<PlaceObject row="{\$ylocation} in" column="{\$xlocation} in" background='full' background-color='purpledark' allocate="no">
 	<Table width='4.75in' stretch='max' padding='0.125in'><Tr><Td>
-	<Paragraph language="English (USA)" textformat="center" color='white' fontfamily="FF-Btex" $bidi_center>
+	<Paragraph textformat="center" color='white' fontfamily="FF-Btex" $bidi_center>
 	$joh3_16<Br />
 	$w_life<Br />
 	<Image width="4in" height="1pt" file="COVER-rule-purplelight.jpg"/>
 	</Paragraph>
-	<Paragraph language="English (USA)" textformat="centerpad" color='white' fontfamily="FF-Btex" $bidi_center>
+	<Paragraph textformat="centerpad" color='white' fontfamily="FF-Btex" $bidi_center>
 	$w_worl<Br />
 	$w_free<Br />
 	<Value>AionianBible.org</Value><Br />
 	<Value>Nainoia Inc</Value>
 	</Paragraph>
-	<Paragraph language="English (USA)" textformat="centerpad" color='white' fontfamily="FF-Btex" $bidi_center>
+	<Paragraph textformat="centerpad" color='white' fontfamily="FF-Btex" $bidi_center>
 	$w_aka
 	$w_purp
 	</Paragraph></Td></Tr></Table>
@@ -3300,16 +3297,16 @@ $loadfontfile = (
 // Gentium
 ($font == "Gentium" ?
 "<LoadFontfile name=\"FB-REGU\" filename=\"gentiumplus-r.ttf\"/>
- <LoadFontfile name=\"FB-BOLD\" filename=\"gentiumplus-r.ttf\"/>
+ <LoadFontfile name=\"FB-BOLD\" filename=\"gentiumplus-br.ttf\"/>
  <LoadFontfile name=\"FB-ITAL\" filename=\"gentiumplus-i.ttf\"/>
- <LoadFontfile name=\"FB-BOIT\" filename=\"gentiumplus-i.ttf\"/>"
+ <LoadFontfile name=\"FB-BOIT\" filename=\"gentiumplus-bi.ttf\"/>"
 :
 // GentiumEzra
 ($font == "GentiumEzra" ?
 "<LoadFontfile name=\"FB-REGU\" filename=\"gentiumplus-r.ttf\"><Fallback filename=\"ezra_sil.ttf\" /></LoadFontfile>
- <LoadFontfile name=\"FB-BOLD\" filename=\"gentiumplus-r.ttf\"><Fallback filename=\"ezra_sil.ttf\" /></LoadFontfile>
+ <LoadFontfile name=\"FB-BOLD\" filename=\"gentiumplus-br.ttf\"><Fallback filename=\"ezra_sil.ttf\" /></LoadFontfile>
  <LoadFontfile name=\"FB-ITAL\" filename=\"gentiumplus-i.ttf\"><Fallback filename=\"ezra_sil.ttf\" /></LoadFontfile>
- <LoadFontfile name=\"FB-BOIT\" filename=\"gentiumplus-i.ttf\"><Fallback filename=\"ezra_sil.ttf\" /></LoadFontfile>"
+ <LoadFontfile name=\"FB-BOIT\" filename=\"gentiumplus-bi.ttf\"><Fallback filename=\"ezra_sil.ttf\" /></LoadFontfile>"
 :
 // Gujarati
 ($font == "Gujarati" ?
@@ -3321,9 +3318,9 @@ $loadfontfile = (
 // Gujarati
 ($font == "GujaratiPlus" ?
 "<LoadFontfile name=\"FB-REGU\" filename=\"notoserifgujarati-regular.ttf\"><Fallback filename=\"gentiumplus-r.ttf\" /></LoadFontfile>
- <LoadFontfile name=\"FB-BOLD\" filename=\"notoserifgujarati-bold.ttf\"><Fallback filename=\"gentiumplus-r.ttf\" /></LoadFontfile>
+ <LoadFontfile name=\"FB-BOLD\" filename=\"notoserifgujarati-bold.ttf\"><Fallback filename=\"gentiumplus-br.ttf\" /></LoadFontfile>
  <LoadFontfile name=\"FB-ITAL\" filename=\"notoserifgujarati-regular.ttf\"><Fallback filename=\"gentiumplus-i.ttf\" /></LoadFontfile>
- <LoadFontfile name=\"FB-BOIT\" filename=\"notoserifgujarati-bold.ttf\"><Fallback filename=\"gentiumplus-i.ttf\" /></LoadFontfile>"
+ <LoadFontfile name=\"FB-BOIT\" filename=\"notoserifgujarati-bold.ttf\"><Fallback filename=\"gentiumplus-bi.ttf\" /></LoadFontfile>"
 :
 // Hindi / Urdu
 ($font == "Hindi" ?
@@ -3342,9 +3339,9 @@ $loadfontfile = (
 // Kannada
 ($font == "KannadaPlus" ?
 "<LoadFontfile name=\"FB-REGU\" filename=\"notoserifkannada-regular.ttf\"><Fallback filename=\"gentiumplus-r.ttf\" /></LoadFontfile>
- <LoadFontfile name=\"FB-BOLD\" filename=\"notoserifkannada-bold.ttf\"><Fallback filename=\"gentiumplus-r.ttf\" /></LoadFontfile>
+ <LoadFontfile name=\"FB-BOLD\" filename=\"notoserifkannada-bold.ttf\"><Fallback filename=\"gentiumplus-br.ttf\" /></LoadFontfile>
  <LoadFontfile name=\"FB-ITAL\" filename=\"notoserifkannada-regular.ttf\"><Fallback filename=\"gentiumplus-i.ttf\" /></LoadFontfile>
- <LoadFontfile name=\"FB-BOIT\" filename=\"notoserifkannada-bold.ttf\"><Fallback filename=\"gentiumplus-i.ttf\" /></LoadFontfile>"
+ <LoadFontfile name=\"FB-BOIT\" filename=\"notoserifkannada-bold.ttf\"><Fallback filename=\"gentiumplus-bi.ttf\" /></LoadFontfile>"
 :
 // Khmer
 ($font == "Khmer" ?
@@ -3445,9 +3442,9 @@ $loadfontfile = (
 // Telugu
 ($font == "TeluguPlus" ?
 "<LoadFontfile name=\"FB-REGU\" filename=\"notoseriftelugu-regular.ttf\"><Fallback filename=\"gentiumplus-r.ttf\" /></LoadFontfile>
- <LoadFontfile name=\"FB-BOLD\" filename=\"notoseriftelugu-bold.ttf\"><Fallback filename=\"gentiumplus-r.ttf\" /></LoadFontfile>
+ <LoadFontfile name=\"FB-BOLD\" filename=\"notoseriftelugu-bold.ttf\"><Fallback filename=\"gentiumplus-br.ttf\" /></LoadFontfile>
  <LoadFontfile name=\"FB-ITAL\" filename=\"notoseriftelugu-regular.ttf\"><Fallback filename=\"gentiumplus-i.ttf\" /></LoadFontfile>
- <LoadFontfile name=\"FB-BOIT\" filename=\"notoseriftelugu-bold.ttf\"><Fallback filename=\"gentiumplus-i.ttf\" /></LoadFontfile>"
+ <LoadFontfile name=\"FB-BOIT\" filename=\"notoseriftelugu-bold.ttf\"><Fallback filename=\"gentiumplus-bi.ttf\" /></LoadFontfile>"
 :
 // Thai
 ($font == "Thai" ?
@@ -3579,7 +3576,7 @@ function AION_GLOSSARY_REFERENCES_PUT( $bible, $database, $args, $tt22, $langspe
 	$references = "<references_element>\n";
 	foreach($database['T_GLOSSARY_REFERENCES'] as $key => $verse) {
 		$BOOK = $database['T_GLOSSARY_REFERENCES'][$key]['FOREIGN_BOOK'];
-		$LANG = ($BOOK == $database['T_GLOSSARY_REFERENCES'][$key]['ENGLISH_BOOK'] ? "English (USA)" : $langspeed);
+		$LANG = $langspeed;
 		$CHAP = $database['T_GLOSSARY_REFERENCES'][$key]['FOREIGN_CHAPTER'];
 		$VERS = $database['T_GLOSSARY_REFERENCES'][$key]['FOREIGN_VERSE'];
 		$MARK = (empty($database['T_GLOSSARY_REFERENCES'][$key]['MARK']) ? "" : $database['T_GLOSSARY_REFERENCES'][$key]['MARK']);
@@ -3605,9 +3602,9 @@ function AION_GLOSSARY_REFERENCES_PUT( $bible, $database, $args, $tt22, $langspe
 
 
 /*** RESORT HEBREW BIBLE AND OTHERS ***/
-function AION_FILE_BIBLE_RESORT( $forprint, &$database ) {
-	if ($forprint['LANGUAGE']!="Hebrew") { return; }
-	AION_ECHO("WARN! resorting bible: ".$forprint['BIBLE']);
+function AION_FILE_BIBLE_RESORT( $versions, &$database ) {
+	if ($versions['LANGUAGEENGLISH']!="Hebrew") { return; }
+	AION_ECHO("WARN! resorting bible: ".$versions['BIBLE']);
 	$hebrew_map = array(
 '008' => '031',
 '009' => '008',

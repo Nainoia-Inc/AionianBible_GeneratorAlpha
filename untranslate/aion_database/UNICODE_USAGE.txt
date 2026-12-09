@@ -4372,72 +4372,72 @@ Holy-Bible---Chin-Siyin---Siyin-Chin-Bible	120	x	78	Basic Latin 	26	MAR	015	021	
 Holy-Bible---Chin-Siyin---Siyin-Chin-Bible	113	q	71	Basic Latin 	7	ACT	018	002	Taciang Aquila a kici Judah mi khat taw ki mu hi, ama sia Pontus ah a suak hi a, a zi Prisilla taw Italy pan a thet zawk uh ngei ngawl lai hi; banghangziam cile Claudius in Judah mi theampo Rome pan pusuak tu in thupia hi: taciang Paul sia amate kungah hongpai hi.
 Holy-Bible---Chin-Siyin---Siyin-Chin-Bible	70	F	46	Basic Latin 	27	ACT	023	024	Paul i to tu nganhing te zong vaihawmsak vun a, taciang ngam uk Felix tungah bangma tat ngawl in puak vun, ci hi.
 Holy-Bible---Chin-Siyin---Siyin-Chin-Bible	81	Q	51	Basic Latin 	1	ROM	016	023	Ka innteakpa Gaius le pawlpi theampo in hong paupui uh hi. Khuapi sumkeam Erastus le a suapuipa Quartus te in hong paupui uh hi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	76	L	4c	Basic Latin 	2827	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	101	e	65	Basic Latin 	222148	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	105	i	69	Basic Latin 	372694	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	115	s	73	Basic Latin 	77135	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	116	t	74	Basic Latin 	163506	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	32	 	20	Basic Latin 	738838	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	99	c	63	Basic Latin 	100022	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	104	h	68	Basic Latin 	442943	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	117	u	75	Basic Latin 	219651	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	97	a	61	Basic Latin 	549470	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	103	g	67	Basic Latin 	155342	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	111	o	6f	Basic Latin 	181251	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	110	n	6e	Basic Latin 	395587	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	98	b	62	Basic Latin 	27549	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	108	l	6c	Basic Latin 	141624	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	109	m	6d	Basic Latin 	124551	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	107	k	6b	Basic Latin 	103274	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	44	,	2c	Basic Latin 	45960	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	76	L	4c	Basic Latin 	2830	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	101	e	65	Basic Latin 	222151	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	105	i	69	Basic Latin 	372672	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	115	s	73	Basic Latin 	77132	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	116	t	74	Basic Latin 	163507	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	32	 	20	Basic Latin 	739021	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	99	c	63	Basic Latin 	100012	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	104	h	68	Basic Latin 	442911	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	117	u	75	Basic Latin 	219655	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	97	a	61	Basic Latin 	549435	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	103	g	67	Basic Latin 	155327	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	111	o	6f	Basic Latin 	181262	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	110	n	6e	Basic Latin 	395561	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	98	b	62	Basic Latin 	27555	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	108	l	6c	Basic Latin 	141604	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	109	m	6d	Basic Latin 	124550	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	107	k	6b	Basic Latin 	103280	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	44	,	2c	Basic Latin 	45920	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
 Holy-Bible---Chin-Thado---Chongthu-Bible	119	w	77	Basic Latin 	2267	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	112	p	70	Basic Latin 	76793	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	72	H	48	Basic Latin 	12085	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	39	'	27	Basic Latin 	15730	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	80	P	50	Basic Latin 	15607	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	46	.	2e	Basic Latin 	40509	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	59	;	3b	Basic Latin 	1789	GEN	001	003	Pathen'in; “Vah hung umhen,” atin, Vah chu aumtai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	8220	“	201c	General Punctuation 	6482	GEN	001	003	Pathen'in; “Vah hung umhen,” atin, Vah chu aumtai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	86	V	56	Basic Latin 	1175	GEN	001	003	Pathen'in; “Vah hung umhen,” atin, Vah chu aumtai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	8221	”	201d	General Punctuation 	5960	GEN	001	003	Pathen'in; “Vah hung umhen,” atin, Vah chu aumtai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	118	v	76	Basic Latin 	38183	GEN	001	004	Pathen'in vah chu aven pha asah e. Chule Pathen'in vah chu muthim a kon'in asep khen tai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	67	C	43	Basic Latin 	7812	GEN	001	004	Pathen'in vah chu aven pha asah e. Chule Pathen'in vah chu muthim a kon'in asep khen tai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	106	j	6a	Basic Latin 	52272	GEN	001	005	Pathen'in vah chu sun asah in muthim chu jan asah tai. Hiche apat chun nilhah le jingkah ahung umdoh tan hichu nikho masa pen ahung hitai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	100	d	64	Basic Latin 	60675	GEN	001	005	Pathen'in vah chu sun asah in muthim chu jan asah tai. Hiche apat chun nilhah le jingkah ahung umdoh tan hichu nikho masa pen ahung hitai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	84	T	54	Basic Latin 	3363	GEN	001	006	Hichun Pathen'in aseijin, “Twipi sukhen dingin, vanthamjol hung kidal hen lang Van, twipi le leiset twipi chu alang alang ah sukhen hen,” atin.
-Holy-Bible---Chin-Thado---Chongthu-Bible	121	y	79	Basic Latin 	8597	GEN	001	009	Chule Pathen'in aseiye, “Vantham jol'a twi um jouse chu mun khat a kikhol khom hen lang chule tolgo lai um doh hen,” ati. Asei bang chun aum jeng tai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	65	A	41	Basic Latin 	14612	GEN	001	009	Chule Pathen'in aseiye, “Vantham jol'a twi um jouse chu mun khat a kikhol khom hen lang chule tolgo lai um doh hen,” ati. Asei bang chun aum jeng tai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	45	-	2d	Basic Latin 	6457	GEN	001	011	Chuin Pathen'in aseiye, “Leiset in hamphung ho, amu nei hamphung, agathei hamhing chi chom-chom leh thingphung aga amunei ho, hiche ho chun ama-ama chi dungjui cheh ahin sepdoh kit diu ahi,” ati. Hiti chun ahung kehdoh tauve.
-Holy-Bible---Chin-Thado---Chongthu-Bible	78	N	4e	Basic Latin 	5216	GEN	001	013	Nilhah khat le jingkah khat achekit in nithum alhing tai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	112	p	70	Basic Latin 	76795	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	72	H	48	Basic Latin 	12094	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	39	'	27	Basic Latin 	15738	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	80	P	50	Basic Latin 	15612	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	46	.	2e	Basic Latin 	40577	GEN	001	002	Leiset chu agong bei le ahomkeu ahin, muthim chun twipi thuh tah chu akhukhum ahin, Hiche twipi chung'a chu Pathen Lhagao chu ana lhale ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	59	;	3b	Basic Latin 	1792	GEN	001	003	Pathen'in; “Vah hung umhen,” atin, Vah chu aumtai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	8220	“	201c	General Punctuation 	6498	GEN	001	003	Pathen'in; “Vah hung umhen,” atin, Vah chu aumtai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	86	V	56	Basic Latin 	1173	GEN	001	003	Pathen'in; “Vah hung umhen,” atin, Vah chu aumtai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	8221	”	201d	General Punctuation 	5959	GEN	001	003	Pathen'in; “Vah hung umhen,” atin, Vah chu aumtai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	118	v	76	Basic Latin 	38196	GEN	001	004	Pathen'in vah chu aven pha asah e. Chule Pathen'in vah chu muthim a kon'in asep khen tai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	67	C	43	Basic Latin 	7818	GEN	001	004	Pathen'in vah chu aven pha asah e. Chule Pathen'in vah chu muthim a kon'in asep khen tai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	106	j	6a	Basic Latin 	52273	GEN	001	005	Pathen'in vah chu sun asah in muthim chu jan asah tai. Hiche apat chun nilhah le jingkah ahung umdoh tan hichu nikho masa pen ahung hitai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	100	d	64	Basic Latin 	60672	GEN	001	005	Pathen'in vah chu sun asah in muthim chu jan asah tai. Hiche apat chun nilhah le jingkah ahung umdoh tan hichu nikho masa pen ahung hitai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	84	T	54	Basic Latin 	3356	GEN	001	006	Hichun Pathen'in aseijin, “Twipi sukhen dingin, vanthamjol hung kidal hen lang Van, twipi le leiset twipi chu alang alang ah sukhen hen,” atin.
+Holy-Bible---Chin-Thado---Chongthu-Bible	121	y	79	Basic Latin 	8594	GEN	001	009	Chule Pathen'in aseiye, “Vantham jol'a twi um jouse chu mun khat a kikhol khom hen lang chule tolgo lai um doh hen,” ati. Asei bang chun aum jeng tai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	65	A	41	Basic Latin 	14628	GEN	001	009	Chule Pathen'in aseiye, “Vantham jol'a twi um jouse chu mun khat a kikhol khom hen lang chule tolgo lai um doh hen,” ati. Asei bang chun aum jeng tai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	45	-	2d	Basic Latin 	6455	GEN	001	011	Chuin Pathen'in aseiye, “Leiset in hamphung ho, amu nei hamphung, agathei hamhing chi chom-chom leh thingphung aga amunei ho, hiche ho chun ama-ama chi dungjui cheh ahin sepdoh kit diu ahi,” ati. Hiti chun ahung kehdoh tauve.
+Holy-Bible---Chin-Thado---Chongthu-Bible	78	N	4e	Basic Latin 	5220	GEN	001	013	Nilhah khat le jingkah khat achekit in nithum alhing tai.
 Holy-Bible---Chin-Thado---Chongthu-Bible	83	S	53	Basic Latin 	3594	GEN	001	014	Chuin Pathen'in aseiye, “Sun le jan sepkhen dingin vanthomjol'a avah thei vahho hung kigol uhenlang, hiche ho chu kum kihei chin melchihnan jong, nikho simtoh nan jong chule kum simtoh nan jong pang'u hen.
-Holy-Bible---Chin-Thado---Chongthu-Bible	8217	’	2019	General Punctuation 	6794	GEN	001	015	Chujongleh hiche ho chu van'a vanthamjol'a kon'in leiset salvah-in pang uhen,’’ atin ahileh, hiti chun aumtai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	33	!	21	Basic Latin 	2485	GEN	001	024	Chuin Pathen'in aseiye, “Leiset in ama a kon'in sa jat chom-chom hin hingdoh hen! Ama-ama jat dungjui cheh in, vah ngoi thei gancha, tol'a kithol ganhing leh gamsa ho jong hihen” ati. Hiti chun aum jeng tai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	69	E	45	Basic Latin 	2775	GEN	001	026	Hichun Pathen'in aseiye, “Eihon mihem ho, eiho lim pu'in sem'u hitin. Amaho chu twikhanglen sunga nga ho jouse chunga thunei diu, vanlai jol'a leng le vacha ho chule vah ngoi thei gancha ho le gamsa ho, chule a op a kithol chengse chung'a thunei vaihom in pang uhen,” ati.
-Holy-Bible---Chin-Thado---Chongthu-Bible	71	G	47	Basic Latin 	1640	GEN	002	013	Vadung ni lhinna chu amin Gihon ahin, hiche vadung chu Cush gam pumpia long kimvel ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	114	r	72	Basic Latin 	12657	GEN	002	014	Vadung thum lhinna chu ahile Tigris ahin, hiche vadung hi sah solam gam'a Asshur gam pumpia long ahin, chule vadung li lhinna chu Euphrates ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	77	M	4d	Basic Latin 	4577	GEN	002	018	Chujongleh Pathen'in aseiye, “Mihempa achanga aum hi apha poi hijeh chun keiman aum khompi ding khat sempeh ing kate,’’ ati.
-Holy-Bible---Chin-Thado---Chongthu-Bible	63	?	3f	Basic Latin 	3102	GEN	003	001	Pakai Pathen thilsem jouse lah a gul hi alungthim thempen ahi. Nikhat chu aman numeinu adongin, “Pathen'in honsunga theiga jouse naneh thei lhon lou beh ding ahi tia asei mong em?” ati.
-Holy-Bible---Chin-Thado---Chongthu-Bible	75	K	4b	Basic Latin 	6444	GEN	003	010	Adam in jong adonbut in, “Keiman nangma honsung'a na hung chu kahen ahile ka sagoh keo kahi jeh a ka kichat a kisela kahi,” ati.
+Holy-Bible---Chin-Thado---Chongthu-Bible	8217	’	2019	General Punctuation 	6793	GEN	001	015	Chujongleh hiche ho chu van'a vanthamjol'a kon'in leiset salvah-in pang uhen,’’ atin ahileh, hiti chun aumtai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	33	!	21	Basic Latin 	2493	GEN	001	024	Chuin Pathen'in aseiye, “Leiset in ama a kon'in sa jat chom-chom hin hingdoh hen! Ama-ama jat dungjui cheh in, vah ngoi thei gancha, tol'a kithol ganhing leh gamsa ho jong hihen” ati. Hiti chun aum jeng tai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	69	E	45	Basic Latin 	2776	GEN	001	026	Hichun Pathen'in aseiye, “Eihon mihem ho, eiho lim pu'in sem'u hitin. Amaho chu twikhanglen sunga nga ho jouse chunga thunei diu, vanlai jol'a leng le vacha ho chule vah ngoi thei gancha ho le gamsa ho, chule a op a kithol chengse chung'a thunei vaihom in pang uhen,” ati.
+Holy-Bible---Chin-Thado---Chongthu-Bible	71	G	47	Basic Latin 	1641	GEN	002	013	Vadung ni lhinna chu amin Gihon ahin, hiche vadung chu Cush gam pumpia long kimvel ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	114	r	72	Basic Latin 	12663	GEN	002	014	Vadung thum lhinna chu ahile Tigris ahin, hiche vadung hi sah solam gam'a Asshur gam pumpia long ahin, chule vadung li lhinna chu Euphrates ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	77	M	4d	Basic Latin 	4578	GEN	002	018	Chujongleh Pathen'in aseiye, “Mihempa achanga aum hi apha poi hijeh chun keiman aum khompi ding khat sempeh ing kate,’’ ati.
+Holy-Bible---Chin-Thado---Chongthu-Bible	63	?	3f	Basic Latin 	3103	GEN	003	001	Pakai Pathen thilsem jouse lah a gul hi alungthim thempen ahi. Nikhat chu aman numeinu adongin, “Pathen'in honsunga theiga jouse naneh thei lhon lou beh ding ahi tia asei mong em?” ati.
+Holy-Bible---Chin-Thado---Chongthu-Bible	75	K	4b	Basic Latin 	6442	GEN	003	010	Adam in jong adonbut in, “Keiman nangma honsung'a na hung chu kahen ahile ka sagoh keo kahi jeh a ka kichat a kisela kahi,” ati.
 Holy-Bible---Chin-Thado---Chongthu-Bible	73	I	49	Basic Latin 	5660	GEN	004	006	Hiche phat chun Pathen'in Cain jah a, “Ibola nang le nang ki lunghannahi ham? Chule ibola namai thim jeng a ham?
-Holy-Bible---Chin-Thado---Chongthu-Bible	90	Z	5a	Basic Latin 	836	GEN	004	019	Lamech chun ji ni aneijin amasa nu chu ahile Adah ahin chule anina nu chu Zillah ahiye.
-Holy-Bible---Chin-Thado---Chongthu-Bible	74	J	4a	Basic Latin 	7741	GEN	004	020	Adah in Jabal ahingin, ama hi ahiye, khoilupon in a chenga gancha chingho dinga apau chu.
+Holy-Bible---Chin-Thado---Chongthu-Bible	90	Z	5a	Basic Latin 	835	GEN	004	019	Lamech chun ji ni aneijin amasa nu chu ahile Adah ahin chule anina nu chu Zillah ahiye.
+Holy-Bible---Chin-Thado---Chongthu-Bible	74	J	4a	Basic Latin 	7745	GEN	004	020	Adah in Jabal ahingin, ama hi ahiye, khoilupon in a chenga gancha chingho dinga apau chu.
 Holy-Bible---Chin-Thado---Chongthu-Bible	8216	‘	2018	General Punctuation 	357	GEN	004	023	Nikhat chu Lamech chun aji teni jah a hitin aseiye, “Adah le Zillah, kasei ngai lhon'in, ka thusei ngai lhonin, Lamech ji teni. ‘Ajeh chu pasal khat in eimavo jeh in, keiman ka that tai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	49	1	31	Basic Latin 	295	GEN	005	003	Adam chu kum 130 alhinin—ama lim le mel toh kilou cha khat ahingin ahi. Aman amin chu Seth asah tai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	51	3	33	Basic Latin 	181	GEN	005	003	Adam chu kum 130 alhinin—ama lim le mel toh kilou cha khat ahingin ahi. Aman amin chu Seth asah tai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	48	0	30	Basic Latin 	1268	GEN	005	003	Adam chu kum 130 alhinin—ama lim le mel toh kilou cha khat ahingin ahi. Aman amin chu Seth asah tai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	8212	—	2014	General Punctuation 	279	GEN	005	003	Adam chu kum 130 alhinin—ama lim le mel toh kilou cha khat ahingin ahi. Aman amin chu Seth asah tai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	56	8	38	Basic Latin 	80	GEN	005	004	Seth apen jou chun Adam chu 800 ahinbe kit in, chu achun Adam in cha numei le pasal aneibe nalaiye.
+Holy-Bible---Chin-Thado---Chongthu-Bible	49	1	31	Basic Latin 	298	GEN	005	003	Adam chu kum 130 alhinin—ama lim le mel toh kilou cha khat ahingin ahi. Aman amin chu Seth asah tai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	51	3	33	Basic Latin 	182	GEN	005	003	Adam chu kum 130 alhinin—ama lim le mel toh kilou cha khat ahingin ahi. Aman amin chu Seth asah tai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	48	0	30	Basic Latin 	1274	GEN	005	003	Adam chu kum 130 alhinin—ama lim le mel toh kilou cha khat ahingin ahi. Aman amin chu Seth asah tai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	8212	—	2014	General Punctuation 	289	GEN	005	003	Adam chu kum 130 alhinin—ama lim le mel toh kilou cha khat ahingin ahi. Aman amin chu Seth asah tai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	56	8	38	Basic Latin 	82	GEN	005	004	Seth apen jou chun Adam chu 800 ahinbe kit in, chu achun Adam in cha numei le pasal aneibe nalaiye.
 Holy-Bible---Chin-Thado---Chongthu-Bible	57	9	39	Basic Latin 	45	GEN	005	005	Adam chu kum 930 ahing in chuin ama athi tai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	53	5	35	Basic Latin 	192	GEN	005	006	Seth chu kum 105 ahi chun ama chu Enosh pa ahung hitai.
-Holy-Bible---Chin-Thado---Chongthu-Bible	55	7	37	Basic Latin 	162	GEN	005	007	Enosh pen jou chun Seth chu kum 807 ahinbe nalaijin chu achun aman cha numei le pasal adang ahin be nalaiye.
+Holy-Bible---Chin-Thado---Chongthu-Bible	53	5	35	Basic Latin 	196	GEN	005	006	Seth chu kum 105 ahi chun ama chu Enosh pa ahung hitai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	55	7	37	Basic Latin 	163	GEN	005	007	Enosh pen jou chun Seth chu kum 807 ahinbe nalaijin chu achun aman cha numei le pasal adang ahin be nalaiye.
 Holy-Bible---Chin-Thado---Chongthu-Bible	50	2	32	Basic Latin 	294	GEN	005	008	Hichun Seth chu kum 912 ahingin hiche jou chun aleiset hinkho abeitai.
 Holy-Bible---Chin-Thado---Chongthu-Bible	52	4	34	Basic Latin 	147	GEN	005	013	Mahalalel pen jou chun, Kenan chu kum 840 ahing nalaiyin, chule aman chapa dang le chanu dang jong anei be nalaiye.
-Holy-Bible---Chin-Thado---Chongthu-Bible	54	6	36	Basic Latin 	119	GEN	005	015	Hichun Mahalalel chu kum 65 alhing in ama chu Jared pa ahung hitai.
+Holy-Bible---Chin-Thado---Chongthu-Bible	54	6	36	Basic Latin 	120	GEN	005	015	Hichun Mahalalel chu kum 65 alhing in ama chu Jared pa ahung hitai.
 Holy-Bible---Chin-Thado---Chongthu-Bible	79	O	4f	Basic Latin 	995	GEN	008	011	Vakhu chu nilhah langin ama henglam'a ahung kile kit in, vetau amuh achun athah beh a kiloulha Olive thingna khat ahin pon, hijeh chun Noah in jong leiset chunga twipi akangsoh tai, ti ahedoh paijin ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	58	:	3a	Basic Latin 	918	GEN	009	025	Hichun Ham chapa, Canaan chu agaosap tai: “Canaan vang gaosap chang hen! Asopi teni henga soh jouse soh in hung pang hen,” ati.
+Holy-Bible---Chin-Thado---Chongthu-Bible	58	:	3a	Basic Latin 	921	GEN	009	025	Hichun Ham chapa, Canaan chu agaosap tai: “Canaan vang gaosap chang hen! Asopi teni henga soh jouse soh in hung pang hen,” ati.
 Holy-Bible---Chin-Thado---Chongthu-Bible	122	z	7a	Basic Latin 	2108	GEN	010	003	Gomer chilhah ho chu Ashkenaz, Riphath chule Togarmath ahiuve.
 Holy-Bible---Chin-Thado---Chongthu-Bible	82	R	52	Basic Latin 	698	GEN	010	003	Gomer chilhah ho chu Ashkenaz, Riphath chule Togarmath ahiuve.
-Holy-Bible---Chin-Thado---Chongthu-Bible	68	D	44	Basic Latin 	1989	GEN	010	007	Cush chilhah ho chu Seba, Havilah, Sabtah, Raamah, chule Sabteca ahiuve. Raamah chilhah ho chu Sheba le Dedan ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	68	D	44	Basic Latin 	1987	GEN	010	007	Cush chilhah ho chu Seba, Havilah, Sabtah, Raamah, chule Sabteca ahiuve. Raamah chilhah ho chu Sheba le Dedan ahi.
 Holy-Bible---Chin-Thado---Chongthu-Bible	66	B	42	Basic Latin 	1982	GEN	010	010	Hichun Cush chun alenggam chu Babylon khopi sunga Babylonia tin ahin semdoh in, hiche khopi ho chu Erech, Akkad, chule Calneh ahiuve.
 Holy-Bible---Chin-Thado---Chongthu-Bible	120	x	78	Basic Latin 	97	GEN	010	022	Shem chilhah ho chu ahile Elam, Asshur, Arphaxed, Lud chule Ram ahiuve.
 Holy-Bible---Chin-Thado---Chongthu-Bible	85	U	55	Basic Latin 	228	GEN	010	023	Ram chilhah ho chu ahile Uz, Hul, Gether, chule Mash ahiuve.
@@ -4447,7 +4447,7 @@ Holy-Bible---Chin-Thado---Chongthu-Bible	89	Y	59	Basic Latin 	12	GEN	022	014	Hij
 Holy-Bible---Chin-Thado---Chongthu-Bible	8211	–	2013	General Punctuation 	208	EXO	026	002	Pondal som ho chu alet le aneo dan kibang cheh ding – asao dan Feet 42 hi ding chule avai feet 6 hi ding ahi.
 Holy-Bible---Chin-Thado---Chongthu-Bible	70	F	46	Basic Latin 	26	EXO	026	002	Pondal som ho chu alet le aneo dan kibang cheh ding – asao dan Feet 42 hi ding chule avai feet 6 hi ding ahi.
 Holy-Bible---Chin-Thado---Chongthu-Bible	102	f	66	Basic Latin 	216	EXO	026	002	Pondal som ho chu alet le aneo dan kibang cheh ding – asao dan Feet 42 hi ding chule avai feet 6 hi ding ahi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	87	W	57	Basic Latin 	1	NUM	021	014	Hiche jeh chun Pakai galbolna Lekhabun asei “Suphah gamkaiya Waheb khopi, chule Arnon Vadung thuh tah,
+Holy-Bible---Chin-Thado---Chongthu-Bible	87	W	57	Basic Latin 	1	NUM	021	014	Hiche jeh a chu Pakai galbolna Lekhabun asei “Suphah gamkaiya Waheb khopi, chule Arnon Vadung thuh tah,
 Holy-Bible---Chin-Thado---Chongthu-Bible	160	 	a0	Latin-1 Supplement	2	JOS	018	024	Kephar-ammoni, Ophni, and Geba— khopi som le ni chule  vella khoho ahiuve
 Holy-Bible---Chin-Thado---Chongthu-Bible	47	/	2f	Basic Latin 	19	1KI	006	006	Dan noinungpen chu feet 7-1/2, dan lailha chu feet 9 alhing in, danthum lhinna chu feet 10-1/2 ahin indou injol chengse chu insunga akithollut pai louna dingin in polam achun kalbi lei akido touvin ahi.
 Holy-Bible---Chin-Thado---Chongthu-Bible	224	à	e0	Latin-1 Supplement	1	1CH	019	014	Joab le asepai ten Aram mite àsat un anadel jam tauve.
@@ -4455,6 +4455,8 @@ Holy-Bible---Chin-Thado---Chongthu-Bible	88	X	58	Basic Latin 	25	EZR	004	006	Kum
 Holy-Bible---Chin-Thado---Chongthu-Bible	96	`	60	Basic Latin 	2	JER	010	002	Pakaijin hitin aseiye, “Namtin vaipi ho chonna bangin, vanthangjol’a melchihna chom-chom ho jeh in, khonung thua nangho lungthoi hih`un. Amaho jeh chun namtin vaipi tija jongleh, nangho vang kicha hih`un.
 Holy-Bible---Chin-Thado---Chongthu-Bible	8230	…	2026	General Punctuation 	1	JER	038	022	Ven, Judah leng inpia, insung numei akidalha chengse hung kikai doh’a, Babylon mite sepaiho kipedoh diu ahi. Chutah le ama hon ache pump um uva, “Lengpa naginchat tah nagol phapen hon nangma nalhem lhauvin…! Nachunga avaihom tauve; Tunvang nakeng jong bonlhoh lah a aluttan, nagolten jong nadalha tauve, atidiu ahi,” kati.
 Holy-Bible---Chin-Thado---Chongthu-Bible	233	é	e9	Latin-1 Supplement	1	ZEC	014	015	Hiche gamna hisehi sakolte le sakolpolte, sangong sauté leh sangante chunga jong chuleh gal mite ngahmun'a um ganchadang ho jouse chunga jong chusohkei ding ahi.
+Holy-Bible---Chin-Thado---Chongthu-Bible	91	[	5b	Basic Latin 	4	MAR	016	008	Numeiho chu atijauvin, kihot pumin lhan'a kon'in ahung potdoh un, akichat behseh jeh un koima kom'a ima asei pouve. ———- [Mark in asut aluipen chu 16:8 a kichai ana hi. Khonung'a athil sut kimube dungjuijin athu ngah dan hi ni ahung hidoh in ahi.] [Mark kichai dan achom jep] Chuin ama hon agan'a gangin Peter le aloiho kom'ah aga seipeh tauvin ahi. Hiche jou chun Jesu ama tah in amaho chu solam apat lhumlam ah thonlou thutheng tonsot hinkemlou huhhingna thu polen asol uvin ahi. Amen. [Mark kichai dan asaojep]
+Holy-Bible---Chin-Thado---Chongthu-Bible	93	]	5d	Basic Latin 	4	MAR	016	008	Numeiho chu atijauvin, kihot pumin lhan'a kon'in ahung potdoh un, akichat behseh jeh un koima kom'a ima asei pouve. ———- [Mark in asut aluipen chu 16:8 a kichai ana hi. Khonung'a athil sut kimube dungjuijin athu ngah dan hi ni ahung hidoh in ahi.] [Mark kichai dan achom jep] Chuin ama hon agan'a gangin Peter le aloiho kom'ah aga seipeh tauvin ahi. Hiche jou chun Jesu ama tah in amaho chu solam apat lhumlam ah thonlou thutheng tonsot hinkemlou huhhingna thu polen asol uvin ahi. Amen. [Mark kichai dan asaojep]
 Holy-Bible---Chin-Thado---Chongthu-Bible	81	Q	51	Basic Latin 	3	LUK	002	002	(Hiche minsut amasapen hi Quirinius in Syria gam apohlai anahi).
 Holy-Bible---Chin-Thado---Chongthu-Bible	113	q	71	Basic Latin 	6	ACT	018	002	Chuin hikom'a chun Judah mi Aquila chu amun, amapa chu Pontus gam'a peng ahin, Italy gam'a konna Claudius Caesar in Rome a konna Judah te jouse ahin nodoh phat a ajinu Priscilla toh hunglhung til ahi lhone.
 Holy-Bible---Chin-Thaiphum---Thai-Phum-Bible	84	T	54	Basic Latin 	3769	GEN	001	002	Talai teh meilam tawn hoeh. Ahrawng lah doeh ao. Hmonae ni kadung poung e hmuen a ramuk. Cathut e Muitha teh tui van a kâroe.
@@ -49505,23 +49507,23 @@ Holy-Bible---Japanese---Japanese-Electronic-Network-Bible	36118	贖	8d16	CJK Uni
 Holy-Bible---Japanese---Japanese-Electronic-Network-Bible	30977	礁	7901	CJK Unified Ideographs 	1	JUD	001	012	これらの者たちは，あなた方と一緒に食事をするとはいえ，あなた方の親ぼくの食事における隠れた岩礁であり，恐れもなく自らを養う羊飼い，風に吹きまわされる水のない雲，実を結ばずに二度死んで根こそぎにされた秋の木，
 Holy-Bible---Japanese---Japanese-Electronic-Network-Bible	31179	秋	79cb	CJK Unified Ideographs 	1	JUD	001	012	これらの者たちは，あなた方と一緒に食事をするとはいえ，あなた方の親ぼくの食事における隠れた岩礁であり，恐れもなく自らを養う羊飼い，風に吹きまわされる水のない雲，実を結ばずに二度死んで根こそぎにされた秋の木，
 Holy-Bible---Japanese---Japanese-Freedom-Bible	22320	地	5730	CJK Unified Ideographs 	3798	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12399	は	306f	Hiragana 	46975	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12399	は	306f	Hiragana 	46977	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	24418	形	5f62	CJK Unified Ideographs 	108	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12394	な	306a	Hiragana 	39487	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12394	な	306a	Hiragana 	39486	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12367	く	304f	Hiragana 	9724	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12289	、	3001	CJK Symbols and Punctuation 	70609	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12416	む	3080	Hiragana 	1733	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12375	し	3057	Hiragana 	34388	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12375	し	3057	Hiragana 	34389	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	38343	闇	95c7	CJK Unified Ideographs 	167	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12364	が	304c	Hiragana 	28934	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12364	が	304c	Hiragana 	28933	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	28145	深	6df1	CJK Unified Ideographs 	283	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	28149	淵	6df5	CJK Unified Ideographs 	31	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12398	の	306e	Hiragana 	88610	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12398	の	306e	Hiragana 	88611	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	38754	面	9762	CJK Unified Ideographs 	224	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12434	を	3092	Hiragana 	44554	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	35206	覆	8986	CJK Unified Ideographs 	353	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12387	っ	3063	Hiragana 	22131	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12390	て	3066	Hiragana 	33796	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12387	っ	3063	Hiragana 	22132	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12390	て	3066	Hiragana 	33797	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12356	い	3044	Hiragana 	37219	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12383	た	305f	Hiragana 	77167	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12290	。	3002	CJK Symbols and Punctuation 	58846	GEN	001	002	地は形なく、むなしく、闇が深淵の面を覆っていた。神の霊が水の面を舞っていた。
@@ -49534,17 +49536,17 @@ Holy-Bible---Japanese---Japanese-Freedom-Bible	12431	わ	308f	Hiragana 	12692	GE
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12428	れ	308c	Hiragana 	30429	GEN	001	003	神は言われた。「光があれ。」すると、光があった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12300	「	300c	CJK Symbols and Punctuation 	6608	GEN	001	003	神は言われた。「光があれ。」すると、光があった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	20809	光	5149	CJK Unified Ideographs 	686	GEN	001	003	神は言われた。「光があれ。」すると、光があった。
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12354	あ	3042	Hiragana 	26498	GEN	001	003	神は言われた。「光があれ。」すると、光があった。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12354	あ	3042	Hiragana 	26499	GEN	001	003	神は言われた。「光があれ。」すると、光があった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12301	」	300d	CJK Symbols and Punctuation 	6492	GEN	001	003	神は言われた。「光があれ。」すると、光があった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12377	す	3059	Hiragana 	16147	GEN	001	003	神は言われた。「光があれ。」すると、光があった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12427	る	308b	Hiragana 	34438	GEN	001	003	神は言われた。「光があれ。」すると、光があった。
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12392	と	3068	Hiragana 	31609	GEN	001	003	神は言われた。「光があれ。」すると、光があった。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12392	と	3068	Hiragana 	31608	GEN	001	003	神は言われた。「光があれ。」すると、光があった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	35211	見	898b	CJK Unified Ideographs 	4082	GEN	001	004	神は光を見て、良しとされた。神は光と闇を分けられた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	33391	良	826f	CJK Unified Ideographs 	674	GEN	001	004	神は光を見て、良しとされた。神は光と闇を分けられた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12373	さ	3055	Hiragana 	14957	GEN	001	004	神は光を見て、良しとされた。神は光と闇を分けられた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	20998	分	5206	CJK Unified Ideographs 	4231	GEN	001	004	神は光を見て、良しとされた。神は光と闇を分けられた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12369	け	3051	Hiragana 	6254	GEN	001	004	神は光を見て、良しとされた。神は光と闇を分けられた。
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12425	ら	3089	Hiragana 	32746	GEN	001	004	神は光を見て、良しとされた。神は光と闇を分けられた。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12425	ら	3089	Hiragana 	32747	GEN	001	004	神は光を見て、良しとされた。神は光と闇を分けられた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	26172	昼	663c	CJK Unified Ideographs 	135	GEN	001	005	神は光を「昼」、闇を「夜」と呼ばれた。夕があり、朝があった。第一日。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	22812	夜	591c	CJK Unified Ideographs 	379	GEN	001	005	神は光を「昼」、闇を「夜」と呼ばれた。夕があり、朝があった。第一日。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	21628	呼	547c	CJK Unified Ideographs 	806	GEN	001	005	神は光を「昼」、闇を「夜」と呼ばれた。夕があり、朝があった。第一日。
@@ -49556,7 +49558,7 @@ Holy-Bible---Japanese---Japanese-Freedom-Bible	31532	第	7b2c	CJK Unified Ideogr
 Holy-Bible---Japanese---Japanese-Freedom-Bible	19968	一	4e00	CJK Unified Ideographs 	3675	GEN	001	005	神は光を「昼」、闇を「夜」と呼ばれた。夕があり、朝があった。第一日。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	26085	日	65e5	CJK Unified Ideographs 	2665	GEN	001	005	神は光を「昼」、闇を「夜」と呼ばれた。夕があり、朝があった。第一日。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	38291	間	9593	CJK Unified Ideographs 	1432	GEN	001	006	神は言われた。「水の間に大空があれ。水と水を分けよ。」
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12395	に	306b	Hiragana 	51244	GEN	001	006	神は言われた。「水の間に大空があれ。水と水を分けよ。」
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12395	に	306b	Hiragana 	51245	GEN	001	006	神は言われた。「水の間に大空があれ。水と水を分けよ。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	22823	大	5927	CJK Unified Ideographs 	1575	GEN	001	006	神は言われた。「水の間に大空があれ。水と水を分けよ。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	31354	空	7a7a	CJK Unified Ideographs 	264	GEN	001	006	神は言われた。「水の間に大空があれ。水と水を分けよ。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12424	よ	3088	Hiragana 	12715	GEN	001	006	神は言われた。「水の間に大空があれ。水と水を分けよ。」
@@ -49564,7 +49566,7 @@ Holy-Bible---Japanese---Japanese-Freedom-Bible	36896	造	9020	CJK Unified Ideogr
 Holy-Bible---Japanese---Japanese-Freedom-Bible	19979	下	4e0b	CJK Unified Ideographs 	1034	GEN	001	007	神は大空を造り、大空の下の水と、大空の上の水とを分けられた。そのようになった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	19978	上	4e0a	CJK Unified Ideographs 	3602	GEN	001	007	神は大空を造り、大空の下の水と、大空の上の水とを分けられた。そのようになった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12381	そ	305d	Hiragana 	18022	GEN	001	007	神は大空を造り、大空の下の水と、大空の上の水とを分けられた。そのようになった。
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12358	う	3046	Hiragana 	15594	GEN	001	007	神は大空を造り、大空の下の水と、大空の上の水とを分けられた。そのようになった。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12358	う	3046	Hiragana 	15593	GEN	001	007	神は大空を造り、大空の下の水と、大空の上の水とを分けられた。そのようになった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	22825	天	5929	CJK Unified Ideographs 	1064	GEN	001	008	神は大空を「天」と呼ばれた。夕があり、朝があった。第二日。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	20108	二	4e8c	CJK Unified Ideographs 	1887	GEN	001	008	神は大空を「天」と呼ばれた。夕があり、朝があった。第二日。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12388	つ	3064	Hiragana 	4591	GEN	001	009	神は言われた。「天の下の水は一つの場所に集まれ。乾いた地が現れよ。」すると、そのようになった。
@@ -49590,14 +49592,14 @@ Holy-Bible---Japanese---Japanese-Freedom-Bible	26524	果	679c	CJK Unified Ideogr
 Holy-Bible---Japanese---Japanese-Freedom-Bible	27193	樹	6a39	CJK Unified Ideographs 	7	GEN	001	011	神は言われた。「地は青草を生えさせよ。種を結ぶ草と、それぞれの種類にしたがって種のある実を結ぶ果樹を、地の上に生えさせよ。」すると、そのようになった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	26408	木	6728	CJK Unified Ideographs 	644	GEN	001	012	地は青草、それぞれの種類にしたがって種を結ぶ草、またそれぞれの種類にしたがって種のある実を結ぶ木を生えさせた。神はそれを見て、良しとされた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	19977	三	4e09	CJK Unified Ideographs 	910	GEN	001	013	夕があり、朝があった。第三日。
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12418	も	3082	Hiragana 	15574	GEN	001	014	神は言われた。「天の大空に光るものがあれ。昼と夜を分け、それらは、しるし、季節、日、年のためのものとなれ。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12418	も	3082	Hiragana 	15575	GEN	001	014	神は言われた。「天の大空に光るものがあれ。昼と夜を分け、それらは、しるし、季節、日、年のためのものとなれ。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	23395	季	5b63	CJK Unified Ideographs 	22	GEN	001	014	神は言われた。「天の大空に光るものがあれ。昼と夜を分け、それらは、しるし、季節、日、年のためのものとなれ。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	31680	節	7bc0	CJK Unified Ideographs 	60	GEN	001	014	神は言われた。「天の大空に光るものがあれ。昼と夜を分け、それらは、しるし、季節、日、年のためのものとなれ。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	24180	年	5e74	CJK Unified Ideographs 	876	GEN	001	014	神は言われた。「天の大空に光るものがあれ。昼と夜を分け、それらは、しるし、季節、日、年のためのものとなれ。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12417	め	3081	Hiragana 	9454	GEN	001	014	神は言われた。「天の大空に光るものがあれ。昼と夜を分け、それらは、しるし、季節、日、年のためのものとなれ。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12391	で	3067	Hiragana 	24257	GEN	001	015	また、それらは天の大空で光るものとなり、地の上を照らせ。」すると、そのようになった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	29031	照	7167	CJK Unified Ideographs 	47	GEN	001	015	また、それらは天の大空で光るものとなり、地の上を照らせ。」すると、そのようになった。
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12365	き	304d	Hiragana 	9850	GEN	001	016	神は二つの大きな光るものを造られた。大きい方の光るものに昼を治めさせ、小さい方の光るものに夜を治めさせた。また、星々も造られた。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12365	き	304d	Hiragana 	9851	GEN	001	016	神は二つの大きな光るものを造られた。大きい方の光るものに昼を治めさせ、小さい方の光るものに夜を治めさせた。また、星々も造られた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	26041	方	65b9	CJK Unified Ideographs 	1515	GEN	001	016	神は二つの大きな光るものを造られた。大きい方の光るものに昼を治めさせ、小さい方の光るものに夜を治めさせた。また、星々も造られた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	27835	治	6cbb	CJK Unified Ideographs 	340	GEN	001	016	神は二つの大きな光るものを造られた。大きい方の光るものに昼を治めさせ、小さい方の光るものに夜を治めさせた。また、星々も造られた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	23567	小	5c0f	CJK Unified Ideographs 	369	GEN	001	016	神は二つの大きな光るものを造られた。大きい方の光るものに昼を治めさせ、小さい方の光るものに夜を治めさせた。また、星々も造られた。
@@ -49613,7 +49615,7 @@ Holy-Bible---Japanese---Japanese-Freedom-Bible	12385	ち	3061	Hiragana 	14821	GE
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12405	ふ	3075	Hiragana 	299	GEN	001	020	神は言われた。「水は生き物の群れで満ちあふれよ。また、鳥は地の上、天の大空を飛べ。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	40165	鳥	9ce5	CJK Unified Ideographs 	144	GEN	001	020	神は言われた。「水は生き物の群れで満ちあふれよ。また、鳥は地の上、天の大空を飛べ。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	39131	飛	98db	CJK Unified Ideographs 	78	GEN	001	020	神は言われた。「水は生き物の群れで満ちあふれよ。また、鳥は地の上、天の大空を飛べ。」
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12409	べ	3079	Hiragana 	6222	GEN	001	020	神は言われた。「水は生き物の群れで満ちあふれよ。また、鳥は地の上、天の大空を飛べ。」
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12409	べ	3079	Hiragana 	6223	GEN	001	020	神は言われた。「水は生き物の群れで満ちあふれよ。また、鳥は地の上、天の大空を飛べ。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	20013	中	4e2d	CJK Unified Ideographs 	2252	GEN	001	021	神は大きな海の生き物と、水の中に群がり動くすべての生き物を、それぞれの種類にしたがって創造し、また翼のあるすべての鳥を、それぞれの種類にしたがって創造された。神はそれを見て、良しとされた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	21205	動	52d5	CJK Unified Ideographs 	343	GEN	001	021	神は大きな海の生き物と、水の中に群がり動くすべての生き物を、それぞれの種類にしたがって創造し、また翼のあるすべての鳥を、それぞれの種類にしたがって創造された。神はそれを見て、良しとされた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	21109	創	5275	CJK Unified Ideographs 	55	GEN	001	021	神は大きな海の生き物と、水の中に群がり動くすべての生き物を、それぞれの種類にしたがって創造し、また翼のあるすべての鳥を、それぞれの種類にしたがって創造された。神はそれを見て、良しとされた。
@@ -49628,17 +49630,17 @@ Holy-Bible---Japanese---Japanese-Freedom-Bible	23478	家	5bb6	CJK Unified Ideogr
 Holy-Bible---Japanese---Japanese-Freedom-Bible	30044	畜	755c	CJK Unified Ideographs 	156	GEN	001	024	神は言われた。「地は生き物を、それぞれの種類にしたがって生み出せ。家畜、這うもの、地の獣を、それぞれの種類にしたがって。」すると、そのようになった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	36889	這	9019	CJK Unified Ideographs 	34	GEN	001	024	神は言われた。「地は生き物を、それぞれの種類にしたがって生み出せ。家畜、這うもの、地の獣を、それぞれの種類にしたがって。」すると、そのようになった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	29539	獣	7363	CJK Unified Ideographs 	170	GEN	001	024	神は言われた。「地は生き物を、それぞれの種類にしたがって生み出せ。家畜、這うもの、地の獣を、それぞれの種類にしたがって。」すると、そのようになった。
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12363	か	304b	Hiragana 	23875	GEN	001	026	神は言われた。「われわれのかたちに、われわれに似せて人を造ろう。海の魚、空の鳥、家畜、全地、地を這うすべてのものを、彼らに治めさせよう。」
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12363	か	304b	Hiragana 	23873	GEN	001	026	神は言われた。「われわれのかたちに、われわれに似せて人を造ろう。海の魚、空の鳥、家畜、全地、地を這うすべてのものを、彼らに治めさせよう。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	20284	似	4f3c	CJK Unified Ideographs 	53	GEN	001	026	神は言われた。「われわれのかたちに、われわれに似せて人を造ろう。海の魚、空の鳥、家畜、全地、地を這うすべてのものを、彼らに治めさせよう。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	20154	人	4eba	CJK Unified Ideographs 	11397	GEN	001	026	神は言われた。「われわれのかたちに、われわれに似せて人を造ろう。海の魚、空の鳥、家畜、全地、地を這うすべてのものを、彼らに治めさせよう。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12429	ろ	308d	Hiragana 	2752	GEN	001	026	神は言われた。「われわれのかたちに、われわれに似せて人を造ろう。海の魚、空の鳥、家畜、全地、地を這うすべてのものを、彼らに治めさせよう。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	39770	魚	9b5a	CJK Unified Ideographs 	65	GEN	001	026	神は言われた。「われわれのかたちに、われわれに似せて人を造ろう。海の魚、空の鳥、家畜、全地、地を這うすべてのものを、彼らに治めさせよう。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	20840	全	5168	CJK Unified Ideographs 	1538	GEN	001	026	神は言われた。「われわれのかたちに、われわれに似せて人を造ろう。海の魚、空の鳥、家畜、全地、地を這うすべてのものを、彼らに治めさせよう。」
-Holy-Bible---Japanese---Japanese-Freedom-Bible	24444	彼	5f7c	CJK Unified Ideographs 	15127	GEN	001	026	神は言われた。「われわれのかたちに、われわれに似せて人を造ろう。海の魚、空の鳥、家畜、全地、地を這うすべてのものを、彼らに治めさせよう。」
+Holy-Bible---Japanese---Japanese-Freedom-Bible	24444	彼	5f7c	CJK Unified Ideographs 	15128	GEN	001	026	神は言われた。「われわれのかたちに、われわれに似せて人を造ろう。海の魚、空の鳥、家畜、全地、地を這うすべてのものを、彼らに治めさせよう。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12372	ご	3054	Hiragana 	1234	GEN	001	027	神はご自身のかたちに人を創造された。神のかたちにこれを創造し、男と女に彼らを創造された。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	33258	自	81ea	CJK Unified Ideographs 	3941	GEN	001	027	神はご自身のかたちに人を創造された。神のかたちにこれを創造し、男と女に彼らを創造された。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	36523	身	8eab	CJK Unified Ideographs 	1052	GEN	001	027	神はご自身のかたちに人を創造された。神のかたちにこれを創造し、男と女に彼らを創造された。
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12371	こ	3053	Hiragana 	17226	GEN	001	027	神はご自身のかたちに人を創造された。神のかたちにこれを創造し、男と女に彼らを創造された。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12371	こ	3053	Hiragana 	17227	GEN	001	027	神はご自身のかたちに人を創造された。神のかたちにこれを創造し、男と女に彼らを創造された。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	30007	男	7537	CJK Unified Ideographs 	887	GEN	001	027	神はご自身のかたちに人を創造された。神のかたちにこれを創造し、男と女に彼らを創造された。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	22899	女	5973	CJK Unified Ideographs 	2219	GEN	001	027	神はご自身のかたちに人を創造された。神のかたちにこれを創造し、男と女に彼らを創造された。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	24467	従	5f93	CJK Unified Ideographs 	973	GEN	001	028	神は彼らを祝福された。神は彼らに言われた。「生めよ。増えよ。地に満ちて、それを従えよ。海の魚、空の鳥、地の上を動くすべての生き物を治めよ。」
@@ -49664,7 +49666,7 @@ Holy-Bible---Japanese---Japanese-Freedom-Bible	12374	ざ	3056	Hiragana 	418	GEN	
 Holy-Bible---Japanese---Japanese-Freedom-Bible	35352	記	8a18	CJK Unified Ideographs 	410	GEN	002	004	これは、天と地が創造されたときの記録である。主なる神が地と天を造られた日、
 Holy-Bible---Japanese---Japanese-Freedom-Bible	37682	録	9332	CJK Unified Ideographs 	65	GEN	002	004	これは、天と地が創造されたときの記録である。主なる神が地と天を造られた日、
 Holy-Bible---Japanese---Japanese-Freedom-Bible	20027	主	4e3b	CJK Unified Ideographs 	9495	GEN	002	004	これは、天と地が創造されたときの記録である。主なる神が地と天を造られた日、
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12384	だ	3060	Hiragana 	8535	GEN	002	005	地にはまだ野の低木がなく、野の草もまだ生えていなかった。主なる神が地の上に雨を降らせておらず、土を耕す人もいなかったからである。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12384	だ	3060	Hiragana 	8536	GEN	002	005	地にはまだ野の低木がなく、野の草もまだ生えていなかった。主なる神が地の上に雨を降らせておらず、土を耕す人もいなかったからである。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	37326	野	91ce	CJK Unified Ideographs 	627	GEN	002	005	地にはまだ野の低木がなく、野の草もまだ生えていなかった。主なる神が地の上に雨を降らせておらず、土を耕す人もいなかったからである。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	20302	低	4f4e	CJK Unified Ideographs 	122	GEN	002	005	地にはまだ野の低木がなく、野の草もまだ生えていなかった。主なる神が地の上に雨を降らせておらず、土を耕す人もいなかったからである。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	38632	雨	96e8	CJK Unified Ideographs 	121	GEN	002	005	地にはまだ野の低木がなく、野の草もまだ生えていなかった。主なる神が地の上に雨を降らせておらず、土を耕す人もいなかったからである。
@@ -49737,7 +49739,7 @@ Holy-Bible---Japanese---Japanese-Freedom-Bible	27515	死	6b7b	CJK Unified Ideogr
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12396	ぬ	306c	Hiragana 	320	GEN	002	017	しかし、善悪の知識の木からは食べてはならない。それを食べる日に、あなたは必ず死ぬ。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	21161	助	52a9	CJK Unified Ideographs 	354	GEN	002	018	主なる神は言われた。「人が一人でいるのは良くない。わたしは彼のために、彼にふさわしい助け手を造ろう。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	25163	手	624b	CJK Unified Ideographs 	2010	GEN	002	018	主なる神は言われた。「人が一人でいるのは良くない。わたしは彼のために、彼にふさわしい助け手を造ろう。」
-Holy-Bible---Japanese---Japanese-Freedom-Bible	20309	何	4f55	CJK Unified Ideographs 	1183	GEN	002	019	主なる神は、野のすべての獣と空のすべての鳥を地面から形造り、人がそれらを何と呼ぶかを見るために、人のところに連れて来られた。人がそれぞれの生き物を呼んだ名前、それがその名前となった。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	20309	何	4f55	CJK Unified Ideographs 	1184	GEN	002	019	主なる神は、野のすべての獣と空のすべての鳥を地面から形造り、人がそれらを何と呼ぶかを見るために、人のところに連れて来られた。人がそれぞれの生き物を呼んだ名前、それがその名前となった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	36899	連	9023	CJK Unified Ideographs 	701	GEN	002	019	主なる神は、野のすべての獣と空のすべての鳥を地面から形造り、人がそれらを何と呼ぶかを見るために、人のところに連れて来られた。人がそれぞれの生き物を呼んだ名前、それがその名前となった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	26469	来	6765	CJK Unified Ideographs 	3160	GEN	002	019	主なる神は、野のすべての獣と空のすべての鳥を地面から形造り、人がそれらを何と呼ぶかを見るために、人のところに連れて来られた。人がそれぞれの生き物を呼んだ名前、それがその名前となった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12435	ん	3093	Hiragana 	4254	GEN	002	019	主なる神は、野のすべての獣と空のすべての鳥を地面から形造り、人がそれらを何と呼ぶかを見るために、人のところに連れて来られた。人がそれぞれの生き物を呼んだ名前、それがその名前となった。
@@ -49798,7 +49800,7 @@ Holy-Bible---Japanese---Japanese-Freedom-Bible	27450	欺	6b3a	CJK Unified Ideogr
 Holy-Bible---Japanese---Japanese-Freedom-Bible	21610	呪	546a	CJK Unified Ideographs 	195	GEN	003	014	主なる神は蛇に言われた。 「このことをしたゆえに、 あなたはすべての家畜、 すべての野の動物の中で呪われる。 あなたは腹ばいで進み、 一生の日々、ちりを食べる。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	33145	腹	8179	CJK Unified Ideographs 	115	GEN	003	014	主なる神は蛇に言われた。 「このことをしたゆえに、 あなたはすべての家畜、 すべての野の動物の中で呪われる。 あなたは腹ばいで進み、 一生の日々、ちりを食べる。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	36914	進	9032	CJK Unified Ideographs 	356	GEN	003	014	主なる神は蛇に言われた。 「このことをしたゆえに、 あなたはすべての家畜、 すべての野の動物の中で呪われる。 あなたは腹ばいで進み、 一生の日々、ちりを食べる。
-Holy-Bible---Japanese---Japanese-Freedom-Bible	23376	子	5b50	CJK Unified Ideographs 	6596	GEN	003	015	わたしは、あなたと女との間に、 あなたの子孫と女の子孫との間に敵意を置く。 彼はあなたの頭を打ち砕き、 あなたは彼のかかとを傷つける。」
+Holy-Bible---Japanese---Japanese-Freedom-Bible	23376	子	5b50	CJK Unified Ideographs 	6597	GEN	003	015	わたしは、あなたと女との間に、 あなたの子孫と女の子孫との間に敵意を置く。 彼はあなたの頭を打ち砕き、 あなたは彼のかかとを傷つける。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	23403	孫	5b6b	CJK Unified Ideographs 	287	GEN	003	015	わたしは、あなたと女との間に、 あなたの子孫と女の子孫との間に敵意を置く。 彼はあなたの頭を打ち砕き、 あなたは彼のかかとを傷つける。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	25973	敵	6575	CJK Unified Ideographs 	505	GEN	003	015	わたしは、あなたと女との間に、 あなたの子孫と女の子孫との間に敵意を置く。 彼はあなたの頭を打ち砕き、 あなたは彼のかかとを傷つける。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	24847	意	610f	CJK Unified Ideographs 	445	GEN	003	015	わたしは、あなたと女との間に、 あなたの子孫と女の子孫との間に敵意を置く。 彼はあなたの頭を打ち砕き、 あなたは彼のかかとを傷つける。」
@@ -49838,7 +49840,7 @@ Holy-Bible---Japanese---Japanese-Freedom-Bible	36578	転	8ee2	CJK Unified Ideogr
 Holy-Bible---Japanese---Japanese-Freedom-Bible	28814	炎	708e	CJK Unified Ideographs 	42	GEN	003	024	こうして神は人を追放し、命の木への道を守るために、エデンの園の東にケルビムと、四方に向かって回転する炎の剣を置かれた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	21091	剣	5263	CJK Unified Ideographs 	462	GEN	003	024	こうして神は人を追放し、命の木への道を守るために、エデンの園の東にケルビムと、四方に向かって回転する炎の剣を置かれた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12459	カ	30ab	Katakana 	1292	GEN	004	001	人はその妻エバを知った。彼女は身ごもり、カインを産んで言った。「私は主によって一人の男を得た。」
-Holy-Bible---Japanese---Japanese-Freedom-Bible	24351	弟	5f1f	CJK Unified Ideographs 	1229	GEN	004	002	彼女はまた、カインの弟アベルを産んだ。アベルは羊を飼う者となり、カインは土を耕す者となった。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	24351	弟	5f1f	CJK Unified Ideographs 	1230	GEN	004	002	彼女はまた、カインの弟アベルを産んだ。アベルは羊を飼う者となり、カインは土を耕す者となった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	12505	ベ	30d9	Katakana 	1375	GEN	004	002	彼女はまた、カインの弟アベルを産んだ。アベルは羊を飼う者となり、カインは土を耕す者となった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	32650	羊	7f8a	CJK Unified Ideographs 	891	GEN	004	002	彼女はまた、カインの弟アベルを産んだ。アベルは羊を飼う者となり、カインは土を耕す者となった。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	39164	飼	98fc	CJK Unified Ideographs 	117	GEN	004	002	彼女はまた、カインの弟アベルを産んだ。アベルは羊を飼う者となり、カインは土を耕す者となった。
@@ -49911,7 +49913,7 @@ Holy-Bible---Japanese---Japanese-Freedom-Bible	22259	図	56f3	CJK Unified Ideogr
 Holy-Bible---Japanese---Japanese-Freedom-Bible	26360	書	66f8	CJK Unified Ideographs 	676	GEN	005	001	これはアダムの系図の書である。神が人を創造された日、神は人を神に似せて造られた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	30334	百	767e	CJK Unified Ideographs 	605	GEN	005	003	アダムは百三十年生きて、彼自身に似た、彼のかたちどおりの男の子の父となり、その子をセツと名付けた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	20843	八	516b	CJK Unified Ideographs 	194	GEN	005	004	セツの父となって後、アダムは八百年生き、ほかにも息子や娘たちをもうけた。
-Holy-Bible---Japanese---Japanese-Freedom-Bible	12411	ほ	307b	Hiragana 	1375	GEN	005	004	セツの父となって後、アダムは八百年生き、ほかにも息子や娘たちをもうけた。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	12411	ほ	307b	Hiragana 	1374	GEN	005	004	セツの父となって後、アダムは八百年生き、ほかにも息子や娘たちをもうけた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	23064	娘	5a18	CJK Unified Ideographs 	588	GEN	005	004	セツの父となって後、アダムは八百年生き、ほかにも息子や娘たちをもうけた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	28079	涯	6daf	CJK Unified Ideographs 	80	GEN	005	005	こうして、アダムの全生涯は九百三十年であった。そして彼は死んだ。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	20061	九	4e5d	CJK Unified Ideographs 	114	GEN	005	005	こうして、アダムの全生涯は九百三十年であった。そして彼は死んだ。
@@ -50400,7 +50402,7 @@ Holy-Bible---Japanese---Japanese-Freedom-Bible	25307	招	62db	CJK Unified Ideogr
 Holy-Bible---Japanese---Japanese-Freedom-Bible	24059	巻	5dfb	CJK Unified Ideographs 	97	GEN	027	016	彼女は子山羊の毛皮を、彼の手と首の滑らかな部分に巻きつけた。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	38706	露	9732	CJK Unified Ideographs 	37	GEN	027	028	神があなたに、天の露と、 地の豊かな産物を、 豊かな穀物と新しいぶどう酒を与えてくださるように。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	31296	穀	7a40	CJK Unified Ideographs 	262	GEN	027	028	神があなたに、天の露と、 地の豊かな産物を、 豊かな穀物と新しいぶどう酒を与えてくださるように。
-Holy-Bible---Japanese---Japanese-Freedom-Bible	26032	新	65b0	CJK Unified Ideographs 	216	GEN	027	028	神があなたに、天の露と、 地の豊かな産物を、 豊かな穀物と新しいぶどう酒を与えてくださるように。
+Holy-Bible---Japanese---Japanese-Freedom-Bible	26032	新	65b0	CJK Unified Ideographs 	217	GEN	027	028	神があなたに、天の露と、 地の豊かな産物を、 豊かな穀物と新しいぶどう酒を与えてくださるように。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	38663	震	9707	CJK Unified Ideographs 	137	GEN	027	033	イサクは激しく身震いして言った。「それでは、獲物をしとめて私のところに持って来たのは誰だったのか。お前が来る前に、私はそのすべてを食べ、彼を祝福してしまった。そうだ、彼は祝福されるだろう。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	21930	喪	55aa	CJK Unified Ideographs 	21	GEN	027	041	父がヤコブを祝福したその祝福のゆえに、エサウはヤコブを憎んだ。エサウは心の中で言った。「父のための喪の日が近づいている。そのとき、私は弟ヤコブを殺してやる。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	20253	伝	4f1d	CJK Unified Ideographs 	269	GEN	027	042	長男エサウの言葉がリベカに伝えられた。彼女は人を遣わして次男ヤコブを呼び、彼に言った。「見なさい。あなたの兄エサウは、あなたを殺して恨みを晴らそうとしています。
@@ -50586,7 +50588,7 @@ Holy-Bible---Japanese---Japanese-Freedom-Bible	38918	順	9806	CJK Unified Ideogr
 Holy-Bible---Japanese---Japanese-Freedom-Bible	27005	楽	697d	CJK Unified Ideographs 	168	GEN	043	034	ヨセフは自分の前から彼らに分け前を送ったが、ベニヤミンの分け前は彼らの誰の分け前よりも五倍も多かった。彼らは飲み、ヨセフと共に楽しんだ。
 Holy-Bible---Japanese---Japanese-Freedom-Bible	26989	業	696d	CJK Unified Ideographs 	203	GEN	044	015	ヨセフは彼らに言った。「あなたがたがしたこの仕業は何だ。私のような者が、確かに占いをすることを知らなかったのか。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	8213	―	2015	General Punctuation 	58	GEN	044	030	ですから今、私がしもべである父のところへ帰ったとき、あの少年が一緒でなければ――父の命はあの少年の命と固く結ばれています――
-Holy-Bible---Japanese---Japanese-Freedom-Bible	20276	伴	4f34	CJK Unified Ideographs 	53	GEN	044	034	あの少年を伴わずに、どうして父のところへ上れるでしょう。父に降りかかる災いを、私は見ることができません。」
+Holy-Bible---Japanese---Japanese-Freedom-Bible	20276	伴	4f34	CJK Unified Ideographs 	52	GEN	044	034	あの少年を伴わずに、どうして父のところへ上れるでしょう。父に降りかかる災いを、私は見ることができません。」
 Holy-Bible---Japanese---Japanese-Freedom-Bible	39178	養	990a	CJK Unified Ideographs 	75	GEN	045	011	そこで私があなたを養いましょう。飢饉はなお五年続きます。あなたも家族も、持ち物も、窮乏することのないように。」』
 Holy-Bible---Japanese---Japanese-Freedom-Bible	31406	窮	7aae	CJK Unified Ideographs 	16	GEN	045	011	そこで私があなたを養いましょう。飢饉はなお五年続きます。あなたも家族も、持ち物も、窮乏することのないように。」』
 Holy-Bible---Japanese---Japanese-Freedom-Bible	20047	乏	4e4f	CJK Unified Ideographs 	53	GEN	045	011	そこで私があなたを養いましょう。飢饉はなお五年続きます。あなたも家族も、持ち物も、窮乏することのないように。」』
@@ -74032,27 +74034,27 @@ Holy-Bible---Romani---Eastern-Vlakh	1098	ъ	44a	Cyrillic 	1	GEN	034	009	Терэ
 Holy-Bible---Romani---Eastern-Vlakh	34	"	22	Basic Latin 	12	GEN	045	009	Акана грабинпэ тэ рисайвэн каринг мэрно дад тай роспхэнэн лэсти: «Акэ со дэл дума о Иосифо, теро шаво: "О Дэл стходя ман тэ хулаи пэ ся Египто. Ав мандэ, на цырдэ э время.
 Holy-Bible---Romani---Eastern-Vlakh	1065	Щ	429	Cyrillic 	5	RUT	001	011	Э Наоми пхэндя: — Щеялэ, рисайвэн черэ. Пала со тумэ тэ жан манца? Мэ со, анава инке шавэн, савэ авэна тумэнди ромэнца?
 Holy-Bible---Romani-Vlax---Arli-Luke	79	O	4f	Basic Latin 	256	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
-Holy-Bible---Romani-Vlax---Arli-Luke	110	n	6e	Basic Latin 	7648	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
+Holy-Bible---Romani-Vlax---Arli-Luke	110	n	6e	Basic Latin 	7651	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
 Holy-Bible---Romani-Vlax---Arli-Luke	32	 	20	Basic Latin 	23041	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
 Holy-Bible---Romani-Vlax---Arli-Luke	112	p	70	Basic Latin 	2442	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
-Holy-Bible---Romani-Vlax---Arli-Luke	105	i	69	Basic Latin 	6729	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
-Holy-Bible---Romani-Vlax---Arli-Luke	115	s	73	Basic Latin 	4493	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
+Holy-Bible---Romani-Vlax---Arli-Luke	105	i	69	Basic Latin 	6733	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
+Holy-Bible---Romani-Vlax---Arli-Luke	115	s	73	Basic Latin 	4491	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
 Holy-Bible---Romani-Vlax---Arli-Luke	100	d	64	Basic Latin 	3631	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
-Holy-Bible---Romani-Vlax---Arli-Luke	101	e	65	Basic Latin 	14372	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
-Holy-Bible---Romani-Vlax---Arli-Luke	97	a	61	Basic Latin 	14962	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
+Holy-Bible---Romani-Vlax---Arli-Luke	101	e	65	Basic Latin 	14370	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
+Holy-Bible---Romani-Vlax---Arli-Luke	97	a	61	Basic Latin 	14965	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
 Holy-Bible---Romani-Vlax---Arli-Luke	273	đ	111	Latin Extended-A 	1534	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
 Holy-Bible---Romani-Vlax---Arli-Luke	104	h	68	Basic Latin 	2772	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
-Holy-Bible---Romani-Vlax---Arli-Luke	114	r	72	Basic Latin 	5495	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
-Holy-Bible---Romani-Vlax---Arli-Luke	111	o	6f	Basic Latin 	8541	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
+Holy-Bible---Romani-Vlax---Arli-Luke	114	r	72	Basic Latin 	5493	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
+Holy-Bible---Romani-Vlax---Arli-Luke	111	o	6f	Basic Latin 	8536	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
 Holy-Bible---Romani-Vlax---Arli-Luke	118	v	76	Basic Latin 	3547	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
 Holy-Bible---Romani-Vlax---Arli-Luke	263	ć	107	Latin Extended-A 	548	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
 Holy-Bible---Romani-Vlax---Arli-Luke	109	m	6d	Basic Latin 	3108	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
-Holy-Bible---Romani-Vlax---Arli-Luke	107	k	6b	Basic Latin 	3232	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
-Holy-Bible---Romani-Vlax---Arli-Luke	108	l	6c	Basic Latin 	5439	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
-Holy-Bible---Romani-Vlax---Arli-Luke	116	t	74	Basic Latin 	3339	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
-Holy-Bible---Romani-Vlax---Arli-Luke	103	g	67	Basic Latin 	902	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
+Holy-Bible---Romani-Vlax---Arli-Luke	107	k	6b	Basic Latin 	3233	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
+Holy-Bible---Romani-Vlax---Arli-Luke	108	l	6c	Basic Latin 	5433	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
+Holy-Bible---Romani-Vlax---Arli-Luke	116	t	74	Basic Latin 	3340	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
+Holy-Bible---Romani-Vlax---Arli-Luke	103	g	67	Basic Latin 	905	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
 Holy-Bible---Romani-Vlax---Arli-Luke	117	u	75	Basic Latin 	2947	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
-Holy-Bible---Romani-Vlax---Arli-Luke	106	j	6a	Basic Latin 	2295	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
+Holy-Bible---Romani-Vlax---Arli-Luke	106	j	6a	Basic Latin 	2298	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
 Holy-Bible---Romani-Vlax---Arli-Luke	122	z	7a	Basic Latin 	533	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
 Holy-Bible---Romani-Vlax---Arli-Luke	68	D	44	Basic Latin 	272	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
 Holy-Bible---Romani-Vlax---Arli-Luke	102	f	66	Basic Latin 	166	LUK	001	002	On pisinde ađahar sar so vaćerde amenđe okola kola taro anglunipe dikhle adala događaja hem kola inele sluge zako e Devlesoro lafi.
@@ -74061,7 +74063,7 @@ Holy-Bible---Romani-Vlax---Arli-Luke	65	A	41	Basic Latin 	588	LUK	001	003	Ađaha
 Holy-Bible---Romani-Vlax---Arli-Luke	44	,	2c	Basic Latin 	1421	LUK	001	003	Ađahar hem me, palo adava so taro anglunipe šukar ispitujinđum sa adava, mangljum tuće sa palo redo te pisinav,
 Holy-Bible---Romani-Vlax---Arli-Luke	353	š	161	Latin Extended-A 	1092	LUK	001	003	Ađahar hem me, palo adava so taro anglunipe šukar ispitujinđum sa adava, mangljum tuće sa palo redo te pisinav,
 Holy-Bible---Romani-Vlax---Arli-Luke	269	č	10d	Latin Extended-A 	989	LUK	001	004	te šaj ove uverime dai čače sa adava so injan sikavdo.
-Holy-Bible---Romani-Vlax---Arli-Luke	75	K	4b	Basic Latin 	168	LUK	001	005	Kad o Irod inele caro ani Judeja, nesavo manuš palo anav Zaharija inele svešteniko e izraelconengoro, oto redo e Avijasoro. E Zaharijasiri romni da inele oto pleme e Aaronesoro. Lakoro anav inele Jelisaveta.
+Holy-Bible---Romani-Vlax---Arli-Luke	75	K	4b	Basic Latin 	170	LUK	001	005	Kad o Irod inele caro ani Judeja, nesavo manuš palo anav Zaharija inele svešteniko e izraelconengoro, oto redo e Avijasoro. E Zaharijasiri romni da inele oto pleme e Aaronesoro. Lakoro anav inele Jelisaveta.
 Holy-Bible---Romani-Vlax---Arli-Luke	73	I	49	Basic Latin 	781	LUK	001	005	Kad o Irod inele caro ani Judeja, nesavo manuš palo anav Zaharija inele svešteniko e izraelconengoro, oto redo e Avijasoro. E Zaharijasiri romni da inele oto pleme e Aaronesoro. Lakoro anav inele Jelisaveta.
 Holy-Bible---Romani-Vlax---Arli-Luke	99	c	63	Basic Latin 	394	LUK	001	005	Kad o Irod inele caro ani Judeja, nesavo manuš palo anav Zaharija inele svešteniko e izraelconengoro, oto redo e Avijasoro. E Zaharijasiri romni da inele oto pleme e Aaronesoro. Lakoro anav inele Jelisaveta.
 Holy-Bible---Romani-Vlax---Arli-Luke	74	J	4a	Basic Latin 	204	LUK	001	005	Kad o Irod inele caro ani Judeja, nesavo manuš palo anav Zaharija inele svešteniko e izraelconengoro, oto redo e Avijasoro. E Zaharijasiri romni da inele oto pleme e Aaronesoro. Lakoro anav inele Jelisaveta.
@@ -74436,10 +74438,10 @@ Holy-Bible---Romani-Vlax---Servi-Bible	1031	Ї	407	Cyrillic 	2	RUT	001	021	Ка�
 Holy-Bible---Romani-Vlax---Servi-Bible	8211	–	2013	General Punctuation 	1	RUT	003	013	Ачпэ пы рят катэ. Дэнзор, кала вов скамэла тэ вытинэ тут, када мишто – мэк кади и тэ авэл. Нэ сар на закамэла, чячимаґа, сар кода, со джюдо РАЙ, када тирава мэ. Сов катэ ды дэнзор.
 Holy-Bible---Romanian---Bayash-Luke	78	N	4e	Basic Latin 	123	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	106	j	6a	Basic Latin 	3810	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
-Holy-Bible---Romanian---Bayash-Luke	97	a	61	Basic Latin 	8905	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
+Holy-Bible---Romanian---Bayash-Luke	97	a	61	Basic Latin 	8904	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	32	 	20	Basic Latin 	21756	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	122	z	7a	Basic Latin 	1242	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
-Holy-Bible---Romanian---Bayash-Luke	259	ă	103	Latin Extended-A 	8321	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
+Holy-Bible---Romanian---Bayash-Luke	259	ă	103	Latin Extended-A 	8350	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	115	s	73	Basic Latin 	4467	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	101	e	65	Basic Latin 	4136	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	107	k	6b	Basic Latin 	3132	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
@@ -74453,7 +74455,7 @@ Holy-Bible---Romanian---Bayash-Luke	112	p	70	Basic Latin 	2410	LUK	001	002	Nja z
 Holy-Bible---Romanian---Bayash-Luke	111	o	6f	Basic Latin 	3895	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	269	č	10d	Latin Extended-A 	1051	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	353	š	161	Latin Extended-A 	2281	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
-Holy-Bible---Romanian---Bayash-Luke	117	u	75	Basic Latin 	6068	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
+Holy-Bible---Romanian---Bayash-Luke	117	u	75	Basic Latin 	6040	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	98	b	62	Basic Latin 	657	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	105	i	69	Basic Latin 	4755	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	68	D	44	Basic Latin 	542	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.

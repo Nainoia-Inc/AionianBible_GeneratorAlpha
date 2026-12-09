@@ -1,6 +1,6 @@
 # File Name: RAWCHECK.txt
-# File Size: 4906084     
-# File Date: 11/27/2026 13:21:16
+# File Size: 4906083     
+# File Date: 12/8/2026 08:11:46
 # File Purpose: Supporting resource for the Aionian Bible project
 # File Location: https://resources.AionianBible.org
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026

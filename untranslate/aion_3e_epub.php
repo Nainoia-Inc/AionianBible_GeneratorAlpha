@@ -189,7 +189,7 @@ EOF;
 	$front	= "";
 	$back   = "";
 	$backot = "";
-	if ($G_FORPRINT['LANGUAGE']=="Hebrew") {
+	if ($G_VERSIONS['LANGUAGEENGLISH']=="Hebrew") {
 		$front	= " ( ";
 		$back   = " HRNT ) ";
 		$backot   = " ) ";

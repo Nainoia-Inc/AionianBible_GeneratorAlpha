@@ -1,6 +1,6 @@
 # File Name: UNTRANSLATEMODULE.txt
-# File Size: 54221891    
-# File Date: 11/27/2026 15:31:22
+# File Size: 54221888    
+# File Date: 12/8/2026 10:09:14
 # File Purpose: Supporting resource for the Aionian Bible project
 # File Location: https://resources.AionianBible.org
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
@@ -14901,8 +14901,8 @@ Holy-Bible---Chin-Thado---Chongthu-Bible	MISSING,	041	MAR	010	017	AIONIAN		Chuin
 Holy-Bible---Chin-Thado---Chongthu-Bible	MULTIPLE(2),	041	MAR	010	030	AIONS,AIONIAN		Ajatja a in le lou, sopi pasal, sopi numei, nu le pa, chate chuleh nei le gou—bolsetna thohpum puma akisan ding ahi. Chuleh khonung hinkhoa tonsot hinkemlou anei ding ahi. (aiōn g165, aiōnios g166)	But he shall receive an hundredfold now in this time, houses, and brethren, and sisters, and mothers, and children, and lands, with persecutions; and in the world to come eternal life.
 Holy-Bible---Chin-Thado---Chongthu-Bible	MISSING,	041	MAR	011	014	AIONS		Jesun thingphung jah a chun, “Tukal lhah koiman natheiga nekit tahih hen!” atitan ahi. Chutia asei chu aseijui ten ana jauvin ahi. (aiōn g165)	And Jesus answered and said unto it, No man eat fruit of thee hereafter for ever.  And his disciples heard [it.]
 Holy-Bible---Chin-Thado---Chongthu-Bible	MISSING,	042	LUK	001	033	AIONS		Chule Israel chunga tonsot a vai apoh ding, alenggam in beitih aneilou ding ahi!” ati. (aiōn g165)	And he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end.
-Holy-Bible---Chin-Thado---Chongthu-Bible	MISSING,	042	LUK	001	055	AIONS		Ajeh chu aman hiche kitepna hi iputeu, Abraham, chule achate dinga asem ahi.” (aiōn g165)	As he spake to our fathers, to Abraham, and to his seed for ever.
-Holy-Bible---Chin-Thado---Chongthu-Bible	MISSING,	042	LUK	001	070	AIONS		Athemgao thengte henga malaiya akitepna banga (aiōn g165)	As he spake by the mouth of his holy prophets, which have been since the world began:
+Holy-Bible---Chin-Thado---Chongthu-Bible	MISSING,	042	LUK	001	055	AIONS		Ajeh chu aman hiche kitepna hi iputeu, Abraham le achate dinga asem ahi.” (aiōn g165)	As he spake to our fathers, to Abraham, and to his seed for ever.
+Holy-Bible---Chin-Thado---Chongthu-Bible	MISSING,	042	LUK	001	070	AIONS		athemgao thengte henga malaiya akitepna bangin. (aiōn g165)	As he spake by the mouth of his holy prophets, which have been since the world began:
 Holy-Bible---Chin-Thado---Chongthu-Bible	MISSING,	042	LUK	008	031	ABYSS		Thilha ho chun Jesun atosin bei onghom'a asol louna diuvin angeh tauve. (Abyssos g12)	And they besought him that he would not command them to go out into the deep.
 Holy-Bible---Chin-Thado---Chongthu-Bible	MISSING,	042	LUK	010	015	HADES		Chule nangho Capernaum mite, van gam'ah jabolna chang nauvin natem? Nachan loudiu ahi, thina mun'a na chesuh joh diu ahi,” ati. (Hadēs g86)	And thou, Capernaum, which art exalted to heaven, shalt be thrust down to hell.
 Holy-Bible---Chin-Thado---Chongthu-Bible	MISSING,	042	LUK	010	025	AIONIAN		Nikhat hou danthua them khat Jesu patep dingin ading doh in hiche thudoh hi adonge, “Houhil, tonsot hinna kanei theina dia ipi kabol ding ham?” ati. (aiōnios g166)	And, behold, a certain lawyer stood up, and tempted him, saying, Master, what shall I do to inherit eternal life?
