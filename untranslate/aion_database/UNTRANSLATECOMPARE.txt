@@ -1,6 +1,6 @@
 # File Name: UNTRANSLATECOMPARE.txt
-# File Size: 41222080    
-# File Date: 12/8/2026 10:06:09
+# File Size: 41222082    
+# File Date: 12/10/2026 19:38:26
 # File Purpose: Supporting resource for the Aionian Bible project
 # File Location: https://resources.AionianBible.org
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
@@ -677,7 +677,7 @@ Holy-Bible---Chin-Matu---Matupi-Chin-2019	064	3JO	001	014	Tedae nangmih te tlek 
 Holy-Bible---Chin-Matu---Matupi-Chin-Bible	064	3JO	001	014	Tedae nangmih te tlek hmuh ham ka ngaiuep. Te vaengah ka neh ka rhoi te n'thui bitni. Nang taengah ngaimongnah om seh. Paya rhoek loh nang toidal uh. Paya rhoek te a ming neh toidal lah.	But I trust I shall shortly see thee, and we shall speak face to face.  Peace [be] to thee.  [Our] friends salute thee.  Greet the friends by name.
 Holy-Bible---Chin-Siyin---Siyin-Chin-Bible	064	3JO	001	014	Ahihang hai ngawl in hong mu tu in ki um khi hi, maitang kisi in i ki paupui tu hi. Thinnopna hong om tahen. I lawm te in hong nukset hi. Lawmte minlo in nukset in.	But I trust I shall shortly see thee, and we shall speak face to face.  Peace [be] to thee.  [Our] friends salute thee.  Greet the friends by name.
 Holy-Bible---Chin-Thado---Chongthu-Bible	022	SOL	006	013	Zailom: Hung kile in, hung kile kit tan, O Shulam nungahnu. Hung kinung heijin, hung kit in, i-kimuto kit theina diuvin. Moulang: Shulam nungahnun lamthem ho golnia akigol uva alam nau kikah-a achephei dimdem khu i-dinga nang hon na galdot jing’u hitantem?	Return, return, O Shulamite; return, return, that we may look upon thee.  What will ye see in the Shulamite?  As it were the company of two armies.
-Holy-Bible---Chin-Thado---Chongthu-Bible	064	3JO	001	014	Ajeh chu nangma toh kimaitoa kimuto vah ding kakinemin ahi. Chuphat leh kimaitoa ikihoulim ding ahi. Cham-lungmon konna in umpiuvin. Hiche mun a nagol hon chibai nahin peuve: Keima tah in chibai kahin bolna hi chuche mun a umho henga achang cheh un seipeh un.	But I trust I shall shortly see thee, and we shall speak face to face.  Peace [be] to thee.  [Our] friends salute thee.  Greet the friends by name.
+Holy-Bible---Chin-Thado---Chongthu-Bible	064	3JO	001	014	Ajeh chu nangma toh kimaitoa kimuto vah ding kakinemin ahi. Chuphat leh kimaitoa ikihoulim ding ahi. Cham-lungmon konna in umpiuvin. Hiche mun a nagol hon chibai nahin peuve: Keima tah in chibai kahin bolna hi chuche mun a umho heng'a achang cheh un seipeh un.	But I trust I shall shortly see thee, and we shall speak face to face.  Peace [be] to thee.  [Our] friends salute thee.  Greet the friends by name.
 Holy-Bible---Chin-Thaiphum---Thai-Phum-Bible	064	3JO	001	014	Palang kâhmo roi pawiteh buet touh hoi buet touh lawk kâpan han telah ngaihawi hoi ka o. Nang koe roumnae awmseh. Huikonaw nihai kut na man awh. Nang koe kaawm e huikonaw e min pâpho nateh, ahnimae kut man pouh lah a.	But I trust I shall shortly see thee, and we shall speak face to face.  Peace [be] to thee.  [Our] friends salute thee.  Greet the friends by name.
 Holy-Bible---Chinese---Chinese-Easy-to-Read	064	3JO	001	014	盼望很快就见到你，这样我们就可以见面谈。 愿你平安！这里的朋友们向你问候。请替我向各位朋友一一问候。	But I trust I shall shortly see thee, and we shall speak face to face.  Peace [be] to thee.  [Our] friends salute thee.  Greet the friends by name.
 Holy-Bible---Chinese---Chinese-Sigao-Bible	001	GEN	031	055	拉班清早起來，與自己的外孫和女兒吻別，祝福了他們，便起身回本鄉去了。	And early in the morning Laban rose up, and kissed his sons and his daughters, and blessed them: and Laban departed, and returned unto his place.

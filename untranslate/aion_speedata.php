@@ -1237,35 +1237,35 @@ $heb11_8 =
 	? "<Paragraph textformat='center' fontfamily='FF-PmaF' $bidi_center><I><Value>$heb11_8</Value></I><Value> - $heb11_8_b</Value></Paragraph>"
 	: (!empty($heb11_8)
 	? "<Paragraph textformat='center' fontfamily='FF-Pmap'><I><Value>$heb11_8</Value></I><Value> - $heb11_8_b</Value></Paragraph>"
-	: "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pmap'><I><Value>“By faith, Abraham, when he was called, obeyed to go out to the place which he was to receive for an inheritance. He went out, not knowing where he went”</Value></I><Br /><Value>Hebrews 11:8</Value></Paragraph>"));
+	: "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pmap'><I><Value>“By faith, Abraham, when he was called, obeyed to go out to the place which he was to receive for an inheritance. He went out, not knowing where he went.”</Value></I><Br /><Value>Hebrews 11:8</Value></Paragraph>"));
 	
 $exo13_17 =
 	($v_font=='FOREIGN' && !empty($exo13_17)
 	? "<Paragraph textformat='center' fontfamily='FF-PmaF' $bidi_center><I><Value>$exo13_17</Value></I><Value> - $exo13_17_b</Value></Paragraph>"
 	: (!empty($exo13_17)
 	? "<Paragraph textformat='center' fontfamily='FF-Pmap'><I><Value>$exo13_17</Value></I><Value> - $exo13_17_b</Value></Paragraph>"
-	: "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pmap'><I><Value>“When Pharaoh had let the people go, God didn’t lead them by the way of the land of the Philistines, although that was near;</Value><Br /><Value>for God said, ‘Lest perhaps the people change their minds when they see war, and they return to Egypt’” </Value></I><Value> Exodus 13:17</Value></Paragraph>"));
+	: "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pmap'><I><Value>“When Pharaoh had let the people go, God didn’t lead them by the way of the land of the Philistines, although that was near;</Value><Br /><Value>for God said, ‘Lest perhaps the people change their minds when they see war, and they return to Egypt.’” </Value></I><Value> Exodus 13:17</Value></Paragraph>"));
 	
 $mar10_45 =
 	($v_font=='FOREIGN' && !empty($mar10_45)
 	? "<Paragraph textformat='center' fontfamily='FF-PmaF' $bidi_center><I><Value>$mar10_45</Value></I><Value> - $mar10_45_b</Value></Paragraph>"
 	: (!empty($mar10_45)
 	? "<Paragraph textformat='center' fontfamily='FF-Pmap'><I><Value>$mar10_45</Value></I><Value> - $mar10_45_b</Value></Paragraph>"
-	: "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pmap'><I><Value>“For the Son of Man also came not to be served, but to serve, and to give his life as a ransom for many”</Value></I><Br /><Value>Mark 10:45</Value></Paragraph>"));
+	: "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pmap'><I><Value>“For the Son of Man also came not to be served, but to serve, and to give his life as a ransom for many.”</Value></I><Br /><Value>Mark 10:45</Value></Paragraph>"));
 	
 $rom1_1 =
 	($v_font=='FOREIGN' && !empty($rom1_1)
 	? "<Paragraph textformat='center' fontfamily='FF-PmaF' $bidi_center><I><Value>$rom1_1</Value></I><Value> - $rom1_1_b</Value></Paragraph>"
 	: (!empty($rom1_1)
 	? "<Paragraph textformat='center' fontfamily='FF-Pmap'><I><Value>$rom1_1</Value></I><Value> - $rom1_1_b</Value></Paragraph>"
-	: "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pmap'><I><Value>“Paul, a servant of Jesus Christ, called to be an apostle, set apart for the Good News of God”</Value></I><Br /><Value>Romans 1:1</Value></Paragraph>"));
+	: "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pmap'><I><Value>“Paul, a servant of Jesus Christ, called to be an apostle, set apart for the Good News of God.”</Value></I><Br /><Value>Romans 1:1</Value></Paragraph>"));
 	
 $mat28_19 =
 	($v_font=='FOREIGN' && !empty($mat28_19)
 	? "<Paragraph textformat='center' fontfamily='FF-PmaF' $bidi_center><I><Value>$mat28_19</Value></I><Value> - $mat28_19_b</Value></Paragraph>"
 	: (!empty($mat28_19)
 	? "<Paragraph textformat='center' fontfamily='FF-Pmap'><I><Value>$mat28_19</Value></I><Value> - $mat28_19_b</Value></Paragraph>"
-	: "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pmap'><I><Value>“Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit”</Value></I><Br /><Value>Matthew 28:19</Value></Paragraph>"));
+	: "<Paragraph language='en-US' textformat='center' fontfamily='FF-Pmap'><I><Value>“Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit.”</Value></I><Br /><Value>Matthew 28:19</Value></Paragraph>"));
 	
 // arial font for numbers, percents, hyphen, space
 if ($v_font=='FOREIGN' && (!($gen3_24=preg_replace("/([\-0-9:%, ]{3,})/","</Value><Span language='en-US'><Fontface fontfamily='FF-Pixt'><Value> </Value><Value>$1</Value><Value> </Value></Fontface></Span><Value>",$gen3_24,-1,$count)) || $count>1)) {		AION_ECHO("JEFF NOTICE! preg_replace(numbers)"); }

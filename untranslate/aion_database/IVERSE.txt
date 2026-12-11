@@ -1,6 +1,6 @@
 # File Name: IVERSE.txt
-# File Size: 1249264     
-# File Date: 12/8/2026 10:37:08
+# File Size: 1249265     
+# File Date: 12/10/2026 20:12:30
 # File Purpose: Supporting resource for the Aionian Bible project
 # File Location: https://resources.AionianBible.org
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
@@ -104,24 +104,24 @@ Holy-Bible---Arapaho---Arapaho-Luke	EXO-013-017
 Holy-Bible---Arapaho---Arapaho-Luke	MAR-010-045		
 Holy-Bible---Arapaho---Arapaho-Luke	ROM-001-001		
 Holy-Bible---Arapaho---Arapaho-Luke	MAT-028-019		
-Holy-Bible---Armenian---Armenian-Bible-Eastern	JOH-003-016	ՅՈՎՀԱՆՆՈԻ 3:16	քանի որ Աստուած այնքան սիրեց աշխարհը, որ մինչեւ իսկ իր միածին Որդուն տուեց, որպէսզի, ով նրան հաւատում է, չկորչի, այլ ընդունի յաւիտենական կեանքը.
-Holy-Bible---Armenian---Armenian-Bible-Eastern	GEN-003-024	ԾՆՆԴՈՑ 3:24	Աստուած դուրս հանեց Ադամին, բնակեցրեց բերկրութեան դրախտի դիմաց եւ հրամայեց քերովբէներին ու բոցեղէն սրին շուրջանակի հսկել դէպի կենաց ծառը տանող ճանապարհները:
-Holy-Bible---Armenian---Armenian-Bible-Eastern	LUK-023-034	ՂՈԻԿԱՍ 23:34	Եւ Յիսուս ասաց. «Հա՛յր, ների՛ր դրանց, որովհետեւ չգիտեն, թէ ինչ են անում»: Եւ նրա զգեստները բաժանելու համար վիճակ գցեցին:
+Holy-Bible---Armenian---Armenian-Bible-Eastern	JOH-003-016	Յովհաննու 3:16	քանի որ Աստուած այնքան սիրեց աշխարհը, որ մինչեւ իսկ իր միածին Որդուն տուեց, որպէսզի, ով նրան հաւատում է, չկորչի, այլ ընդունի յաւիտենական կեանքը.
+Holy-Bible---Armenian---Armenian-Bible-Eastern	GEN-003-024	Ծննդոց 3:24	Աստուած դուրս հանեց Ադամին, բնակեցրեց բերկրութեան դրախտի դիմաց եւ հրամայեց քերովբէներին ու բոցեղէն սրին շուրջանակի հսկել դէպի կենաց ծառը տանող ճանապարհները:
+Holy-Bible---Armenian---Armenian-Bible-Eastern	LUK-023-034	Ղուկաս 23:34	Եւ Յիսուս ասաց. «Հա՛յր, ների՛ր դրանց, որովհետեւ չգիտեն, թէ ինչ են անում»: Եւ նրա զգեստները բաժանելու համար վիճակ գցեցին:
 Holy-Bible---Armenian---Armenian-Bible-Eastern	REV-021-002		 
 Holy-Bible---Armenian---Armenian-Bible-Eastern	HEB-011-008		
-Holy-Bible---Armenian---Armenian-Bible-Eastern	EXO-013-017	ԵԼՔ 13:17	Երբ փարաւոնն արձակեց ժողովրդին, Աստուած նրանց կարճ ճանապարհով՝ Փղշտացիների երկրով չառաջնորդեց, որովհետեւ Աստուած մտածեց, թէ ժողովուրդը պատերազմի բռնուելով՝ գուցէ վախենայ ու Եգիպտոս վերադառնայ:
-Holy-Bible---Armenian---Armenian-Bible-Eastern	MAR-010-045	ՄԱՐԿՈՍ 10:45	որովհետեւ մարդու Որդին էլ չեկաւ ծառայութիւն ընդունելու, այլ՝ ծառայելու եւ տալու իր անձը որպէս փրկանք շատերի փոխարէն»:
+Holy-Bible---Armenian---Armenian-Bible-Eastern	EXO-013-017	Ելք 13:17	Երբ փարաւոնն արձակեց ժողովրդին, Աստուած նրանց կարճ ճանապարհով՝ Փղշտացիների երկրով չառաջնորդեց, որովհետեւ Աստուած մտածեց, թէ ժողովուրդը պատերազմի բռնուելով՝ գուցէ վախենայ ու Եգիպտոս վերադառնայ:
+Holy-Bible---Armenian---Armenian-Bible-Eastern	MAR-010-045	Մարկոս 10:45	որովհետեւ մարդու Որդին էլ չեկաւ ծառայութիւն ընդունելու, այլ՝ ծառայելու եւ տալու իր անձը որպէս փրկանք շատերի փոխարէն»:
 Holy-Bible---Armenian---Armenian-Bible-Eastern	ROM-001-001		
-Holy-Bible---Armenian---Armenian-Bible-Eastern	MAT-028-019	ՄԱՏԹԷՈՍ 28:19	Գնացէ՛ք ուրեմն աշակերտ դարձրէ՛ք բոլոր ազգերին, նրանց մկրտեցէ՛ք Հօր եւ Որդու եւ Սուրբ Հոգու անունով:
-Holy-Bible---Armenian---Armenian-Bible-Western	JOH-003-016	ՅՈՎՀԱՆՆՈԻ 3:16	Որովհետեւ Աստուած ա՛յնպէս սիրեց աշխարհը, որ մինչեւ անգամ տուաւ իր միածին Որդին, որպէսզի ո՛վ որ հաւատայ անոր՝ չկորսուի, հապա ունենայ յաւիտենական կեանքը:
+Holy-Bible---Armenian---Armenian-Bible-Eastern	MAT-028-019	Մատթէոս 28:19	Գնացէ՛ք ուրեմն աշակերտ դարձրէ՛ք բոլոր ազգերին, նրանց մկրտեցէ՛ք Հօր եւ Որդու եւ Սուրբ Հոգու անունով:
+Holy-Bible---Armenian---Armenian-Bible-Western	JOH-003-016	Յովհաննու 3:16	Որովհետեւ Աստուած ա՛յնպէս սիրեց աշխարհը, որ մինչեւ անգամ տուաւ իր միածին Որդին, որպէսզի ո՛վ որ հաւատայ անոր՝ չկորսուի, հապա ունենայ յաւիտենական կեանքը:
 Holy-Bible---Armenian---Armenian-Bible-Western	GEN-003-024		
-Holy-Bible---Armenian---Armenian-Bible-Western	LUK-023-034	ՂՈԻԿԱՍ 23:34	Յիսուս ըսաւ. «Հա՛յր, ներէ՛ անոնց, որովհետեւ չեն գիտեր թէ ի՛նչ կ՚ընեն»: Յետոյ անոր հանդերձները բաժնելու ատեն՝ վիճակ ձգեցին:
-Holy-Bible---Armenian---Armenian-Bible-Western	REV-021-002	ՅԱՅՏՆՈՒԹԻՒՆ ՅՈՎՀԱՆՆՈՒ 21:2-3	Տեսայ սուրբ քաղաքը՝ նո՛ր Երուսաղէմը, որ կ՚իջնէր երկինքէն՝ Աստուծմէ, իր ամուսինին համար զարդարուած հարսի մը պէս պատրաստուած: Ու լսեցի երկինքէն հզօր ձայն մը՝ որ կ՚ըսէր. «Ահա՛ Աստուծոյ խորանը՝ մարդոց մէջ: Ի՛նք պիտի բնակի հոն, եւ անոնք պիտի ըլլան իր ժողովուրդը. Աստուած ի՛նք պիտի ըլլայ անոնց հետ՝ իբր անոնց Աստուածը:
-Holy-Bible---Armenian---Armenian-Bible-Western	HEB-011-008	ԵԲՐԱՅԵՑԻՍ 11:8	Հաւատքո՛վ Աբրահամ հնազանդեցաւ, երբ կանչուեցաւ մեկնելու տեղ մը՝ որ պիտի ստանար իբր ժառանգութիւն, ու մեկնեցաւ՝ առանց գիտնալու թէ ո՛ւր կ՚երթար:
+Holy-Bible---Armenian---Armenian-Bible-Western	LUK-023-034	Ղուկաս 23:34	Յիսուս ըսաւ. «Հա՛յր, ներէ՛ անոնց, որովհետեւ չեն գիտեր թէ ի՛նչ կ՚ընեն»: Յետոյ անոր հանդերձները բաժնելու ատեն՝ վիճակ ձգեցին:
+Holy-Bible---Armenian---Armenian-Bible-Western	REV-021-002	Յայտնութիւն Յովհաննու 21:2-3	Տեսայ սուրբ քաղաքը՝ նո՛ր Երուսաղէմը, որ կ՚իջնէր երկինքէն՝ Աստուծմէ, իր ամուսինին համար զարդարուած հարսի մը պէս պատրաստուած: Ու լսեցի երկինքէն հզօր ձայն մը՝ որ կ՚ըսէր. «Ահա՛ Աստուծոյ խորանը՝ մարդոց մէջ: Ի՛նք պիտի բնակի հոն, եւ անոնք պիտի ըլլան իր ժողովուրդը. Աստուած ի՛նք պիտի ըլլայ անոնց հետ՝ իբր անոնց Աստուածը:
+Holy-Bible---Armenian---Armenian-Bible-Western	HEB-011-008	Եբրայեցիս 11:8	Հաւատքո՛վ Աբրահամ հնազանդեցաւ, երբ կանչուեցաւ մեկնելու տեղ մը՝ որ պիտի ստանար իբր ժառանգութիւն, ու մեկնեցաւ՝ առանց գիտնալու թէ ո՛ւր կ՚երթար:
 Holy-Bible---Armenian---Armenian-Bible-Western	EXO-013-017		
-Holy-Bible---Armenian---Armenian-Bible-Western	MAR-010-045	ՄԱՐԿՈՍ 10:45	Քանի որ մարդու Որդին եկաւ ո՛չ թէ սպասարկութիւն ընդունելու, հապա՝ սպասարկելու եւ իր անձը իբր փրկանք տալու շատերու համար»:
-Holy-Bible---Armenian---Armenian-Bible-Western	ROM-001-001	ՀՌՈՎՄԱՅԵՑԻՍ 1:1	Պօղոս, ծառայ Յիսուս Քրիստոսի, կանչուած՝ առաքեալ ըլլալու, նշանակուած՝ քարոզելու Աստուծոյ աւետարանը,
-Holy-Bible---Armenian---Armenian-Bible-Western	MAT-028-019	ՄԱՏԹԷՈՍ 28:19	Ուրեմն գացէ՛ք, աշակերտեցէ՛ք բոլոր ազգերը, մկրտեցէ՛ք զանոնք Հօր, Որդիին եւ Սուրբ Հոգիին անունով:
+Holy-Bible---Armenian---Armenian-Bible-Western	MAR-010-045	Մարկոս 10:45	Քանի որ մարդու Որդին եկաւ ո՛չ թէ սպասարկութիւն ընդունելու, հապա՝ սպասարկելու եւ իր անձը իբր փրկանք տալու շատերու համար»:
+Holy-Bible---Armenian---Armenian-Bible-Western	ROM-001-001	Հռովմայեցիս 1:1	Պօղոս, ծառայ Յիսուս Քրիստոսի, կանչուած՝ առաքեալ ըլլալու, նշանակուած՝ քարոզելու Աստուծոյ աւետարանը,
+Holy-Bible---Armenian---Armenian-Bible-Western	MAT-028-019	Մատթէոս 28:19	Ուրեմն գացէ՛ք, աշակերտեցէ՛ք բոլոր ազգերը, մկրտեցէ՛ք զանոնք Հօր, Որդիին եւ Սուրբ Հոգիին անունով:
 Holy-Bible---Aruamu---Aruamu-Bible	JOH-003-016	Jon 3:16	“God Otarir bar vamɨra iti. Egha God nguazimɨn itir gumazamiziba, bar me gifonge. A kamaghsua, gumazamiziba bar nɨghnɨzir gavgavim an Otarimɨn ikɨva ovengan kogh, zurara itir ikɨrɨmɨrir aghuarim iniam. Bizir kam bagha an Otarir bar vamɨran kam me ganɨngi.
 Holy-Bible---Aruamu---Aruamu-Bible	GEN-003-024	Jenesis 3:24	Egha God gumazim ko amizim batuegha, enselɨn bar gavgaviba amɨsefe, eghtɨ me Idenɨn Azenimɨn aruem anadi naghɨn tuivigh an ganam. Egha uaghan mɨdorozir sabam atɨ. Sabar kam, angazangarim ikia avir mɨzariar gavgavimɨn mɨn pamtem isia, danganibar bar uabɨ gɨghavkɨra gari. Dughiabar zurara enselɨn kaba ko mɨdorozir sabar kam azenir kamɨn gara iti, eghtɨ gumazitam temer ikɨrɨmɨrir angamɨra itim anɨdir kamɨn boroghɨn mangan kogham.
 Holy-Bible---Aruamu---Aruamu-Bible	LUK-023-034	Luk 23:34	Ezɨ Iesus kamaghɨn mɨgei, “Afeziam, me amir biziba, me dagh fozir puvatɨ. Nɨ men arazir kuraba gɨn amadagh.” Ezɨ mɨdorozir gumaziba Iesusɨn korotiaba iniasa satu gikararai.
@@ -236,7 +236,7 @@ Holy-Bible---Beaver---Beaver-Mark	LUK-023-034
 Holy-Bible---Beaver---Beaver-Mark	REV-021-002		 
 Holy-Bible---Beaver---Beaver-Mark	HEB-011-008		
 Holy-Bible---Beaver---Beaver-Mark	EXO-013-017		
-Holy-Bible---Beaver---Beaver-Mark	MAR-010-045	ST MARK 10:45	Ayi aghoo teze Chue atu makeochatichi ihe yuhchideya, ahwole tane gha keo-otichassi, kahchu khaooallu yeghataisi natlone yatachi ootane.
+Holy-Bible---Beaver---Beaver-Mark	MAR-010-045	St Mark 10:45	Ayi aghoo teze Chue atu makeochatichi ihe yuhchideya, ahwole tane gha keo-otichassi, kahchu khaooallu yeghataisi natlone yatachi ootane.
 Holy-Bible---Beaver---Beaver-Mark	ROM-001-001		
 Holy-Bible---Beaver---Beaver-Mark	MAT-028-019		
 Holy-Bible---Bekwel---Bekwel-Bible	JOH-003-016	Zaŋ 3:16	«Zɛɛb naadyeebakwyɛl bot kɔ bɔs. Ye ɛ́ nyɛ nadhis sɛŋɛlɛ mɔn'ɛ met. Etɛɛ náá, mot kwaadum koŋ nɛ nɛ ɔ needi ààgwyɛ. Nyɛ goka nyɛ bela tsik na kɔm-kɔm.
@@ -617,42 +617,42 @@ Holy-Bible---Cishingini---Cishingini-Bible	EXO-013-017	Kuta̱ 13:17	Ana FiriꞋa
 Holy-Bible---Cishingini---Cishingini-Bible	MAR-010-045		
 Holy-Bible---Cishingini---Cishingini-Bible	ROM-001-001		
 Holy-Bible---Cishingini---Cishingini-Bible	MAT-028-019		
-Holy-Bible---Coptic---Coptic-Boharic-NT	JOH-003-016	ⲒⲰⲀⲚⲚⲎⲚ ⲅ̅:ⲓ̅ⲋ̅	ⲠⲀⲒⲢⲎϮ ⲄⲀⲢ ⲀⲪⲚⲞⲨϮ ⲘⲈⲚⲢⲈ ⲠⲒⲔⲞⲤⲘⲞⲤ ϨⲰⲤⲦⲈ ⲠⲈϤϢⲎⲢⲒ ⲘⲘⲀⲨⲀⲦϤ ⲚⲦⲈϤⲦⲎⲒϤ ϨⲒⲚⲀ ⲞⲨⲞⲚ ⲚⲒⲂⲈⲚ ⲈⲐⲚⲀϨϮ ⲈⲢⲞϤ ⲚⲦⲈϤϢⲦⲈⲘⲦⲀⲔⲞ ⲀⲖⲖⲀ ⲚⲦⲈϤϬⲒ ⲚⲞⲨⲰⲚϦ ⲚⲈⲚⲈϨ.
+Holy-Bible---Coptic---Coptic-Boharic-NT	JOH-003-016	Ⲓⲱⲁⲛⲛⲏⲛ ⲅ̅:ⲓ̅ⲋ̅	ⲠⲀⲒⲢⲎϮ ⲄⲀⲢ ⲀⲪⲚⲞⲨϮ ⲘⲈⲚⲢⲈ ⲠⲒⲔⲞⲤⲘⲞⲤ ϨⲰⲤⲦⲈ ⲠⲈϤϢⲎⲢⲒ ⲘⲘⲀⲨⲀⲦϤ ⲚⲦⲈϤⲦⲎⲒϤ ϨⲒⲚⲀ ⲞⲨⲞⲚ ⲚⲒⲂⲈⲚ ⲈⲐⲚⲀϨϮ ⲈⲢⲞϤ ⲚⲦⲈϤϢⲦⲈⲘⲦⲀⲔⲞ ⲀⲖⲖⲀ ⲚⲦⲈϤϬⲒ ⲚⲞⲨⲰⲚϦ ⲚⲈⲚⲈϨ.
 Holy-Bible---Coptic---Coptic-Boharic-NT	GEN-003-024		
-Holy-Bible---Coptic---Coptic-Boharic-NT	LUK-023-034	ⲖⲞⲨⲔⲞⲚ ⲕ̅ⲅ̅:ⲗ̅ⲇ̅	ⲒⲎⲤⲞⲨⲤ ⲆⲈ ⲠⲈϪⲀϤ ϪⲈ ⲠⲀⲒⲰⲦ ⲬⲰ ⲚⲰⲞⲨ ⲈⲂⲞⲖ ϪⲈ ⲘⲠⲞⲨⲈⲘⲒ ⲈⲚⲎ ⲈⲦⲞⲨⲒⲢⲒ ⲘⲘⲞϤ.
-Holy-Bible---Coptic---Coptic-Boharic-NT	REV-021-002	Ϯ⳰ⲀⲠⲞⲔⲀⲖⲨⳘⲮⲒⲤ ⲕ̅ⲁ̅:ⲃ̅-ⲅ̅	ⲞⲨⲞϨ ⲀⲒⲚⲀⲨ ⲈϮⲂⲀⲔⲒ ⲈⲐⲞⲨⲀⲂ ⲒⲈⲢⲞⲤⲀⲖⲎⲘ ⲘⲂⲈⲢⲒ ⲈⲤⲚⲎⲞⲨ ⲈⲠⲈⲤⲎⲦ ⲈⲂⲞⲖ ϦⲈⲚⲦⲪⲈ ϨⲒⲦⲈⲚ ⲪⲚⲞⲨϮ ⲈⲤⲤⲈⲂⲦⲰⲦ ⲘⲪⲢⲎϮ ⲚⲞⲨϢⲈⲖⲈⲦ ⲈⲤⲤⲈⲖⲤⲰⲖ ⲘⲠⲈⲤϨⲀⲒ. ⲞⲨⲞϨ ⲀⲒⲤⲰⲦⲈⲘ ⲈⲞⲨⲚⲒϢϮ ⲚⲤⲘⲎ ⲈⲂⲞⲖ ϦⲈⲚⲦⲪⲈ ⲈⲤϪⲰ ⲘⲘⲞⲤ ϪⲈ ⲒⲤ ϮⲤⲔⲨⲚⲎ ⲚⲦⲈⲪⲚⲞⲨϮ ⲈⲤⲬⲎ ⲚⲈⲘ ⲚⲒⲢⲰⲘⲒ ⲞⲨⲞϨ ⲈϤⲈϢⲰⲠⲒ ⲚⲈⲘⲰⲞⲨ ⲞⲨⲞϨ ⲚⲐⲰⲞⲨ ϨⲰⲞⲨ ⲈⲨⲈϢⲰⲠⲒ ⲚⲀϤ ⲈⲞⲨⲖⲀⲞⲤ ⲞⲨⲞϨ ⲚⲐⲞϤ ⲪⲚⲞⲨϮ ⲈϤⲈϢⲰⲠⲒ ⲚⲈⲘⲰⲞⲨ
-Holy-Bible---Coptic---Coptic-Boharic-NT	HEB-011-008	ⲚⲒⳈⲈⲂⲢⲈⲞⲤ ⲓ̅ⲁ̅:ⲏ̅	ϦⲈⲚ ⲞⲨⲚⲀϨϮ ⲪⲎ ⲈⲦⲞⲨⲘⲞⲨϮ ⲈⲢⲞϤ ϪⲈ ⲀⲂⲢⲀⲀⲘ ⲀϤⲤⲰⲦⲈⲘ ⲈⲒ ⲈⲂⲞⲖ ⲈⲠⲒⲘⲀ ⲈⲚⲀϤⲚⲀϬ ⲒⲦϤ ⲚⲔⲖⲎⲢⲞⲚⲞⲘⲒⲀ ⲞⲨⲞϨ ⲀϤⲒ ⲈⲂⲞⲖ ⲚϤⲈⲘⲒ ⲀⲚ ϪⲈ ⲀϤⲘⲞϢⲒ ⲈⲐⲰⲚ.
+Holy-Bible---Coptic---Coptic-Boharic-NT	LUK-023-034	Ⲗⲟⲩⲕⲟⲛ ⲕ̅ⲅ̅:ⲗ̅ⲇ̅	ⲒⲎⲤⲞⲨⲤ ⲆⲈ ⲠⲈϪⲀϤ ϪⲈ ⲠⲀⲒⲰⲦ ⲬⲰ ⲚⲰⲞⲨ ⲈⲂⲞⲖ ϪⲈ ⲘⲠⲞⲨⲈⲘⲒ ⲈⲚⲎ ⲈⲦⲞⲨⲒⲢⲒ ⲘⲘⲞϤ.
+Holy-Bible---Coptic---Coptic-Boharic-NT	REV-021-002	Ϯ⳰ⲁⲡⲟⲕⲁⲗⲩⳙⲯⲓⲥ ⲕ̅ⲁ̅:ⲃ̅-ⲅ̅	ⲞⲨⲞϨ ⲀⲒⲚⲀⲨ ⲈϮⲂⲀⲔⲒ ⲈⲐⲞⲨⲀⲂ ⲒⲈⲢⲞⲤⲀⲖⲎⲘ ⲘⲂⲈⲢⲒ ⲈⲤⲚⲎⲞⲨ ⲈⲠⲈⲤⲎⲦ ⲈⲂⲞⲖ ϦⲈⲚⲦⲪⲈ ϨⲒⲦⲈⲚ ⲪⲚⲞⲨϮ ⲈⲤⲤⲈⲂⲦⲰⲦ ⲘⲪⲢⲎϮ ⲚⲞⲨϢⲈⲖⲈⲦ ⲈⲤⲤⲈⲖⲤⲰⲖ ⲘⲠⲈⲤϨⲀⲒ. ⲞⲨⲞϨ ⲀⲒⲤⲰⲦⲈⲘ ⲈⲞⲨⲚⲒϢϮ ⲚⲤⲘⲎ ⲈⲂⲞⲖ ϦⲈⲚⲦⲪⲈ ⲈⲤϪⲰ ⲘⲘⲞⲤ ϪⲈ ⲒⲤ ϮⲤⲔⲨⲚⲎ ⲚⲦⲈⲪⲚⲞⲨϮ ⲈⲤⲬⲎ ⲚⲈⲘ ⲚⲒⲢⲰⲘⲒ ⲞⲨⲞϨ ⲈϤⲈϢⲰⲠⲒ ⲚⲈⲘⲰⲞⲨ ⲞⲨⲞϨ ⲚⲐⲰⲞⲨ ϨⲰⲞⲨ ⲈⲨⲈϢⲰⲠⲒ ⲚⲀϤ ⲈⲞⲨⲖⲀⲞⲤ ⲞⲨⲞϨ ⲚⲐⲞϤ ⲪⲚⲞⲨϮ ⲈϤⲈϢⲰⲠⲒ ⲚⲈⲘⲰⲞⲨ
+Holy-Bible---Coptic---Coptic-Boharic-NT	HEB-011-008	Ⲛⲓⳉⲉⲃⲣⲉⲟⲥ ⲓ̅ⲁ̅:ⲏ̅	ϦⲈⲚ ⲞⲨⲚⲀϨϮ ⲪⲎ ⲈⲦⲞⲨⲘⲞⲨϮ ⲈⲢⲞϤ ϪⲈ ⲀⲂⲢⲀⲀⲘ ⲀϤⲤⲰⲦⲈⲘ ⲈⲒ ⲈⲂⲞⲖ ⲈⲠⲒⲘⲀ ⲈⲚⲀϤⲚⲀϬ ⲒⲦϤ ⲚⲔⲖⲎⲢⲞⲚⲞⲘⲒⲀ ⲞⲨⲞϨ ⲀϤⲒ ⲈⲂⲞⲖ ⲚϤⲈⲘⲒ ⲀⲚ ϪⲈ ⲀϤⲘⲞϢⲒ ⲈⲐⲰⲚ.
 Holy-Bible---Coptic---Coptic-Boharic-NT	EXO-013-017		
-Holy-Bible---Coptic---Coptic-Boharic-NT	MAR-010-045	ⳘⲀⲢⲔⲞⲚ ⲓ̅:ⲙ̅ⲉ̅	ⲞⲨ ⲄⲀⲢ ⲠⲰⲎⲢⲒ ⲘⲪⲢⲰⲘⲒ ⲚⲈⲦⲀϤⲒ ⲀⲚ ⲈⲐⲢⲞⲨϢⲈⲘϢⲎⲦϤ ⲀⲖⲖⲀ ⲈϢⲈⲘϢⲒ ⲞⲨⲞϨ ⲈϮ ⲚⲦⲈϤⲮⲨⲬⲎ ⲚⲤⲰϮ ⲚϢⲈⲂⲒⲰ ⲚⲞⲨⲘⲎϢ.
-Holy-Bible---Coptic---Coptic-Boharic-NT	ROM-001-001	ⲚⲒⲢⲰⳘⲈⲞⲤ ⲁ̅:ⲁ̅	ⲠⲀⲨⲖⲞⲤ ⲪⲂⲰⲔ ⲚⲒⲎⲤⲞⲨⲤ ⲠⲬⲢⲒⲤⲦⲞⲤ ⲠⲀⲠⲞⲤⲦⲞⲖⲞⲤ ⲈⲦⲐⲀϨⲈⲘ.
-Holy-Bible---Coptic---Coptic-Boharic-NT	MAT-028-019	ⳘⲀⲦⲐⲈⲞⲚ ⲕ̅ⲏ̅:ⲓ̅ⲑ̅	ⲘⲀϢⲈ ⲚⲰⲦⲈⲚ ⲞⲨⲚ ⲘⲀⲤⲂⲰ ⲚⲚⲒⲈⲐⲚⲞⲤ ⲦⲎⲢⲞⲨ ⲈⲢⲈⲦⲈⲚⲰⲘⲤ ⲘⲘⲰⲞⲨ ⲈⲪⲢⲀⲚ ⲘⲪⲒⲰⲦ ⲚⲈⲘ ⲠϢⲎⲢⲒ ⲚⲈⲘ ⲠⲒⲠⲚⲈⲨⲘⲀⲈⲐⲞⲨⲀⲂ.
-Holy-Bible---Coptic---Coptic-NT	JOH-003-016	ⲒⲰⲀⲚⲚⲎⲚ ⲅ̅:ⲓ̅ⲋ̅	ⲡⲁⲓⲣⲏϯ ⲅⲁⲣ ⲁ ⲫϯ ⲙⲉⲛⲣⲉ ⲡⲓⲕⲟⲥⲙⲟⲥ ϩⲱⲥⲧⲉ ⲡⲉϥϣⲏⲣⲓ ⳿ⲙⲙⲁⲩⲁⲧϥ ⳿ⲛⲧⲉϥⲧⲏⲓϥ ϩⲓⲛⲁ ⲟⲩⲟⲛ ⲛⲓⲃⲉⲛ ⲉⲑⲛⲁϩϯ ⳿ⲉⲣⲟϥ ⳿ⲛⲧⲉϥ⳿ϣⲧⲉⲙⲧⲁⲕⲟ ⲁⲗⲗⲁ ⳿ⲛⲧⲉϥϭⲓ ⳿ⲛⲟⲩⲱⲛϧ ⳿ⲛ⳿ⲉⲛⲉϩ.
+Holy-Bible---Coptic---Coptic-Boharic-NT	MAR-010-045	Ⳙⲁⲣⲕⲟⲛ ⲓ̅:ⲙ̅ⲉ̅	ⲞⲨ ⲄⲀⲢ ⲠⲰⲎⲢⲒ ⲘⲪⲢⲰⲘⲒ ⲚⲈⲦⲀϤⲒ ⲀⲚ ⲈⲐⲢⲞⲨϢⲈⲘϢⲎⲦϤ ⲀⲖⲖⲀ ⲈϢⲈⲘϢⲒ ⲞⲨⲞϨ ⲈϮ ⲚⲦⲈϤⲮⲨⲬⲎ ⲚⲤⲰϮ ⲚϢⲈⲂⲒⲰ ⲚⲞⲨⲘⲎϢ.
+Holy-Bible---Coptic---Coptic-Boharic-NT	ROM-001-001	Ⲛⲓⲣⲱⳙⲉⲟⲥ ⲁ̅:ⲁ̅	ⲠⲀⲨⲖⲞⲤ ⲪⲂⲰⲔ ⲚⲒⲎⲤⲞⲨⲤ ⲠⲬⲢⲒⲤⲦⲞⲤ ⲠⲀⲠⲞⲤⲦⲞⲖⲞⲤ ⲈⲦⲐⲀϨⲈⲘ.
+Holy-Bible---Coptic---Coptic-Boharic-NT	MAT-028-019	Ⳙⲁⲧⲑⲉⲟⲛ ⲕ̅ⲏ̅:ⲓ̅ⲑ̅	ⲘⲀϢⲈ ⲚⲰⲦⲈⲚ ⲞⲨⲚ ⲘⲀⲤⲂⲰ ⲚⲚⲒⲈⲐⲚⲞⲤ ⲦⲎⲢⲞⲨ ⲈⲢⲈⲦⲈⲚⲰⲘⲤ ⲘⲘⲰⲞⲨ ⲈⲪⲢⲀⲚ ⲘⲪⲒⲰⲦ ⲚⲈⲘ ⲠϢⲎⲢⲒ ⲚⲈⲘ ⲠⲒⲠⲚⲈⲨⲘⲀⲈⲐⲞⲨⲀⲂ.
+Holy-Bible---Coptic---Coptic-NT	JOH-003-016	Ⲓⲱⲁⲛⲛⲏⲛ ⲅ̅:ⲓ̅ⲋ̅	ⲡⲁⲓⲣⲏϯ ⲅⲁⲣ ⲁ ⲫϯ ⲙⲉⲛⲣⲉ ⲡⲓⲕⲟⲥⲙⲟⲥ ϩⲱⲥⲧⲉ ⲡⲉϥϣⲏⲣⲓ ⳿ⲙⲙⲁⲩⲁⲧϥ ⳿ⲛⲧⲉϥⲧⲏⲓϥ ϩⲓⲛⲁ ⲟⲩⲟⲛ ⲛⲓⲃⲉⲛ ⲉⲑⲛⲁϩϯ ⳿ⲉⲣⲟϥ ⳿ⲛⲧⲉϥ⳿ϣⲧⲉⲙⲧⲁⲕⲟ ⲁⲗⲗⲁ ⳿ⲛⲧⲉϥϭⲓ ⳿ⲛⲟⲩⲱⲛϧ ⳿ⲛ⳿ⲉⲛⲉϩ.
 Holy-Bible---Coptic---Coptic-NT	GEN-003-024		
-Holy-Bible---Coptic---Coptic-NT	LUK-023-034	ⲖⲞⲨⲔⲞⲚ ⲕ̅ⲅ̅:ⲗ̅ⲇ̅	ⲓ̅ⲥ ⲇⲉ ⲡⲉϫⲁϥ ϫⲉ ⲡⲁⲓⲱⲧ ⲭⲱ ⲛⲱⲟⲩ ⳿ⲉⲃⲟⲗ ϫⲉ ⳿ⲙⲡⲟⲩ⳿ⲉⲙⲓ ⳿ⲉⲛⲏ⳿ⲉⲧⲟⲩ⳿⳿ⲓⲣⲓ ⳿ⲙⲙⲟϥ.
-Holy-Bible---Coptic---Coptic-NT	REV-021-002	Ϯ⳰ⲀⲠⲞⲔⲀⲖⲨⳘⲮⲒⲤ ⲕ̅ⲁ̅:ⲃ̅-ⲅ̅	ⲟⲩⲟϩ ⲁⲓⲛⲁⲩ ⳿ⲉϯⲃⲁⲕⲓ ⲉⲑⲟⲩⲁⲃ ⳿ⲓⲗ̅ⲏ̅ⲙ̅ ⳿ⲙⲃⲉⲣⲓ ⲉⲥⲛⲏⲟⲩ ⳿ⲉⲡⲉⲥⲏⲧ ⳿ⲉⲃⲟⲗ ϧⲉⲛ ⳿ⲧⲫⲉ ϩⲓⲧⲉⲛ ⲫϯ ⲉⲥⲥⲉⲃⲧⲱⲧ ⳿ⲙ⳿ⲫⲣⲏϯ ⳿ⲛⲟⲩϣⲉⲗⲉⲧ ⲉⲥⲥⲉⲗⲥⲱⲗ ⳿ⲙⲡⲉⲥϩⲁⲓ. ⲟⲩⲟϩ ⲁⲓⲥⲱⲧⲉⲙ ⳿ⲉⲟⲩⲛⲓϣϯ ⳿ⲛ⳿ⲥⲙⲏ ⳿ⲉⲃⲟⲗ ϧⲉⲛ ⳿ⲧⲫⲉ ⲉⲥϫⲱ ⳿ⲙⲙⲟⲥ ϫⲉ ⲓⲥ ϯ ⳿ⲥⲕⲩⲛⲏ ⳿ⲛⲧⲉ ⲫϯ ⲉⲥⲭⲏ ⲛⲉⲙ ⲛⲓⲣⲱⲙⲓ ⲟⲩⲟϩ ⲉϥ⳿ⲉϣⲱⲡⲓ ⲛⲉⲙⲱⲟⲩ ⲟⲩⲟϩ ⳿ⲛⲑⲱⲟⲩ ϩⲱⲟⲩ ⲉⲩ⳿ⲉϣⲱⲡⲓ ⲛⲁϥ ⳿ⲉⲟⲩⲗⲁⲟⲥ ⲟⲩⲟϩ ⳿ⲛⲑⲟϥ ⲫϯ ⲉϥ⳿ⲉϣⲱⲡⲓ ⲛⲉⲙⲱⲟⲩ.
-Holy-Bible---Coptic---Coptic-NT	HEB-011-008	ⲚⲒⳈⲈⲂⲢⲈⲞⲤ ⲓ̅ⲁ̅:ⲏ̅	ϧⲉⲛ ⲟⲩⲛⲁϩϯ ⲫⲏⲉⲧⲟⲩⲙⲟⲩϯ ⳿ⲉⲣⲟϥ ϫⲉ ⲁⲃⲣⲁⲁⲙ ⲁϥⲥⲱⲧⲉⲙ ⳿ⲉ⳿ⲓ ⳿ⲉⲃⲟⲗ ⳿ⲉⲡⲓⲙⲁ ⳿ⲉⲛⲁϥⲛⲁϭ ⲓⲧϥ ⳿ⲛ⳿ⲕⲗⲏⲣⲟⲛⲟⲙⲓⲁ ⲟⲩⲟϩ ⲁϥ⳿ⲓ ⳿ⲉⲃⲟⲗ ⳿ⲛ⳿ϥ⳿ⲉⲙⲓ ⲁⲛ ϫⲉ ⲁϥⲙⲟϣⲓ ⳿ⲉⲑⲱⲛ.
+Holy-Bible---Coptic---Coptic-NT	LUK-023-034	Ⲗⲟⲩⲕⲟⲛ ⲕ̅ⲅ̅:ⲗ̅ⲇ̅	ⲓ̅ⲥ ⲇⲉ ⲡⲉϫⲁϥ ϫⲉ ⲡⲁⲓⲱⲧ ⲭⲱ ⲛⲱⲟⲩ ⳿ⲉⲃⲟⲗ ϫⲉ ⳿ⲙⲡⲟⲩ⳿ⲉⲙⲓ ⳿ⲉⲛⲏ⳿ⲉⲧⲟⲩ⳿⳿ⲓⲣⲓ ⳿ⲙⲙⲟϥ.
+Holy-Bible---Coptic---Coptic-NT	REV-021-002	Ϯ⳰ⲁⲡⲟⲕⲁⲗⲩⳙⲯⲓⲥ ⲕ̅ⲁ̅:ⲃ̅-ⲅ̅	ⲟⲩⲟϩ ⲁⲓⲛⲁⲩ ⳿ⲉϯⲃⲁⲕⲓ ⲉⲑⲟⲩⲁⲃ ⳿ⲓⲗ̅ⲏ̅ⲙ̅ ⳿ⲙⲃⲉⲣⲓ ⲉⲥⲛⲏⲟⲩ ⳿ⲉⲡⲉⲥⲏⲧ ⳿ⲉⲃⲟⲗ ϧⲉⲛ ⳿ⲧⲫⲉ ϩⲓⲧⲉⲛ ⲫϯ ⲉⲥⲥⲉⲃⲧⲱⲧ ⳿ⲙ⳿ⲫⲣⲏϯ ⳿ⲛⲟⲩϣⲉⲗⲉⲧ ⲉⲥⲥⲉⲗⲥⲱⲗ ⳿ⲙⲡⲉⲥϩⲁⲓ. ⲟⲩⲟϩ ⲁⲓⲥⲱⲧⲉⲙ ⳿ⲉⲟⲩⲛⲓϣϯ ⳿ⲛ⳿ⲥⲙⲏ ⳿ⲉⲃⲟⲗ ϧⲉⲛ ⳿ⲧⲫⲉ ⲉⲥϫⲱ ⳿ⲙⲙⲟⲥ ϫⲉ ⲓⲥ ϯ ⳿ⲥⲕⲩⲛⲏ ⳿ⲛⲧⲉ ⲫϯ ⲉⲥⲭⲏ ⲛⲉⲙ ⲛⲓⲣⲱⲙⲓ ⲟⲩⲟϩ ⲉϥ⳿ⲉϣⲱⲡⲓ ⲛⲉⲙⲱⲟⲩ ⲟⲩⲟϩ ⳿ⲛⲑⲱⲟⲩ ϩⲱⲟⲩ ⲉⲩ⳿ⲉϣⲱⲡⲓ ⲛⲁϥ ⳿ⲉⲟⲩⲗⲁⲟⲥ ⲟⲩⲟϩ ⳿ⲛⲑⲟϥ ⲫϯ ⲉϥ⳿ⲉϣⲱⲡⲓ ⲛⲉⲙⲱⲟⲩ.
+Holy-Bible---Coptic---Coptic-NT	HEB-011-008	Ⲛⲓⳉⲉⲃⲣⲉⲟⲥ ⲓ̅ⲁ̅:ⲏ̅	ϧⲉⲛ ⲟⲩⲛⲁϩϯ ⲫⲏⲉⲧⲟⲩⲙⲟⲩϯ ⳿ⲉⲣⲟϥ ϫⲉ ⲁⲃⲣⲁⲁⲙ ⲁϥⲥⲱⲧⲉⲙ ⳿ⲉ⳿ⲓ ⳿ⲉⲃⲟⲗ ⳿ⲉⲡⲓⲙⲁ ⳿ⲉⲛⲁϥⲛⲁϭ ⲓⲧϥ ⳿ⲛ⳿ⲕⲗⲏⲣⲟⲛⲟⲙⲓⲁ ⲟⲩⲟϩ ⲁϥ⳿ⲓ ⳿ⲉⲃⲟⲗ ⳿ⲛ⳿ϥ⳿ⲉⲙⲓ ⲁⲛ ϫⲉ ⲁϥⲙⲟϣⲓ ⳿ⲉⲑⲱⲛ.
 Holy-Bible---Coptic---Coptic-NT	EXO-013-017		
-Holy-Bible---Coptic---Coptic-NT	MAR-010-045	ⳘⲀⲢⲔⲞⲚ ⲓ̅:ⲙ̅ⲉ̅	ⲟⲩ ⲅⲁⲣ ⳿ⲡⲱⲏⲣⲓ ⳿ⲙ⳿ⲫⲣⲱⲙⲓ ⲛ⳿ⲉⲧⲁϥ⳿ⲓ ⲁⲛ ⲉⲑⲣⲟⲩϣⲉⲙϣⲏⲧϥ ⲁⲗⲗⲁ ⳿ⲉϣⲉⲙϣⲓ ⲟⲩⲟϩ ⳿ⲉϯ ⳿ⲛⲧⲉϥⲯⲩⲭⲏ ⳿ⲛⲥⲱϯ ⳿ⲛϣⲉⲃⲓⲱ ⳿ⲛⲟⲩⲙⲏϣ.
-Holy-Bible---Coptic---Coptic-NT	ROM-001-001	ⲚⲒⲢⲰⳘⲈⲞⲤ ⲁ̅:ⲁ̅	ⲡⲁⲩⲗⲟⲥ ⳿ⲫⲃⲱⲕ ⳿ⲛⲒⲏ̅ⲥ̅ Ⲡⲭ̅ⲥ̅ ⲡⲓⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲧⲑⲁϩⲉⲙ ⲫⲏⲉⲧⲁⲩⲑⲁϣϥ ⳿ⲉⲡⲓϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⳿ⲛⲧⲉ ⲫϯ.
-Holy-Bible---Coptic---Coptic-NT	MAT-028-019	ⳘⲀⲦⲐⲈⲞⲚ ⲕ̅ⲏ̅:ⲓ̅ⲑ̅	ⲙⲁϣⲉⲛⲱⲧⲉⲛ ⲟⲩⲛ ⲙⲁ⳿ⲥⲃⲱ ⳿ⲛⲛⲓⲉⲑⲛⲟⲥ ⲧⲏⲣⲟⲩ ⳿ⲉⲣⲉⲧⲉⲛⲱⲙⲥ ⳿ⲙⲙⲱⲟⲩ ϧⲉⲛ ⳿ⲫⲣⲁⲛ ⳿ⲙⲪ̇ⲓⲱⲧ ⲛⲉⲙ Ⲡ̇ϣⲏⲣⲓ ⲛⲉⲙ ⲡⲠⲓⲡ͞ⲛⲁ̅ ⲉ̅ⲑ̅ⲩ̅.
-Holy-Bible---Coptic---Sahidic-Bible	JOH-003-016	ⲒⲰⲀⲚⲚⲎⲚ ⲅ̅:ⲓ̅ⲋ̅	ⲧⲁⲓ ⲅⲁⲣ ⲧⲉ ⲑⲉ ⲉⲛⲧⲁⲡⲛⲟⲩⲧⲉ ⲙⲉⲣⲉ ⲡⲕⲟⲥⲙⲟⲥ ϩⲱⲥⲧⲉ ⲡⲉϥϣⲏⲣⲉ ⲛⲟⲩⲱⲧ ⲁϥⲧⲁⲁϥ ϫⲉⲕⲁⲥ ⲟⲩⲟⲛ ⲛⲓⲙ ⲉⲧⲡⲓⲥⲧⲉⲩⲉ ⲉⲣⲟϥ ⲛⲛⲉϥϩⲉ ⲉⲃⲟⲗ ⲁⲗⲗⲁ ⲉϥⲉϫⲓ ⲛⲟⲩⲱⲛϩ ϣⲁ ⲉⲛⲉϩ
+Holy-Bible---Coptic---Coptic-NT	MAR-010-045	Ⳙⲁⲣⲕⲟⲛ ⲓ̅:ⲙ̅ⲉ̅	ⲟⲩ ⲅⲁⲣ ⳿ⲡⲱⲏⲣⲓ ⳿ⲙ⳿ⲫⲣⲱⲙⲓ ⲛ⳿ⲉⲧⲁϥ⳿ⲓ ⲁⲛ ⲉⲑⲣⲟⲩϣⲉⲙϣⲏⲧϥ ⲁⲗⲗⲁ ⳿ⲉϣⲉⲙϣⲓ ⲟⲩⲟϩ ⳿ⲉϯ ⳿ⲛⲧⲉϥⲯⲩⲭⲏ ⳿ⲛⲥⲱϯ ⳿ⲛϣⲉⲃⲓⲱ ⳿ⲛⲟⲩⲙⲏϣ.
+Holy-Bible---Coptic---Coptic-NT	ROM-001-001	Ⲛⲓⲣⲱⳙⲉⲟⲥ ⲁ̅:ⲁ̅	ⲡⲁⲩⲗⲟⲥ ⳿ⲫⲃⲱⲕ ⳿ⲛⲒⲏ̅ⲥ̅ Ⲡⲭ̅ⲥ̅ ⲡⲓⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲧⲑⲁϩⲉⲙ ⲫⲏⲉⲧⲁⲩⲑⲁϣϥ ⳿ⲉⲡⲓϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⳿ⲛⲧⲉ ⲫϯ.
+Holy-Bible---Coptic---Coptic-NT	MAT-028-019	Ⳙⲁⲧⲑⲉⲟⲛ ⲕ̅ⲏ̅:ⲓ̅ⲑ̅	ⲙⲁϣⲉⲛⲱⲧⲉⲛ ⲟⲩⲛ ⲙⲁ⳿ⲥⲃⲱ ⳿ⲛⲛⲓⲉⲑⲛⲟⲥ ⲧⲏⲣⲟⲩ ⳿ⲉⲣⲉⲧⲉⲛⲱⲙⲥ ⳿ⲙⲙⲱⲟⲩ ϧⲉⲛ ⳿ⲫⲣⲁⲛ ⳿ⲙⲪ̇ⲓⲱⲧ ⲛⲉⲙ Ⲡ̇ϣⲏⲣⲓ ⲛⲉⲙ ⲡⲠⲓⲡ͞ⲛⲁ̅ ⲉ̅ⲑ̅ⲩ̅.
+Holy-Bible---Coptic---Sahidic-Bible	JOH-003-016	Ⲓⲱⲁⲛⲛⲏⲛ ⲅ̅:ⲓ̅ⲋ̅	ⲧⲁⲓ ⲅⲁⲣ ⲧⲉ ⲑⲉ ⲉⲛⲧⲁⲡⲛⲟⲩⲧⲉ ⲙⲉⲣⲉ ⲡⲕⲟⲥⲙⲟⲥ ϩⲱⲥⲧⲉ ⲡⲉϥϣⲏⲣⲉ ⲛⲟⲩⲱⲧ ⲁϥⲧⲁⲁϥ ϫⲉⲕⲁⲥ ⲟⲩⲟⲛ ⲛⲓⲙ ⲉⲧⲡⲓⲥⲧⲉⲩⲉ ⲉⲣⲟϥ ⲛⲛⲉϥϩⲉ ⲉⲃⲟⲗ ⲁⲗⲗⲁ ⲉϥⲉϫⲓ ⲛⲟⲩⲱⲛϩ ϣⲁ ⲉⲛⲉϩ
 Holy-Bible---Coptic---Sahidic-Bible	GEN-003-024		
-Holy-Bible---Coptic---Sahidic-Bible	LUK-023-034	ⲖⲞⲨⲔⲞⲚ ⲕ̅ⲅ̅:ⲗ̅ⲇ̅	ⲁⲩⲡⲱϣ ⲛⲛⲉϥϩⲟⲓⲧⲉ ⲁⲩⲱ ⲁⲩⲛⲉϫ ⲕⲗⲏⲣⲟⲥ ⲉϫⲱⲟⲩ
-Holy-Bible---Coptic---Sahidic-Bible	REV-021-002	Ϯ⳰ⲀⲠⲞⲔⲀⲖⲨⳘⲮⲒⲤ ⲕ̅ⲁ̅:ⲃ̅-ⲅ̅	ⲁⲩⲱ ⲁⲓⲛⲁⲩ ⲉⲧⲡⲟⲗⲓⲥ ⲉⲧⲟⲩⲁⲁⲃ ⲑⲓⲉⲣⲟⲩⲥⲁⲗⲏⲙ ⲛⲃⲣⲣⲉ ⲉⲥⲛⲏⲩ ⲉⲡⲉⲥⲏⲧ ⲉⲃⲟⲗ ϩⲛ ⲧⲡⲉ ⲉⲃⲟⲗ ϩⲓⲧⲙ ⲡⲛⲟⲩⲧⲉ ⲉⲥⲥⲃⲧⲱⲧ ⲛⲑⲉ ⲛⲟⲩϣⲉⲗⲉⲉⲧ ⲉⲥⲧⲁⲙⲓⲏⲩ ⲙⲡⲉⲥϩⲁⲓ ⲁⲓⲥⲱⲧⲙ ⲉⲩⲛⲟϭ ⲛⲥⲙⲏ ⲉⲃⲟⲗ ϩⲛ ⲧⲡⲉ ⲉⲥϫⲱ ⲙⲙⲟⲥ ϫⲉ ⲉⲓⲥ ⲧⲉⲥⲕⲏⲛⲏ ⲙⲡⲛⲟⲩⲧⲉ ⲙⲛ ⲛⲣⲱⲙⲉ ⲁⲩⲱ ϥⲛⲁⲟⲩⲱϩ ⲛⲙⲙⲁⲩ ⲛⲥⲉϣⲱⲡⲉ ⲛⲁϥ ⲛⲗⲁⲟⲥ ⲁⲩⲱ ⲛⲧⲟϥ ⲡϫⲟⲉⲓⲥ ⲛⲉϥϣⲱⲡⲉ ⲛⲁⲩ ⲛⲛⲟⲩⲧⲉ
-Holy-Bible---Coptic---Sahidic-Bible	HEB-011-008	ⲚⲒⳈⲈⲂⲢⲈⲞⲤ ⲓ̅ⲁ̅:ⲏ̅	ϩⲛ ⲟⲩⲡⲓⲥⲧⲓⲥ ⲉⲁⲩⲙⲟⲩⲧⲉ ⲉⲁⲃⲣⲁϩⲁⲙ ⲁϥⲥⲱⲧⲙ ⲉⲉⲓ ⲉⲃⲟⲗ ⲉⲡⲙⲁ ⲉⲧϥⲛⲁϫⲓⲧϥ ⲉⲩⲕⲗⲏ ⲣⲟⲛⲟⲙⲓⲁ ⲁϥⲉⲓ ⲉⲃⲟⲗ ⲉⲛϥⲥⲟⲟⲩⲛ ⲁⲛ ϫⲉ ⲉϥⲙⲟⲟϣⲉ ⲉⲧⲱⲛ
+Holy-Bible---Coptic---Sahidic-Bible	LUK-023-034	Ⲗⲟⲩⲕⲟⲛ ⲕ̅ⲅ̅:ⲗ̅ⲇ̅	ⲁⲩⲡⲱϣ ⲛⲛⲉϥϩⲟⲓⲧⲉ ⲁⲩⲱ ⲁⲩⲛⲉϫ ⲕⲗⲏⲣⲟⲥ ⲉϫⲱⲟⲩ
+Holy-Bible---Coptic---Sahidic-Bible	REV-021-002	Ϯ⳰ⲁⲡⲟⲕⲁⲗⲩⳙⲯⲓⲥ ⲕ̅ⲁ̅:ⲃ̅-ⲅ̅	ⲁⲩⲱ ⲁⲓⲛⲁⲩ ⲉⲧⲡⲟⲗⲓⲥ ⲉⲧⲟⲩⲁⲁⲃ ⲑⲓⲉⲣⲟⲩⲥⲁⲗⲏⲙ ⲛⲃⲣⲣⲉ ⲉⲥⲛⲏⲩ ⲉⲡⲉⲥⲏⲧ ⲉⲃⲟⲗ ϩⲛ ⲧⲡⲉ ⲉⲃⲟⲗ ϩⲓⲧⲙ ⲡⲛⲟⲩⲧⲉ ⲉⲥⲥⲃⲧⲱⲧ ⲛⲑⲉ ⲛⲟⲩϣⲉⲗⲉⲉⲧ ⲉⲥⲧⲁⲙⲓⲏⲩ ⲙⲡⲉⲥϩⲁⲓ ⲁⲓⲥⲱⲧⲙ ⲉⲩⲛⲟϭ ⲛⲥⲙⲏ ⲉⲃⲟⲗ ϩⲛ ⲧⲡⲉ ⲉⲥϫⲱ ⲙⲙⲟⲥ ϫⲉ ⲉⲓⲥ ⲧⲉⲥⲕⲏⲛⲏ ⲙⲡⲛⲟⲩⲧⲉ ⲙⲛ ⲛⲣⲱⲙⲉ ⲁⲩⲱ ϥⲛⲁⲟⲩⲱϩ ⲛⲙⲙⲁⲩ ⲛⲥⲉϣⲱⲡⲉ ⲛⲁϥ ⲛⲗⲁⲟⲥ ⲁⲩⲱ ⲛⲧⲟϥ ⲡϫⲟⲉⲓⲥ ⲛⲉϥϣⲱⲡⲉ ⲛⲁⲩ ⲛⲛⲟⲩⲧⲉ
+Holy-Bible---Coptic---Sahidic-Bible	HEB-011-008	Ⲛⲓⳉⲉⲃⲣⲉⲟⲥ ⲓ̅ⲁ̅:ⲏ̅	ϩⲛ ⲟⲩⲡⲓⲥⲧⲓⲥ ⲉⲁⲩⲙⲟⲩⲧⲉ ⲉⲁⲃⲣⲁϩⲁⲙ ⲁϥⲥⲱⲧⲙ ⲉⲉⲓ ⲉⲃⲟⲗ ⲉⲡⲙⲁ ⲉⲧϥⲛⲁϫⲓⲧϥ ⲉⲩⲕⲗⲏ ⲣⲟⲛⲟⲙⲓⲁ ⲁϥⲉⲓ ⲉⲃⲟⲗ ⲉⲛϥⲥⲟⲟⲩⲛ ⲁⲛ ϫⲉ ⲉϥⲙⲟⲟϣⲉ ⲉⲧⲱⲛ
 Holy-Bible---Coptic---Sahidic-Bible	EXO-013-017		
-Holy-Bible---Coptic---Sahidic-Bible	MAR-010-045	ⳘⲀⲢⲔⲞⲚ ⲓ̅:ⲙ̅ⲉ̅	ⲕⲁⲓⲅⲁⲣ ⲡϣⲏⲣⲉ ⲙⲡⲣⲱⲙⲉ ⲛⲧⲁϥⲉⲓ ⲁⲛ ⲉⲧⲣⲉⲩⲇⲓⲁⲕⲟⲛⲓ ⲛⲁϥ ⲁⲗⲗⲁ ⲉⲧⲣⲉϥⲇⲓⲁⲕⲟⲛⲓ ⲁⲩⲱ ⲛϥϯ ⲛⲧⲉϥⲯⲩⲭⲏ ⲛⲥⲱⲧⲉ ϩⲁⲟⲩⲙⲏⲏϣⲉ
-Holy-Bible---Coptic---Sahidic-Bible	ROM-001-001	ⲚⲒⲢⲰⳘⲈⲞⲤ ⲁ̅:ⲁ̅	ⲡⲁⲩⲗⲟⲥ ⲡϩⲙϩⲁⲗ ⲛⲓⲏⲥ ⲡⲉⲭⲥ ⲡⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲧⲧⲁϩⲙ ⲡⲉⲛⲧⲁⲩⲡⲟⲣϫϥ ⲉⲃⲟⲗ ⲉⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲙⲡⲛⲟⲩⲧⲉ
-Holy-Bible---Coptic---Sahidic-Bible	MAT-028-019	ⳘⲀⲦⲐⲈⲞⲚ ⲕ̅ⲏ̅:ⲓ̅ⲑ̅	ⲃⲱⲕ ϭⲉ ⲛⲧⲉⲧⲛϯ ⲥⲃⲱ ⲛⲛϩⲉⲑⲛⲟⲥ ⲧⲏⲣⲟⲩ ⲛⲧⲉⲧⲛⲃⲁⲡⲧⲓⲍⲉ ⲙⲙⲟⲟⲩ ⲉⲡⲣⲁⲛ ⲙⲡⲉⲓⲱⲧ ⲙⲛ ⲡϣⲏⲣⲉ ⲙⲛ ⲡⲉⲡⲛⲁ ⲉⲧⲟⲩⲁⲁⲃ
-Holy-Bible---Coptic---Sahidic-Coptic-Horner	JOH-003-016	ⲒⲰⲀⲚⲚⲎⲚ ⲅ̅:ⲓ̅ⲋ̅	ⲧⲁⲓ̈ ⲅⲁⲣ ⲧⲉ ⲑⲉ ⲉⲛⲧⲁⲡⲛⲟⲩⲧⲉ ⲙⲉⲣⲉⲡⲕⲟⲥⲙⲟⲥ. ϩⲱⲥⲧⲉ ⲡⲉϥϣⲏⲣⲉ ⲛ̅ⲟⲩⲱⲧ ⲁϥⲧⲁⲁϥ ϫⲉⲕⲁⲥ ⲟⲩⲟⲛ ⲛⲓⲙ ⲉⲧⲡⲓⲥⲧⲉⲩⲉ ⲉⲣⲟϥ ⲛ̅ⲛⲉϥϩⲉ ⲉⲃⲟⲗ ⲁⲗⲗⲁ ⲉϥⲉϫⲓ ⲛ̅ⲟⲩⲱⲛϩ ϣⲁⲉⲛⲉϩ.
+Holy-Bible---Coptic---Sahidic-Bible	MAR-010-045	Ⳙⲁⲣⲕⲟⲛ ⲓ̅:ⲙ̅ⲉ̅	ⲕⲁⲓⲅⲁⲣ ⲡϣⲏⲣⲉ ⲙⲡⲣⲱⲙⲉ ⲛⲧⲁϥⲉⲓ ⲁⲛ ⲉⲧⲣⲉⲩⲇⲓⲁⲕⲟⲛⲓ ⲛⲁϥ ⲁⲗⲗⲁ ⲉⲧⲣⲉϥⲇⲓⲁⲕⲟⲛⲓ ⲁⲩⲱ ⲛϥϯ ⲛⲧⲉϥⲯⲩⲭⲏ ⲛⲥⲱⲧⲉ ϩⲁⲟⲩⲙⲏⲏϣⲉ
+Holy-Bible---Coptic---Sahidic-Bible	ROM-001-001	Ⲛⲓⲣⲱⳙⲉⲟⲥ ⲁ̅:ⲁ̅	ⲡⲁⲩⲗⲟⲥ ⲡϩⲙϩⲁⲗ ⲛⲓⲏⲥ ⲡⲉⲭⲥ ⲡⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲧⲧⲁϩⲙ ⲡⲉⲛⲧⲁⲩⲡⲟⲣϫϥ ⲉⲃⲟⲗ ⲉⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲙⲡⲛⲟⲩⲧⲉ
+Holy-Bible---Coptic---Sahidic-Bible	MAT-028-019	Ⳙⲁⲧⲑⲉⲟⲛ ⲕ̅ⲏ̅:ⲓ̅ⲑ̅	ⲃⲱⲕ ϭⲉ ⲛⲧⲉⲧⲛϯ ⲥⲃⲱ ⲛⲛϩⲉⲑⲛⲟⲥ ⲧⲏⲣⲟⲩ ⲛⲧⲉⲧⲛⲃⲁⲡⲧⲓⲍⲉ ⲙⲙⲟⲟⲩ ⲉⲡⲣⲁⲛ ⲙⲡⲉⲓⲱⲧ ⲙⲛ ⲡϣⲏⲣⲉ ⲙⲛ ⲡⲉⲡⲛⲁ ⲉⲧⲟⲩⲁⲁⲃ
+Holy-Bible---Coptic---Sahidic-Coptic-Horner	JOH-003-016	Ⲓⲱⲁⲛⲛⲏⲛ ⲅ̅:ⲓ̅ⲋ̅	ⲧⲁⲓ̈ ⲅⲁⲣ ⲧⲉ ⲑⲉ ⲉⲛⲧⲁⲡⲛⲟⲩⲧⲉ ⲙⲉⲣⲉⲡⲕⲟⲥⲙⲟⲥ. ϩⲱⲥⲧⲉ ⲡⲉϥϣⲏⲣⲉ ⲛ̅ⲟⲩⲱⲧ ⲁϥⲧⲁⲁϥ ϫⲉⲕⲁⲥ ⲟⲩⲟⲛ ⲛⲓⲙ ⲉⲧⲡⲓⲥⲧⲉⲩⲉ ⲉⲣⲟϥ ⲛ̅ⲛⲉϥϩⲉ ⲉⲃⲟⲗ ⲁⲗⲗⲁ ⲉϥⲉϫⲓ ⲛ̅ⲟⲩⲱⲛϩ ϣⲁⲉⲛⲉϩ.
 Holy-Bible---Coptic---Sahidic-Coptic-Horner	GEN-003-024		
-Holy-Bible---Coptic---Sahidic-Coptic-Horner	LUK-023-034	ⲖⲞⲨⲔⲞⲚ ⲕ̅ⲅ̅:ⲗ̅ⲇ̅	ⲁⲩⲡⲱϣ ⲛⲛⲉϥϩⲟⲓ̈ⲧⲉ ⲁⲩⲱ ⲁⲩⲛⲉϫⲕⲗⲏⲣⲟⲥ ⲉϫⲱⲟⲩ.
-Holy-Bible---Coptic---Sahidic-Coptic-Horner	REV-021-002	Ϯ⳰ⲀⲠⲞⲔⲀⲖⲨⳘⲮⲒⲤ ⲕ̅ⲁ̅:ⲃ̅-ⲅ̅	ⲁⲩⲱ ⲁⲓⲛⲁⲩ ⲉⲧⲡⲟⲗⲓⲥ ⲉⲧⲟⲩⲁⲁⲃ ⲑⲓⲉⲣⲟⲩⲥⲁⲗⲏⲙ ⲛⲃⲣⲣⲉ ⲉⲥⲛⲏⲩ ⲉⲡⲉⲥⲏⲧ ⲉⲃⲟⲗ ϩⲛⲧⲡⲉ ⲉⲃⲟⲗ ϩⲓⲧⲙⲡⲛⲟⲩⲧⲉ ⲉⲥⲥⲃⲧⲱⲧ ⲛⲑⲉ ⲛⲟⲩϣⲉⲗⲉⲉⲧ ⲉⲥⲧⲁⲙⲓⲏⲩ ⲙⲡⲉⲥϩⲁⲓ ⲁⲓⲥⲱⲧⲙ ⲉⲩⲛⲟϭ ⲛⲥⲙⲏ ⲉⲃⲟⲗ ϩⲛⲧⲡⲉ ⲉⲥϫⲱ ⲙⲙⲟⲥ ϫⲉ ⲉⲓⲥⲧⲉⲥⲕⲩⲛⲏ ⲙⲡⲛⲟⲩⲧⲉ ⲙⲛⲛⲣⲱⲙⲉ ⲁⲩⲱ ϥⲛⲁⲟⲩⲱϩ ⲛⲙⲙⲁⲩ ⲛⲥⲉϣⲱⲡⲉ ⲛⲁϥ ⲛⲗⲁⲟⲥ ⲁⲩⲱ ⲛⲧⲟϥ ⲡϫⲟⲉⲓⲥ ⲛⲉϥϣⲱⲡⲉ ⲛⲁⲩ ⲛⲛⲟⲩⲧⲉ
-Holy-Bible---Coptic---Sahidic-Coptic-Horner	HEB-011-008	ⲚⲒⳈⲈⲂⲢⲈⲞⲤ ⲓ̅ⲁ̅:ⲏ̅	ϩⲛ̅ⲟⲩⲡⲓⲥⲧⲓⲥ ⲉⲁⲩⲙⲟⲩⲧⲉ ⲉⲁⲃⲣⲁϩⲁⲙ ⲁϥⲥⲱⲧⲙ̅ ⲉⲉⲓ ⲉⲃⲟⲗ ⲉⲡⲙⲁ ⲉⲧϥ̅ⲛⲁϫⲓⲧϥ̅ ⲉⲩⲕⲗⲏⲣⲟⲛⲟⲙⲓⲁ ⲁϥⲉⲓ ⲉⲃⲟⲗ ⲉⲛϥ̅ⲥⲟⲟⲩⲛ ⲁⲛ ϫⲉ ⲉϥⲙⲟⲟϣⲉ ⲉⲧⲱⲛ·
+Holy-Bible---Coptic---Sahidic-Coptic-Horner	LUK-023-034	Ⲗⲟⲩⲕⲟⲛ ⲕ̅ⲅ̅:ⲗ̅ⲇ̅	ⲁⲩⲡⲱϣ ⲛⲛⲉϥϩⲟⲓ̈ⲧⲉ ⲁⲩⲱ ⲁⲩⲛⲉϫⲕⲗⲏⲣⲟⲥ ⲉϫⲱⲟⲩ.
+Holy-Bible---Coptic---Sahidic-Coptic-Horner	REV-021-002	Ϯ⳰ⲁⲡⲟⲕⲁⲗⲩⳙⲯⲓⲥ ⲕ̅ⲁ̅:ⲃ̅-ⲅ̅	ⲁⲩⲱ ⲁⲓⲛⲁⲩ ⲉⲧⲡⲟⲗⲓⲥ ⲉⲧⲟⲩⲁⲁⲃ ⲑⲓⲉⲣⲟⲩⲥⲁⲗⲏⲙ ⲛⲃⲣⲣⲉ ⲉⲥⲛⲏⲩ ⲉⲡⲉⲥⲏⲧ ⲉⲃⲟⲗ ϩⲛⲧⲡⲉ ⲉⲃⲟⲗ ϩⲓⲧⲙⲡⲛⲟⲩⲧⲉ ⲉⲥⲥⲃⲧⲱⲧ ⲛⲑⲉ ⲛⲟⲩϣⲉⲗⲉⲉⲧ ⲉⲥⲧⲁⲙⲓⲏⲩ ⲙⲡⲉⲥϩⲁⲓ ⲁⲓⲥⲱⲧⲙ ⲉⲩⲛⲟϭ ⲛⲥⲙⲏ ⲉⲃⲟⲗ ϩⲛⲧⲡⲉ ⲉⲥϫⲱ ⲙⲙⲟⲥ ϫⲉ ⲉⲓⲥⲧⲉⲥⲕⲩⲛⲏ ⲙⲡⲛⲟⲩⲧⲉ ⲙⲛⲛⲣⲱⲙⲉ ⲁⲩⲱ ϥⲛⲁⲟⲩⲱϩ ⲛⲙⲙⲁⲩ ⲛⲥⲉϣⲱⲡⲉ ⲛⲁϥ ⲛⲗⲁⲟⲥ ⲁⲩⲱ ⲛⲧⲟϥ ⲡϫⲟⲉⲓⲥ ⲛⲉϥϣⲱⲡⲉ ⲛⲁⲩ ⲛⲛⲟⲩⲧⲉ
+Holy-Bible---Coptic---Sahidic-Coptic-Horner	HEB-011-008	Ⲛⲓⳉⲉⲃⲣⲉⲟⲥ ⲓ̅ⲁ̅:ⲏ̅	ϩⲛ̅ⲟⲩⲡⲓⲥⲧⲓⲥ ⲉⲁⲩⲙⲟⲩⲧⲉ ⲉⲁⲃⲣⲁϩⲁⲙ ⲁϥⲥⲱⲧⲙ̅ ⲉⲉⲓ ⲉⲃⲟⲗ ⲉⲡⲙⲁ ⲉⲧϥ̅ⲛⲁϫⲓⲧϥ̅ ⲉⲩⲕⲗⲏⲣⲟⲛⲟⲙⲓⲁ ⲁϥⲉⲓ ⲉⲃⲟⲗ ⲉⲛϥ̅ⲥⲟⲟⲩⲛ ⲁⲛ ϫⲉ ⲉϥⲙⲟⲟϣⲉ ⲉⲧⲱⲛ·
 Holy-Bible---Coptic---Sahidic-Coptic-Horner	EXO-013-017		
-Holy-Bible---Coptic---Sahidic-Coptic-Horner	MAR-010-045	ⳘⲀⲢⲔⲞⲚ ⲓ̅:ⲙ̅ⲉ̅	ⲕⲁⲓⲅⲁⲣ ⲡϣⲏⲣⲉ ⲙ̅ⲡⲣⲱⲙⲉ ⲛ̅ⲧⲁϥⲉⲓ ⲁⲛ ⲉⲧⲣⲉⲩⲇⲓⲁⲕⲟⲛⲓ ⲛⲁϥ ⲁⲗⲗⲁ ⲉⲧⲣⲉϥⲇⲓⲁⲕⲟⲛⲓ. ⲁⲩⲱ ⲛϥ̅ϯ ⲛ̅ⲧⲉϥⲯⲩⲭⲏ ⲛ̅ⲥⲱⲧⲉ ϩⲁⲟⲩⲙⲏⲏϣⲉ·
-Holy-Bible---Coptic---Sahidic-Coptic-Horner	ROM-001-001	ⲚⲒⲢⲰⳘⲈⲞⲤ ⲁ̅:ⲁ̅	ⲡⲁⲩⲗⲟⲥ ⲡϩⲙ̅ϩⲁⲗ ⲛ̅ⲓ̅ⲥ̅ ⲡⲉⲭ̅ⲥ̅ ⲡⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲧⲧⲁϩⲙ̅ ⲡⲉⲛⲧⲁⲩⲡⲟⲣϫϥ̅ ⲉⲃⲟⲗ ⲉⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲙ̅ⲡⲛⲟⲩⲧⲉ.
-Holy-Bible---Coptic---Sahidic-Coptic-Horner	MAT-028-019	ⳘⲀⲦⲐⲈⲞⲚ ⲕ̅ⲏ̅:ⲓ̅ⲑ̅	ⲃⲱⲕ ϭⲉ ⲛⲧⲉⲧⲛϯⲥⲃⲱ ⲛⲛϩⲉⲑⲛⲟⲥ ⲧⲏⲣⲟⲩ. ⲛⲧⲉⲧⲛⲃⲁⲡⲧⲓⲍⲉ ⲙⲙⲟⲟⲩ ⲉⲡⲣⲁⲛ ⲙⲡⲉⲓⲱⲧ ⲙⲛⲡϣⲏⲣⲉ ⲙⲛⲡⲉⲡ̅ⲛ̅ⲁ̅ ⲉⲧⲟⲩⲁⲁⲃ.
+Holy-Bible---Coptic---Sahidic-Coptic-Horner	MAR-010-045	Ⳙⲁⲣⲕⲟⲛ ⲓ̅:ⲙ̅ⲉ̅	ⲕⲁⲓⲅⲁⲣ ⲡϣⲏⲣⲉ ⲙ̅ⲡⲣⲱⲙⲉ ⲛ̅ⲧⲁϥⲉⲓ ⲁⲛ ⲉⲧⲣⲉⲩⲇⲓⲁⲕⲟⲛⲓ ⲛⲁϥ ⲁⲗⲗⲁ ⲉⲧⲣⲉϥⲇⲓⲁⲕⲟⲛⲓ. ⲁⲩⲱ ⲛϥ̅ϯ ⲛ̅ⲧⲉϥⲯⲩⲭⲏ ⲛ̅ⲥⲱⲧⲉ ϩⲁⲟⲩⲙⲏⲏϣⲉ·
+Holy-Bible---Coptic---Sahidic-Coptic-Horner	ROM-001-001	Ⲛⲓⲣⲱⳙⲉⲟⲥ ⲁ̅:ⲁ̅	ⲡⲁⲩⲗⲟⲥ ⲡϩⲙ̅ϩⲁⲗ ⲛ̅ⲓ̅ⲥ̅ ⲡⲉⲭ̅ⲥ̅ ⲡⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲧⲧⲁϩⲙ̅ ⲡⲉⲛⲧⲁⲩⲡⲟⲣϫϥ̅ ⲉⲃⲟⲗ ⲉⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲙ̅ⲡⲛⲟⲩⲧⲉ.
+Holy-Bible---Coptic---Sahidic-Coptic-Horner	MAT-028-019	Ⳙⲁⲧⲑⲉⲟⲛ ⲕ̅ⲏ̅:ⲓ̅ⲑ̅	ⲃⲱⲕ ϭⲉ ⲛⲧⲉⲧⲛϯⲥⲃⲱ ⲛⲛϩⲉⲑⲛⲟⲥ ⲧⲏⲣⲟⲩ. ⲛⲧⲉⲧⲛⲃⲁⲡⲧⲓⲍⲉ ⲙⲙⲟⲟⲩ ⲉⲡⲣⲁⲛ ⲙⲡⲉⲓⲱⲧ ⲙⲛⲡϣⲏⲣⲉ ⲙⲛⲡⲉⲡ̅ⲛ̅ⲁ̅ ⲉⲧⲟⲩⲁⲁⲃ.
 Holy-Bible---Croatian---Croatian-Bible	JOH-003-016	Ivan 3:16	Uistinu, Bog je tako ljubio svijet te je dao svoga Sina Jedinorođenca da nijedan koji u njega vjeruje ne propadne, nego da ima život vječni.
 Holy-Bible---Croatian---Croatian-Bible	GEN-003-024	Postanak 3:24	Istjera, dakle, čovjeka i nastani ga istočno od vrta edenskog, pa postavi kerubine i plameni mač koji se svjetlucao - da straže nad stazom koja vodi k stablu života.
 Holy-Bible---Croatian---Croatian-Bible	LUK-023-034	Luka 23:34	A Isus je govorio: “Oče, oprosti im, ne znaju što čine!” I razdijeliše među se haljine njegove bacivši kocke.
@@ -2251,7 +2251,7 @@ Holy-Bible---Hebrew---Hebrew-Masoretic-OT	GEN-003-024	בְּרֵאשִׁית 3:2
 Holy-Bible---Hebrew---Hebrew-Masoretic-OT	LUK-023-034		
 Holy-Bible---Hebrew---Hebrew-Masoretic-OT	REV-021-002		 
 Holy-Bible---Hebrew---Hebrew-Masoretic-OT	HEB-011-008		
-Holy-Bible---Hebrew---Hebrew-Masoretic-OT	EXO-013-017	שְׁמֹות 13:17	וַיְהִ֗י בְּשַׁלַּ֣ח פַּרְעֹה֮ אֶת־הָעָם֒ וְלֹא־נָחָ֣ם אֱלֹהִ֗ים דֶּ֚רֶךְ אֶ֣רֶץ פְּלִשְׁתִּ֔ים כִּ֥י קָרֹ֖וב ה֑וּא כִּ֣י ׀ אָמַ֣ר אֱלֹהִ֗ים פֶּֽן־יִנָּחֵ֥ם הָעָ֛ם בִּרְאֹתָ֥ם מִלְחָמָ֖ה וְשָׁ֥בוּ מִצְרָֽיְמָה׃
+Holy-Bible---Hebrew---Hebrew-Masoretic-OT	EXO-013-017	שְׁמוֹת 13:17	וַיְהִ֗י בְּשַׁלַּ֣ח פַּרְעֹה֮ אֶת־הָעָם֒ וְלֹא־נָחָ֣ם אֱלֹהִ֗ים דֶּ֚רֶךְ אֶ֣רֶץ פְּלִשְׁתִּ֔ים כִּ֥י קָרֹ֖וב ה֑וּא כִּ֣י ׀ אָמַ֣ר אֱלֹהִ֗ים פֶּֽן־יִנָּחֵ֥ם הָעָ֛ם בִּרְאֹתָ֥ם מִלְחָמָ֖ה וְשָׁ֥בוּ מִצְרָֽיְמָה׃
 Holy-Bible---Hebrew---Hebrew-Masoretic-OT	MAR-010-045		
 Holy-Bible---Hebrew---Hebrew-Masoretic-OT	ROM-001-001		
 Holy-Bible---Hebrew---Hebrew-Masoretic-OT	MAT-028-019		
@@ -2260,7 +2260,7 @@ Holy-Bible---Hebrew---Hebrew-STEPBible	GEN-003-024	בְּרֵאשִׁית 3:24	�
 Holy-Bible---Hebrew---Hebrew-STEPBible	LUK-023-034		
 Holy-Bible---Hebrew---Hebrew-STEPBible	REV-021-002		 
 Holy-Bible---Hebrew---Hebrew-STEPBible	HEB-011-008		
-Holy-Bible---Hebrew---Hebrew-STEPBible	EXO-013-017	שְׁמֹות 13:17	וַיְהִ֗י בְּשַׁלַּ֣ח פַּרְעֹה֮ אֶת־הָעָם֒ וְלֹא־נָחָ֣ם אֱלֹהִ֗ים דֶּ֚רֶךְ אֶ֣רֶץ פְּלִשְׁתִּ֔ים כִּ֥י קָר֖וֹב ה֑וּא כִּ֣י ׀ אָמַ֣ר אֱלֹהִ֗ים פֶּֽן־יִנָּחֵ֥ם הָעָ֛ם בִּרְאֹתָ֥ם מִלְחָמָ֖ה וְשָׁ֥בוּ מִצְרָֽיְמָה׃
+Holy-Bible---Hebrew---Hebrew-STEPBible	EXO-013-017	שְׁמוֹת 13:17	וַיְהִ֗י בְּשַׁלַּ֣ח פַּרְעֹה֮ אֶת־הָעָם֒ וְלֹא־נָחָ֣ם אֱלֹהִ֗ים דֶּ֚רֶךְ אֶ֣רֶץ פְּלִשְׁתִּ֔ים כִּ֥י קָר֖וֹב ה֑וּא כִּ֣י ׀ אָמַ֣ר אֱלֹהִ֗ים פֶּֽן־יִנָּחֵ֥ם הָעָ֛ם בִּרְאֹתָ֥ם מִלְחָמָ֖ה וְשָׁ֥בוּ מִצְרָֽיְמָה׃
 Holy-Bible---Hebrew---Hebrew-STEPBible	MAR-010-045		
 Holy-Bible---Hebrew---Hebrew-STEPBible	ROM-001-001		
 Holy-Bible---Hebrew---Hebrew-STEPBible	MAT-028-019		
@@ -2269,7 +2269,7 @@ Holy-Bible---Hebrew---Hebrew-Westminster-Leningrad	GEN-003-024	בְּרֵאשׁ�
 Holy-Bible---Hebrew---Hebrew-Westminster-Leningrad	LUK-023-034		
 Holy-Bible---Hebrew---Hebrew-Westminster-Leningrad	REV-021-002		 
 Holy-Bible---Hebrew---Hebrew-Westminster-Leningrad	HEB-011-008		
-Holy-Bible---Hebrew---Hebrew-Westminster-Leningrad	EXO-013-017	שְׁמֹות 13:17	וַיְהִ֗י בְּשַׁלַּ֣ח פַּרְעֹה֮ אֶת־הָעָם֒ וְלֹא־נָחָ֣ם אֱלֹהִ֗ים דֶּ֚רֶךְ אֶ֣רֶץ פְּלִשְׁתִּ֔ים כִּ֥י קָר֖וֹב ה֑וּא כִּ֣י ׀ אָמַ֣ר אֱלֹהִ֗ים פֶּֽן־יִנָּחֵ֥ם הָעָ֛ם בִּרְאֹתָ֥ם מִלְחָמָ֖ה וְשָׁ֥בוּ מִצְרָֽיְמָה׃
+Holy-Bible---Hebrew---Hebrew-Westminster-Leningrad	EXO-013-017	שְׁמוֹת 13:17	וַיְהִ֗י בְּשַׁלַּ֣ח פַּרְעֹה֮ אֶת־הָעָם֒ וְלֹא־נָחָ֣ם אֱלֹהִ֗ים דֶּ֚רֶךְ אֶ֣רֶץ פְּלִשְׁתִּ֔ים כִּ֥י קָר֖וֹב ה֑וּא כִּ֣י ׀ אָמַ֣ר אֱלֹהִ֗ים פֶּֽן־יִנָּחֵ֥ם הָעָ֛ם בִּרְאֹתָ֥ם מִלְחָמָ֖ה וְשָׁ֥בוּ מִצְרָֽיְמָה׃
 Holy-Bible---Hebrew---Hebrew-Westminster-Leningrad	MAR-010-045		
 Holy-Bible---Hebrew---Hebrew-Westminster-Leningrad	ROM-001-001		
 Holy-Bible---Hebrew---Hebrew-Westminster-Leningrad	MAT-028-019		
@@ -2345,15 +2345,15 @@ Holy-Bible---Hona---Hwana-Bible	EXO-013-017
 Holy-Bible---Hona---Hwana-Bible	MAR-010-045	Markus 10:45	Ko nggini na Wan Niifa, ɓawi ɓa mbǝ ka a ǝnee taara nda wa, amma ka ǝnang taara ni fingya tǝ ƙǝm fǝr yiɓǝd nani a meyed fiya hangga.”
 Holy-Bible---Hona---Hwana-Bible	ROM-001-001	Romaya 1:1	Nggi na Mbulus, mafad Yeeso Ƙǝrǝsti, aah na nda nggi ka a tsawi tǝthlǝnda Yeeso, wuwura ka a pǝr laɓar Faara ni.
 Holy-Bible---Hona---Hwana-Bible	MAT-028-019	Matta 28:19	Tsaunǝn kee ɗaama ɗǝ, ɗun tsahang fiya ha heu, ǝnang mbaptisǝma nun kanda, hu thlǝm Pǝpa tǝ yi Wee, tǝ yi Sǝsǝna tǝ Peɗǝnda.
-Holy-Bible---Hre---Hre-Bible	JOH-003-016	JON 3:16	Pàng Boc plình loq waq ka crŏng taneh, loh qmòe ka khoe am dèh Kon moeq cla haq, đòeq cabô lùi Kon aih ùh hìaq raliang hnhung mahaq jah kan rìh halình mòeq đòe.
-Holy-Bible---Hre---Hre-Bible	GEN-003-024	JÒ BAXÈM 3:24	qmang aih, haq hnan qnoh kon mangai loh khoe ka wuàn, khoe èh enh pah mahì loh da wuàn Êđen haq đòeq ƀài chêrubim xam pla chang yôh chah ma tanhìa, đòeq hu tàt trong lam trùh ta long kan rìh.
-Holy-Bible---Hre---Hre-Bible	LUK-023-034	LUCA 23:34	Mahaq Chuaq Jesus waiq khàn: “Waiq Baq! Ìh caqnaih da wì yiniq lui, majah qmang aih wì ùh qnì rađeh broq cleq.” Khoe èh, wì pàih panàih hu ngan maleq majah eo haq.
-Holy-Bible---Hre---Hre-Bible	REV-021-002	MAHNO 21:2-3	Au hadai hnoq Plài Hadròeh, aih la Jerusalem maneo enh plình, loh enh Boc Plình, khoe padon qmòe qmang ka mai neo taqnèp anì dèh ka ŏng. Au tàng i bàu dêh loh enh nòe gèq doe rameh: “Hacô! Ranòh kùh waiq da Boc Plình oe qne kon mangai, Haq oe ti wì, wì jah broq mangai da Haq; cla Boc Plình jah oe ti wì.
-Holy-Bible---Hre---Hre-Bible	HEB-011-008	HÊBRU 11:8	Xi manoh lùi, Apraham iu bàu Chuaq creo lam tagùng haq hujah đòeq broq deh kùng hang: Haq lam mahaq ùh qnì đeh lam taleq.
-Holy-Bible---Hre---Hre-Bible	EXO-013-017	LOH ENH ÊDIP 13:17	Jò Phara-ôn caqnaih mangai Isorali loh lam, Boc Plình ùh qnung wì haq lam trong hlài tagùng Philitin, aih trong ma yeo haten dŏng, majah qmang aih haq doe: Yùq jò hnoq kan tajêh tablah, èh manoh wì kô loq tawìh hlài ta Êdip qmòh?
-Holy-Bible---Hre---Hre-Bible	MAR-010-045	MŎC 10:45	Majah qmang aih, Kon Mangai trùh ùh xài đòeq wì patìh ka haq, mahaq đòeq haq patìh glòq ka wì, rai cađac kan rìh rađeh đòeq hu dèch bàc ngai”.
-Holy-Bible---Hre---Hre-Bible	ROM-001-001	RÔMA 1:1	Phaulô hapŏng da Jesus Christ, khoe jah creo broq mangai Tiaq cla, khoe jah lah đòeq crài hu anoe Bàu lem da Boc Plình,
-Holy-Bible---Hre---Hre-Bible	MAT-028-019	MATHIƠ 28:19	Qmang aih, drah lam jàp crŏng taneh đòeq broq ka mangai oe rìm diac wìa dŏng mangai tiaq hŏc au, canòm ka hiniq Baq, hiniq Kon, hiniq Yiang Hadròeh đòeq broq ƀaptem ka wì,
+Holy-Bible---Hre---Hre-Bible	JOH-003-016	Jon 3:16	Pàng Boc plình loq waq ka crŏng taneh, loh qmòe ka khoe am dèh Kon moeq cla haq, đòeq cabô lùi Kon aih ùh hìaq raliang hnhung mahaq jah kan rìh halình mòeq đòe.
+Holy-Bible---Hre---Hre-Bible	GEN-003-024	Jò Baxèm 3:24	qmang aih, haq hnan qnoh kon mangai loh khoe ka wuàn, khoe èh enh pah mahì loh da wuàn Êđen haq đòeq ƀài chêrubim xam pla chang yôh chah ma tanhìa, đòeq hu tàt trong lam trùh ta long kan rìh.
+Holy-Bible---Hre---Hre-Bible	LUK-023-034	Luca 23:34	Mahaq Chuaq Jesus waiq khàn: “Waiq Baq! Ìh caqnaih da wì yiniq lui, majah qmang aih wì ùh qnì rađeh broq cleq.” Khoe èh, wì pàih panàih hu ngan maleq majah eo haq.
+Holy-Bible---Hre---Hre-Bible	REV-021-002	Mahno 21:2-3	Au hadai hnoq Plài Hadròeh, aih la Jerusalem maneo enh plình, loh enh Boc Plình, khoe padon qmòe qmang ka mai neo taqnèp anì dèh ka ŏng. Au tàng i bàu dêh loh enh nòe gèq doe rameh: “Hacô! Ranòh kùh waiq da Boc Plình oe qne kon mangai, Haq oe ti wì, wì jah broq mangai da Haq; cla Boc Plình jah oe ti wì.
+Holy-Bible---Hre---Hre-Bible	HEB-011-008	Hêbru 11:8	Xi manoh lùi, Apraham iu bàu Chuaq creo lam tagùng haq hujah đòeq broq deh kùng hang: Haq lam mahaq ùh qnì đeh lam taleq.
+Holy-Bible---Hre---Hre-Bible	EXO-013-017	Loh Enh Êdip 13:17	Jò Phara-ôn caqnaih mangai Isorali loh lam, Boc Plình ùh qnung wì haq lam trong hlài tagùng Philitin, aih trong ma yeo haten dŏng, majah qmang aih haq doe: Yùq jò hnoq kan tajêh tablah, èh manoh wì kô loq tawìh hlài ta Êdip qmòh?
+Holy-Bible---Hre---Hre-Bible	MAR-010-045	Mŏc 10:45	Majah qmang aih, Kon Mangai trùh ùh xài đòeq wì patìh ka haq, mahaq đòeq haq patìh glòq ka wì, rai cađac kan rìh rađeh đòeq hu dèch bàc ngai”.
+Holy-Bible---Hre---Hre-Bible	ROM-001-001	Rôma 1:1	Phaulô hapŏng da Jesus Christ, khoe jah creo broq mangai Tiaq cla, khoe jah lah đòeq crài hu anoe Bàu lem da Boc Plình,
+Holy-Bible---Hre---Hre-Bible	MAT-028-019	Mathiơ 28:19	Qmang aih, drah lam jàp crŏng taneh đòeq broq ka mangai oe rìm diac wìa dŏng mangai tiaq hŏc au, canòm ka hiniq Baq, hiniq Kon, hiniq Yiang Hadròeh đòeq broq ƀaptem ka wì,
 Holy-Bible---Hruso---Hrusso-Angka-Bible	JOH-003-016		
 Holy-Bible---Hruso---Hrusso-Angka-Bible	GEN-003-024		
 Holy-Bible---Hruso---Hrusso-Angka-Bible	LUK-023-034	Luka 23:34	Sündawñe Jisu i che, “He Awuwa, ná muchoaiwe, hadowo cheme he na madanghume na ha dangkoima?” Sünda na kako ge ĝi veñe i gye í habraĝia lastü.
@@ -2696,15 +2696,15 @@ Holy-Bible---Kituba---Kituba-Bible	EXO-013-017	Kubasika 13:17	Ntangu Falawo, nti
 Holy-Bible---Kituba---Kituba-Bible	MAR-010-045	Make 10:45	Ya tsyelika, Mwana ya Muntu me kwiza na yinza samu ti bantu sadila yandi ve, kasi samu ti yandi sadila bantu, mpe pesa luzingu ya yandi mutindu munkayulu samu na kukuula bantu mingi.»
 Holy-Bible---Kituba---Kituba-Bible	ROM-001-001	Loma 1:1	Ni munu Polo, kisadi ya Yesu-Klisto yina Nzambi bokilaka na kuvwanda ntumwa mpe soolaka samu na kumwangisa Nsangu ya yandi ya Mbote, ke na kufidisa beno mukanda yayi.
 Holy-Bible---Kituba---Kituba-Bible	MAT-028-019	Matayi 28:19	Na yina, beno kwenda na sika ya bantu ya bayinsi nyonso, mpe beno kitula bawu na kukuma bilandi ya munu. Beno botika bawu na nkumbu ya Tata, ya Mwana, mpe ya Mpeve ya Longo.
-Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible	JOH-003-016	YOHANA 3:16	Kwavija Mulungu kaunogela ulumwengu avo kamulava Mwanage imwe yeiyeka, giladi yoyose yondayamtogole sambiyadanganhike, ila yawe na ugima wa digunge.
-Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible	GEN-003-024	MWANDUSO 3:24	Viyeshile kuwawinga waja iwanhu, keka Makelubi ng'ambu ya ulawilo wa zua wa Ikihati cha Edeni na kwika zele dili na moto dimeluka dihindukahinduka kuno na kuno kwiimiliza nzila ya kuchola hana um'biki ulava ugima.
-Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible	LUK-023-034	LUKA 23:34	Yesu kalonga, “Tata, wagele kumgongo kwavija hawagatangile gaja gowotenda.” Waigolela vivalo vake mkutoa kula.
-Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible	REV-021-002	LUGUBULO 21:2-3	Nijona Wambo Ding'alile, Yelusalemu ya sambi, dohumuluka kulawa kuulanga ha Mulungu, disasaligwe kamba mhambe yahambigwe sama ya mbigalo wake. Nihulika dizwi kulu kulawa mkigoda cha undewa dolonga, “Lola, ukazi wa Mulungu wowa hamoja na wanhu. Na heyo kokala hamoja na hewo. Wowa wanhu zake, na Mulungu mwenyego kowa hamoja na hewo, na heyo kowa Mulungu wao.
-Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible	HEB-011-008	WAEBLANIA 11:8	Nhamanila iyo imtendile Ablaham yatogole, ahaja viyalongeligwe na Mulungu yasegele yachole kuna iisi iyamduilile kamba komgwelela iwe uhazi wake. Kasegela kulawa muisi yake mwenyego bila kuvimanya kuja koyochola.
-Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible	EXO-013-017	KUHALAWA 13:17	Falao viyawalekile Waislaeli wachole, Mulungu hawalongozele kunzila ilongoze kuna iisi ya Wafilisti hata kamba nzila ija ikala nguhi, kwavija Mulungu kalonga, “Kamba wanhu wano wahaiting'hana na ng'hondo, wogalula ngelegeza zao na kubweleganya muisi ya Misili.”
-Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible	MAR-010-045	MALUKO 10:45	Kwavija hata nie, Mwana wa Munhu, sizile kusang'hanikiligwa, ila niza kusang'hanika na kulava ugima wangu giladi niwakombole wanhu bwando.”
-Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible	ROM-001-001	WALOMA 1:1	Lupwilili luno lolawa ha Paulo, mtumigwa wa Yesu Kilisto, yasaguligwe na Mulungu kuwa mtumigwa wa Kilisto na kutumigwa yakaupete Usenga Unogile wa Mulungu,
-Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible	MAT-028-019	MATAYO 28:19	Avo gendeni mkawatende wanhu wa isi zose wawe wanahina, na kuwabatiza mtwaga da Tata, na Mwana, na Loho wa Mulungu,
+Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible	JOH-003-016	Yohana 3:16	Kwavija Mulungu kaunogela ulumwengu avo kamulava Mwanage imwe yeiyeka, giladi yoyose yondayamtogole sambiyadanganhike, ila yawe na ugima wa digunge.
+Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible	GEN-003-024	Mwanduso 3:24	Viyeshile kuwawinga waja iwanhu, keka Makelubi ng'ambu ya ulawilo wa zua wa Ikihati cha Edeni na kwika zele dili na moto dimeluka dihindukahinduka kuno na kuno kwiimiliza nzila ya kuchola hana um'biki ulava ugima.
+Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible	LUK-023-034	Luka 23:34	Yesu kalonga, “Tata, wagele kumgongo kwavija hawagatangile gaja gowotenda.” Waigolela vivalo vake mkutoa kula.
+Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible	REV-021-002	Lugubulo 21:2-3	Nijona Wambo Ding'alile, Yelusalemu ya sambi, dohumuluka kulawa kuulanga ha Mulungu, disasaligwe kamba mhambe yahambigwe sama ya mbigalo wake. Nihulika dizwi kulu kulawa mkigoda cha undewa dolonga, “Lola, ukazi wa Mulungu wowa hamoja na wanhu. Na heyo kokala hamoja na hewo. Wowa wanhu zake, na Mulungu mwenyego kowa hamoja na hewo, na heyo kowa Mulungu wao.
+Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible	HEB-011-008	Waeblania 11:8	Nhamanila iyo imtendile Ablaham yatogole, ahaja viyalongeligwe na Mulungu yasegele yachole kuna iisi iyamduilile kamba komgwelela iwe uhazi wake. Kasegela kulawa muisi yake mwenyego bila kuvimanya kuja koyochola.
+Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible	EXO-013-017	Kuhalawa 13:17	Falao viyawalekile Waislaeli wachole, Mulungu hawalongozele kunzila ilongoze kuna iisi ya Wafilisti hata kamba nzila ija ikala nguhi, kwavija Mulungu kalonga, “Kamba wanhu wano wahaiting'hana na ng'hondo, wogalula ngelegeza zao na kubweleganya muisi ya Misili.”
+Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible	MAR-010-045	Maluko 10:45	Kwavija hata nie, Mwana wa Munhu, sizile kusang'hanikiligwa, ila niza kusang'hanika na kulava ugima wangu giladi niwakombole wanhu bwando.”
+Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible	ROM-001-001	Waloma 1:1	Lupwilili luno lolawa ha Paulo, mtumigwa wa Yesu Kilisto, yasaguligwe na Mulungu kuwa mtumigwa wa Kilisto na kutumigwa yakaupete Usenga Unogile wa Mulungu,
+Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible	MAT-028-019	Matayo 28:19	Avo gendeni mkawatende wanhu wa isi zose wawe wanahina, na kuwabatiza mtwaga da Tata, na Mwana, na Loho wa Mulungu,
 Holy-Bible---Koda---Koda-Bible	JOH-003-016		
 Holy-Bible---Koda---Koda-Bible	GEN-003-024		
 Holy-Bible---Koda---Koda-Bible	LUK-023-034	লুক 23:34	ইন্তং যীশু গামকিইয়ায়্য়, এ বাঃ, বাবা, ইঙ্কূ ছেমা কুম, এন্তে নিকু দ কিনা চিকায় য়েতানা, কাকু সারিয়া তানা। হেৎদ ইঙ্কূ গুলিবাট/চিটঠি সালাকেৎ তে ইনি রাঃআ কিচি কু হাটিং কেয়া।
@@ -3884,24 +3884,24 @@ Holy-Bible---Sanskrit---Harvard-Kyoto-Script	EXO-013-017
 Holy-Bible---Sanskrit---Harvard-Kyoto-Script	MAR-010-045	mArkaH 10:45	yato manuSyaputraH sevyo bhavituM nAgataH sevAM karttAM tathAnekeSAM paritrANasya mUlyarUpasvaprANaM dAtuJcAgataH|
 Holy-Bible---Sanskrit---Harvard-Kyoto-Script	ROM-001-001	romiNaH 1:1	Izvaro nijaputramadhi yaM susaMvAdaM bhaviSyadvAdibhi rdharmmagranthe pratizrutavAn taM susaMvAdaM pracArayituM pRthakkRta AhUtaH preritazca prabho ryIzukhrISTasya sevako yaH paulaH
 Holy-Bible---Sanskrit---Harvard-Kyoto-Script	MAT-028-019	mathiH 28:19	ato yUyaM prayAya sarvvadezIyAn ziSyAn kRtvA pituH putrasya pavitrasyAtmanazca nAmnA tAnavagAhayata; ahaM yuSmAn yadyadAdizaM tadapi pAlayituM tAnupAdizata|
-Holy-Bible---Sanskrit---IAST-Script	JOH-003-016	yohanaḥ 3:16	īśvara itthaṁ jagadadayata yat svamadvitīyaṁ tanayaṁ prādadāt tato yaḥ kaścit tasmin viśvasiṣyati so'vināśyaḥ san anantāyuḥ prāpsyati|
+Holy-Bible---Sanskrit---IAST-Script	JOH-003-016	Yohanaḥ 3:16	īśvara itthaṁ jagadadayata yat svamadvitīyaṁ tanayaṁ prādadāt tato yaḥ kaścit tasmin viśvasiṣyati so'vināśyaḥ san anantāyuḥ prāpsyati|
 Holy-Bible---Sanskrit---IAST-Script	GEN-003-024		
-Holy-Bible---Sanskrit---IAST-Script	LUK-023-034	lūkaḥ 23:34	tadā yīśurakathayat, he pitaretān kṣamasva yata ete yat karmma kurvvanti tan na viduḥ; paścātte guṭikāpātaṁ kṛtvā tasya vastrāṇi vibhajya jagṛhuḥ|
-Holy-Bible---Sanskrit---IAST-Script	REV-021-002	prakāśitaṁ 21:2-3	aparaṁ svargād avarohantī pavitrā nagarī, arthato navīnā yirūśālamapurī mayā dṛṣṭā, sā varāya vibhūṣitā kanyeva susajjitāsīt| anantaraṁ svargād eṣa mahāravo mayā śrutaḥ paśyāyaṁ mānavaiḥ sārddham īśvarasyāvāsaḥ, sa taiḥ sārddhaṁ vatsyati te ca tasya prajā bhaviṣyanti, īśvaraśca svayaṁ teṣām īśvaro bhūtvā taiḥ sārddhaṁ sthāsyati|
-Holy-Bible---Sanskrit---IAST-Script	HEB-011-008	ibriṇaḥ 11:8	viśvāsenebrāhīm āhūtaḥ san ājñāṁ gṛhītvā yasya sthānasyādhikārastena prāptavyastat sthānaṁ prasthitavān kintu prasthānasamaye kka yāmīti nājānāt|
+Holy-Bible---Sanskrit---IAST-Script	LUK-023-034	Lūkaḥ 23:34	tadā yīśurakathayat, he pitaretān kṣamasva yata ete yat karmma kurvvanti tan na viduḥ; paścātte guṭikāpātaṁ kṛtvā tasya vastrāṇi vibhajya jagṛhuḥ|
+Holy-Bible---Sanskrit---IAST-Script	REV-021-002	Prakāśitaṁ 21:2-3	aparaṁ svargād avarohantī pavitrā nagarī, arthato navīnā yirūśālamapurī mayā dṛṣṭā, sā varāya vibhūṣitā kanyeva susajjitāsīt| anantaraṁ svargād eṣa mahāravo mayā śrutaḥ paśyāyaṁ mānavaiḥ sārddham īśvarasyāvāsaḥ, sa taiḥ sārddhaṁ vatsyati te ca tasya prajā bhaviṣyanti, īśvaraśca svayaṁ teṣām īśvaro bhūtvā taiḥ sārddhaṁ sthāsyati|
+Holy-Bible---Sanskrit---IAST-Script	HEB-011-008	Ibriṇaḥ 11:8	viśvāsenebrāhīm āhūtaḥ san ājñāṁ gṛhītvā yasya sthānasyādhikārastena prāptavyastat sthānaṁ prasthitavān kintu prasthānasamaye kka yāmīti nājānāt|
 Holy-Bible---Sanskrit---IAST-Script	EXO-013-017		
-Holy-Bible---Sanskrit---IAST-Script	MAR-010-045	mārkaḥ 10:45	yato manuṣyaputraḥ sevyo bhavituṁ nāgataḥ sevāṁ karttāṁ tathānekeṣāṁ paritrāṇasya mūlyarūpasvaprāṇaṁ dātuñcāgataḥ|
-Holy-Bible---Sanskrit---IAST-Script	ROM-001-001	romiṇaḥ 1:1	īśvaro nijaputramadhi yaṁ susaṁvādaṁ bhaviṣyadvādibhi rdharmmagranthe pratiśrutavān taṁ susaṁvādaṁ pracārayituṁ pṛthakkṛta āhūtaḥ preritaśca prabho ryīśukhrīṣṭasya sevako yaḥ paulaḥ
-Holy-Bible---Sanskrit---IAST-Script	MAT-028-019	mathiḥ 28:19	ato yūyaṁ prayāya sarvvadeśīyān śiṣyān kṛtvā pituḥ putrasya pavitrasyātmanaśca nāmnā tānavagāhayata; ahaṁ yuṣmān yadyadādiśaṁ tadapi pālayituṁ tānupādiśata|
-Holy-Bible---Sanskrit---ISO-Script	JOH-003-016	yōhanaḥ 3:16	īśvara itthaṁ jagadadayata yat svamadvitīyaṁ tanayaṁ prādadāt tatō yaḥ kaścit tasmin viśvasiṣyati sō'vināśyaḥ san anantāyuḥ prāpsyati|
+Holy-Bible---Sanskrit---IAST-Script	MAR-010-045	Mārkaḥ 10:45	yato manuṣyaputraḥ sevyo bhavituṁ nāgataḥ sevāṁ karttāṁ tathānekeṣāṁ paritrāṇasya mūlyarūpasvaprāṇaṁ dātuñcāgataḥ|
+Holy-Bible---Sanskrit---IAST-Script	ROM-001-001	Romiṇaḥ 1:1	īśvaro nijaputramadhi yaṁ susaṁvādaṁ bhaviṣyadvādibhi rdharmmagranthe pratiśrutavān taṁ susaṁvādaṁ pracārayituṁ pṛthakkṛta āhūtaḥ preritaśca prabho ryīśukhrīṣṭasya sevako yaḥ paulaḥ
+Holy-Bible---Sanskrit---IAST-Script	MAT-028-019	Mathiḥ 28:19	ato yūyaṁ prayāya sarvvadeśīyān śiṣyān kṛtvā pituḥ putrasya pavitrasyātmanaśca nāmnā tānavagāhayata; ahaṁ yuṣmān yadyadādiśaṁ tadapi pālayituṁ tānupādiśata|
+Holy-Bible---Sanskrit---ISO-Script	JOH-003-016	Yōhanaḥ 3:16	īśvara itthaṁ jagadadayata yat svamadvitīyaṁ tanayaṁ prādadāt tatō yaḥ kaścit tasmin viśvasiṣyati sō'vināśyaḥ san anantāyuḥ prāpsyati|
 Holy-Bible---Sanskrit---ISO-Script	GEN-003-024		
-Holy-Bible---Sanskrit---ISO-Script	LUK-023-034	lūkaḥ 23:34	tadā yīśurakathayat, hē pitarētān kṣamasva yata ētē yat karmma kurvvanti tan na viduḥ; paścāttē guṭikāpātaṁ kr̥tvā tasya vastrāṇi vibhajya jagr̥huḥ|
-Holy-Bible---Sanskrit---ISO-Script	REV-021-002	prakāśitaṁ 21:2-3	aparaṁ svargād avarōhantī pavitrā nagarī, arthatō navīnā yirūśālamapurī mayā dr̥ṣṭā, sā varāya vibhūṣitā kanyēva susajjitāsīt| anantaraṁ svargād ēṣa mahāravō mayā śrutaḥ paśyāyaṁ mānavaiḥ sārddham īśvarasyāvāsaḥ, sa taiḥ sārddhaṁ vatsyati tē ca tasya prajā bhaviṣyanti, īśvaraśca svayaṁ tēṣām īśvarō bhūtvā taiḥ sārddhaṁ sthāsyati|
-Holy-Bible---Sanskrit---ISO-Script	HEB-011-008	ibriṇaḥ 11:8	viśvāsēnēbrāhīm āhūtaḥ san ājñāṁ gr̥hītvā yasya sthānasyādhikārastēna prāptavyastat sthānaṁ prasthitavān kintu prasthānasamayē kka yāmīti nājānāt|
+Holy-Bible---Sanskrit---ISO-Script	LUK-023-034	Lūkaḥ 23:34	tadā yīśurakathayat, hē pitarētān kṣamasva yata ētē yat karmma kurvvanti tan na viduḥ; paścāttē guṭikāpātaṁ kr̥tvā tasya vastrāṇi vibhajya jagr̥huḥ|
+Holy-Bible---Sanskrit---ISO-Script	REV-021-002	Prakāśitaṁ 21:2-3	aparaṁ svargād avarōhantī pavitrā nagarī, arthatō navīnā yirūśālamapurī mayā dr̥ṣṭā, sā varāya vibhūṣitā kanyēva susajjitāsīt| anantaraṁ svargād ēṣa mahāravō mayā śrutaḥ paśyāyaṁ mānavaiḥ sārddham īśvarasyāvāsaḥ, sa taiḥ sārddhaṁ vatsyati tē ca tasya prajā bhaviṣyanti, īśvaraśca svayaṁ tēṣām īśvarō bhūtvā taiḥ sārddhaṁ sthāsyati|
+Holy-Bible---Sanskrit---ISO-Script	HEB-011-008	Ibriṇaḥ 11:8	viśvāsēnēbrāhīm āhūtaḥ san ājñāṁ gr̥hītvā yasya sthānasyādhikārastēna prāptavyastat sthānaṁ prasthitavān kintu prasthānasamayē kka yāmīti nājānāt|
 Holy-Bible---Sanskrit---ISO-Script	EXO-013-017		
-Holy-Bible---Sanskrit---ISO-Script	MAR-010-045	mārkaḥ 10:45	yatō manuṣyaputraḥ sēvyō bhavituṁ nāgataḥ sēvāṁ karttāṁ tathānēkēṣāṁ paritrāṇasya mūlyarūpasvaprāṇaṁ dātuñcāgataḥ|
-Holy-Bible---Sanskrit---ISO-Script	ROM-001-001	rōmiṇaḥ 1:1	īśvarō nijaputramadhi yaṁ susaṁvādaṁ bhaviṣyadvādibhi rdharmmagranthē pratiśrutavān taṁ susaṁvādaṁ pracārayituṁ pr̥thakkr̥ta āhūtaḥ prēritaśca prabhō ryīśukhrīṣṭasya sēvakō yaḥ paulaḥ
-Holy-Bible---Sanskrit---ISO-Script	MAT-028-019	mathiḥ 28:19	atō yūyaṁ prayāya sarvvadēśīyān śiṣyān kr̥tvā pituḥ putrasya pavitrasyātmanaśca nāmnā tānavagāhayata; ahaṁ yuṣmān yadyadādiśaṁ tadapi pālayituṁ tānupādiśata|
+Holy-Bible---Sanskrit---ISO-Script	MAR-010-045	Mārkaḥ 10:45	yatō manuṣyaputraḥ sēvyō bhavituṁ nāgataḥ sēvāṁ karttāṁ tathānēkēṣāṁ paritrāṇasya mūlyarūpasvaprāṇaṁ dātuñcāgataḥ|
+Holy-Bible---Sanskrit---ISO-Script	ROM-001-001	Rōmiṇaḥ 1:1	īśvarō nijaputramadhi yaṁ susaṁvādaṁ bhaviṣyadvādibhi rdharmmagranthē pratiśrutavān taṁ susaṁvādaṁ pracārayituṁ pr̥thakkr̥ta āhūtaḥ prēritaśca prabhō ryīśukhrīṣṭasya sēvakō yaḥ paulaḥ
+Holy-Bible---Sanskrit---ISO-Script	MAT-028-019	Mathiḥ 28:19	atō yūyaṁ prayāya sarvvadēśīyān śiṣyān kr̥tvā pituḥ putrasya pavitrasyātmanaśca nāmnā tānavagāhayata; ahaṁ yuṣmān yadyadādiśaṁ tadapi pālayituṁ tānupādiśata|
 Holy-Bible---Sanskrit---ITRANS-Script	JOH-003-016	yohanaH 3:16	Ishvara itthaM jagadadayata yat svamadvitIyaM tanayaM prAdadAt tato yaH kashchit tasmin vishvasiShyati so. avinAshyaH san anantAyuH prApsyati|
 Holy-Bible---Sanskrit---ITRANS-Script	GEN-003-024		
 Holy-Bible---Sanskrit---ITRANS-Script	LUK-023-034	lUkaH 23:34	tadA yIshurakathayat, he pitaretAn kShamasva yata ete yat karmma kurvvanti tan na viduH; pashchAtte guTikApAtaM kR^itvA tasya vastrANi vibhajya jagR^ihuH|
@@ -4755,7 +4755,7 @@ Holy-Bible---Vwanji---Vwanji-Bible	REV-021-002	Ulusetulilo 21:2-3	Nikalivweene i
 Holy-Bible---Vwanji---Vwanji-Bible	HEB-011-008	Vaebrania 11:8	Jingave ku lwitiko kuti uIbulahimu, pano alya kemelilue akitika na piluta pakighavo pano panobakanoghile kukwupila ndavule uvuhasi. Akahumile kisila kukagula kukighavo kiki kinoalyale iluta.
 Holy-Bible---Vwanji---Vwanji-Bible	EXO-013-017		
 Holy-Bible---Vwanji---Vwanji-Bible	MAR-010-045	Malika 10:45	Na juune ne Mwana ghwa Muunhu nanilisile kuvombelua, looli nilisile kukuvavombela avange na kuhumia uvwumi vwango kuuti nivavange vinga.”
-Holy-Bible---Vwanji---Vwanji-Bible	ROM-001-001	varumi 1:1	uPaulo unsung'ua ghwa Yesu Kilisite, juno akemhelilue kuva nsung'ua, na kubaghulua vwimila ilivangili lya Nguluve.
+Holy-Bible---Vwanji---Vwanji-Bible	ROM-001-001	Varumi 1:1	uPaulo unsung'ua ghwa Yesu Kilisite, juno akemhelilue kuva nsung'ua, na kubaghulua vwimila ilivangili lya Nguluve.
 Holy-Bible---Vwanji---Vwanji-Bible	MAT-028-019	Mataayi 28:19	Lino, mulutaghe muvalungikaghe avaanhu mu iisi sooni, vaave vavulanisivua vango, muvofughaghe mu litavua ilya Nhaata, ni lya Mwanaake ni lya Nhepo u Mwimike.
 Holy-Bible---Waddar---Waddar-Bible	JOH-003-016		
 Holy-Bible---Waddar---Waddar-Bible	GEN-003-024		
@@ -4820,15 +4820,15 @@ Holy-Bible---Yamap---Yamap-Bible	EXO-013-017
 Holy-Bible---Yamap---Yamap-Bible	MAR-010-045	Mak 10:45	hîtôm Anô Ya Nakandung atu hevong bêng yom. Me mî ya halêm vo avîlanô pîk embong yînîng ku amî. Metom ya halêm vo yambong avîlanô pîk ining ku. Ya halêm vo yambua loho vê injêk malêing lêk ya tak yînîng lêkmala vo nêŋgêv avîlanô bêng anông livung.”
 Holy-Bible---Yamap---Yamap-Bible	ROM-001-001		
 Holy-Bible---Yamap---Yamap-Bible	MAT-028-019	Matyu 28:19	Bêng be môlô nu pîk nômbêng iti sapêng me môlôndông avîlanô vo imbutak îtôm yînîng ŋa esopa ya. Me uthik loho îndôk ŋanam ethak Lambô ya athêng me Nakandung ya athêng me Lovak Matheng ya athêng.
-Holy-Bible---Yansi---Yansi-Bible	JOH-003-016	YWAN 3:16	Abun Nzam kàkwen mɛɛn mbɔɔn, lalan kàpɛ nde Mwan baal ande mwɛy mpɛl, ntɔn mbuur wanswà asà làkwikilà amu nde ukɔ̈ɔ̈n akyà bwà, wɛɛ nde ukäl anà mɔ̈ɔ̈ a mbul a in'tye.
+Holy-Bible---Yansi---Yansi-Bible	JOH-003-016	Ywan 3:16	Abun Nzam kàkwen mɛɛn mbɔɔn, lalan kàpɛ nde Mwan baal ande mwɛy mpɛl, ntɔn mbuur wanswà asà làkwikilà amu nde ukɔ̈ɔ̈n akyà bwà, wɛɛ nde ukäl anà mɔ̈ɔ̈ a mbul a in'tye.
 Holy-Bible---Yansi---Yansi-Bible	GEN-003-024		
-Holy-Bible---Yansi---Yansi-Bible	LUK-023-034	LUKÀ 23:34	Waa Yɛsu kàtɛn naa: «Taa, adwääl nkul, ntɔn ba bàyöb anki ndaa bàkyerà ba.» Ba bàkäb ipfɛy ande mutà löb.
-Holy-Bible---Yansi---Yansi-Bible	REV-021-002	IMƐƐY 21:2-3	Mɛ kàmɛn sye bul in'kyɛɛl, Yɛlusàlɛm akün, làfü du apà Nzam, asànaa un'kyay kan'sà ntwɛn ntɔn un'dim ande. Mɛ kàwem ndaa mwɛy yàngwal yan'too u kir a imwol yàmutɛn naa: «Le ikal a Nzam anà baar a mɔ̈ɔ̈! Nde asàkal anà ba, anà ba bàsàkal in'sɛŋ ande. Nzam ŋakwo asàkal anà ba, nde asàkal Nzam aba.
-Holy-Bible---Yansi---Yansi-Bible	HEB-011-008	ƐBƐLYƆ 11:8	U mbwo a làkwikilà, Abàlam kàkyey làbeel a Nzam awà kun'swɛŋ mukyà nsi ayà kàlàkàwal nde kwal, nde kàkyen ukɔɔn ayöb naa nde ken ukyà.
+Holy-Bible---Yansi---Yansi-Bible	LUK-023-034	Lukà 23:34	Waa Yɛsu kàtɛn naa: «Taa, adwääl nkul, ntɔn ba bàyöb anki ndaa bàkyerà ba.» Ba bàkäb ipfɛy ande mutà löb.
+Holy-Bible---Yansi---Yansi-Bible	REV-021-002	Imɛɛy 21:2-3	Mɛ kàmɛn sye bul in'kyɛɛl, Yɛlusàlɛm akün, làfü du apà Nzam, asànaa un'kyay kan'sà ntwɛn ntɔn un'dim ande. Mɛ kàwem ndaa mwɛy yàngwal yan'too u kir a imwol yàmutɛn naa: «Le ikal a Nzam anà baar a mɔ̈ɔ̈! Nde asàkal anà ba, anà ba bàsàkal in'sɛŋ ande. Nzam ŋakwo asàkal anà ba, nde asàkal Nzam aba.
+Holy-Bible---Yansi---Yansi-Bible	HEB-011-008	Ɛbɛlyɔ 11:8	U mbwo a làkwikilà, Abàlam kàkyey làbeel a Nzam awà kun'swɛŋ mukyà nsi ayà kàlàkàwal nde kwal, nde kàkyen ukɔɔn ayöb naa nde ken ukyà.
 Holy-Bible---Yansi---Yansi-Bible	EXO-013-017		
-Holy-Bible---Yansi---Yansi-Bible	MAR-010-045	MALAKƆ 10:45	Lalan Mwan a mbuur kàyi anki ntɔn bun'syääl, wɛɛ nde kàyi ntɔn musyääl anà mupà mɔ̈ɔ̈ ande asànaa nkwiy ntɔn baar mbɔɔn.»
-Holy-Bible---Yansi---Yansi-Bible	ROM-001-001	LƆMÀ 1:1	Pɔl, un'syääl a Klistɔ Yɛsu, bun'bel mukal ntööm anà bun'si ukɔl ntɔn mukyään Làsaŋ a Nzam.
-Holy-Bible---Yansi---Yansi-Bible	MAT-028-019	MÀTAY 28:19	Làkyen akà in'sɛŋ myanswà, labuul alɔŋki, ladümà kà ikɔb a Taa, anà kyà Mwan, anà kyà Dweelà In'kyɛɛl,
+Holy-Bible---Yansi---Yansi-Bible	MAR-010-045	Malakɔ 10:45	Lalan Mwan a mbuur kàyi anki ntɔn bun'syääl, wɛɛ nde kàyi ntɔn musyääl anà mupà mɔ̈ɔ̈ ande asànaa nkwiy ntɔn baar mbɔɔn.»
+Holy-Bible---Yansi---Yansi-Bible	ROM-001-001	Lɔmà 1:1	Pɔl, un'syääl a Klistɔ Yɛsu, bun'bel mukal ntööm anà bun'si ukɔl ntɔn mukyään Làsaŋ a Nzam.
+Holy-Bible---Yansi---Yansi-Bible	MAT-028-019	Màtay 28:19	Làkyen akà in'sɛŋ myanswà, labuul alɔŋki, ladümà kà ikɔb a Taa, anà kyà Mwan, anà kyà Dweelà In'kyɛɛl,
 Holy-Bible---Yemsa---Yemsa-Bible-Ethiopic	JOH-003-016	ዮሀኒስ 3:16	ባሪክ አማነፌ ባር ዙታምባሴ ኮእባ ፎንቶ ካ ዳናናክታኖ ትሹኖይናማቶ ሀኦስ እሳ ናዉባ ባር ባሪን ኣትራ እማ ሀን ዳሶን ባክ ኬሽቴዋ።
 Holy-Bible---Yemsa---Yemsa-Bible-Ethiopic	GEN-003-024		
 Holy-Bible---Yemsa---Yemsa-Bible-Ethiopic	LUK-023-034	ሉቃስ 23:34	ኤሴን ኦርፎ የሱስ፦ «አባታሶ፥ ዛግሴፌ ባሮን ኣነ አሪሶቶ ስንና ቦርአ ፌሹን ኡዋ» ይ። ሜያ ታርኦን ሜያ ደይ ማይባስታ እጣ ሀሴሬ ሃኤሴቴ።
@@ -4892,15 +4892,15 @@ Holy-Bible---Zapotec-Loxicha---Loxicha-Zapotec-Bible	EXO-013-017
 Holy-Bible---Zapotec-Loxicha---Loxicha-Zapotec-Bible	MAR-010-045	Marcos 10:45	Tak na Xinꞌ Mbiꞌ mbyeꞌd lo izyo reꞌ, na'ndalta na sa li men sinꞌ lon, na ndal sa lin sinꞌ lo men nde tob na yalnaban chanꞌ na, sa lyaꞌ re men lo xken men.
 Holy-Bible---Zapotec-Loxicha---Loxicha-Zapotec-Bible	ROM-001-001	Romanos 1:1	Na Pab, men ndli sinꞌ lo Jesucrist, mbrez Dios na, nak na apóst, mblo'xa' Dios na sa tej na diꞌs wen chanꞌ Dios,
 Holy-Bible---Zapotec-Loxicha---Loxicha-Zapotec-Bible	MAT-028-019	Mateo 28:19	Jwanꞌ nasa, wa goꞌ, nde ptoteꞌd goꞌ men dib nax izyo, sa ak xaꞌ xinꞌteꞌd na nde kole goꞌ xaꞌ kon le Xud goꞌ Dios, kon le Xinꞌ Xaꞌ, nde kon le Mbi Nayon,
-Holy-Bible---Zaramo---Kizalamo-Bible	JOH-003-016	YOHANA 3:16	Kwavija Mulungu kaunogela ulumwengu avo kamulava Mwanage imwe yeiyeka, giladi yoyose yondayamtogole sambiyadanganhike, ila yawe na ugima wa digunge.
+Holy-Bible---Zaramo---Kizalamo-Bible	JOH-003-016	Yohana 3:16	Kwavija Mulungu kaunogela ulumwengu avo kamulava Mwanage imwe yeiyeka, giladi yoyose yondayamtogole sambiyadanganhike, ila yawe na ugima wa digunge.
 Holy-Bible---Zaramo---Kizalamo-Bible	GEN-003-024		
-Holy-Bible---Zaramo---Kizalamo-Bible	LUK-023-034	LUKA 23:34	Yesu kalonga, “Tata, wagele kumgongo kwavija hawagatangile gaja gowotenda.” Waigolela vivalo vake mkutoa kula.
-Holy-Bible---Zaramo---Kizalamo-Bible	REV-021-002	LUGUBULO 21:2-3	Nijona Wambo Ding'alile, Yelusalemu ya sambi, dohumuluka kulawa kuulanga ha Mulungu, disasaligwe kamba mhambe yahambigwe sama ya mbigalo wake. Nihulika dizwi kulu kulawa mkigoda cha undewa dolonga, “Lola, ukazi wa Mulungu wowa hamoja na wanhu. Na heyo kokala hamoja na hewo. Wowa wanhu zake, na Mulungu mwenyego kowa hamoja na hewo, na heyo kowa Mulungu wao.
-Holy-Bible---Zaramo---Kizalamo-Bible	HEB-011-008	WAEBLANIA 11:8	Nhamanila iyo imtendile Ablaham yatogole, ahaja viyalongeligwe na Mulungu yasegele yachole kuna iisi iyamduilile kamba komgwelela iwe uhazi wake. Kasegela kulawa muisi yake mwenyego bila kuvimanya kuja koyochola.
+Holy-Bible---Zaramo---Kizalamo-Bible	LUK-023-034	Luka 23:34	Yesu kalonga, “Tata, wagele kumgongo kwavija hawagatangile gaja gowotenda.” Waigolela vivalo vake mkutoa kula.
+Holy-Bible---Zaramo---Kizalamo-Bible	REV-021-002	Lugubulo 21:2-3	Nijona Wambo Ding'alile, Yelusalemu ya sambi, dohumuluka kulawa kuulanga ha Mulungu, disasaligwe kamba mhambe yahambigwe sama ya mbigalo wake. Nihulika dizwi kulu kulawa mkigoda cha undewa dolonga, “Lola, ukazi wa Mulungu wowa hamoja na wanhu. Na heyo kokala hamoja na hewo. Wowa wanhu zake, na Mulungu mwenyego kowa hamoja na hewo, na heyo kowa Mulungu wao.
+Holy-Bible---Zaramo---Kizalamo-Bible	HEB-011-008	Waeblania 11:8	Nhamanila iyo imtendile Ablaham yatogole, ahaja viyalongeligwe na Mulungu yasegele yachole kuna iisi iyamduilile kamba komgwelela iwe uhazi wake. Kasegela kulawa muisi yake mwenyego bila kuvimanya kuja koyochola.
 Holy-Bible---Zaramo---Kizalamo-Bible	EXO-013-017		
-Holy-Bible---Zaramo---Kizalamo-Bible	MAR-010-045	MALUKO 10:45	Kwavija hata nie, Mwana wa Munhu, sizile kusang'hanikiligwa, ila niza kusang'hanika na kulava ugima wangu giladi niwakombole wanhu bwando.”
-Holy-Bible---Zaramo---Kizalamo-Bible	ROM-001-001	WALOMA 1:1	Lupwilili luno lolawa ha Paulo, mtumigwa wa Yesu Kilisto, yasaguligwe na Mulungu kuwa mtumigwa wa Kilisto na kutumigwa yakaupete Usenga Unogile wa Mulungu,
-Holy-Bible---Zaramo---Kizalamo-Bible	MAT-028-019	MATAYO 28:19	Avo gendeni mkawatende wanhu wa isi zose wawe wanahina, na kuwabatiza mtwaga da Tata, na Mwana, na Loho wa Mulungu,
+Holy-Bible---Zaramo---Kizalamo-Bible	MAR-010-045	Maluko 10:45	Kwavija hata nie, Mwana wa Munhu, sizile kusang'hanikiligwa, ila niza kusang'hanika na kulava ugima wangu giladi niwakombole wanhu bwando.”
+Holy-Bible---Zaramo---Kizalamo-Bible	ROM-001-001	Waloma 1:1	Lupwilili luno lolawa ha Paulo, mtumigwa wa Yesu Kilisto, yasaguligwe na Mulungu kuwa mtumigwa wa Kilisto na kutumigwa yakaupete Usenga Unogile wa Mulungu,
+Holy-Bible---Zaramo---Kizalamo-Bible	MAT-028-019	Matayo 28:19	Avo gendeni mkawatende wanhu wa isi zose wawe wanahina, na kuwabatiza mtwaga da Tata, na Mwana, na Loho wa Mulungu,
 Holy-Bible---Zinza---Zinza-Bible	JOH-003-016	Yohana 3:16	Ensoonga Múungu akabéenda bwooli abaantu bóona be éensi ezi. Niyo entaahililo akamusohoza Omutábani nyakámo kwiiza omu nsi ezi, kuba buli muuntu óogwo alikumwiíkiliza atasiingaálika, náho aábe no obulami bwo obucha no obuchiile.
 Holy-Bible---Zinza---Zinza-Bible	GEN-003-024		
 Holy-Bible---Zinza---Zinza-Bible	LUK-023-034	Luka 23:34	Yeézu yaágaamba, “Íiwe Táata! Obaganyile! Habwo kuba aga gi balikukola, tibakugasoombookelwa.” Abalwaanila ngoma abo baáyesa olweeso lwi ibaando aha kubagana ebizwáalo bya Yeézu.

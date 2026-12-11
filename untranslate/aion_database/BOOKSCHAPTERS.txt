@@ -2,12 +2,12 @@
 BIBLE	INDEX	BOOK	CHAPTER	VERSE	MAP	FLAG
 # File Accuracy: Contact publisher with corrections to file format or content
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
-# File Date: 12/8/2026 10:26:03
+# File Date: 12/10/2026 19:59:56
 # File Generator: ABCMS (alpha)
 # File Location: https://resources.AionianBible.org
 # File Name: BOOKSCHAPTERS.txt
 # File Purpose: Supporting resource for the Aionian Bible project
-# File Size: 4136090     
+# File Size: 4136160     
 Holy-Bible---Abureni---Abureni-Bible	041	MAR	009	044	MISSING	MID
 Holy-Bible---Abureni---Abureni-Bible	041	MAR	009	046	MISSING	MID
 Holy-Bible---Ahirani---Ahirani-Bible	047	2CO	001	014	MISSING	MID
@@ -4521,6 +4521,7 @@ Holy-Bible---Chin-Thado---Chongthu-Bible	042	LUK	001	001	MISSING	MID
 Holy-Bible---Chin-Thado---Chongthu-Bible	042	LUK	001	002	MISSING	MID-SEQ
 Holy-Bible---Chin-Thado---Chongthu-Bible	042	LUK	001	003	MISSING	MID-SEQ
 Holy-Bible---Chin-Thado---Chongthu-Bible	042	LUK	001	004	MISSING	MID-SEQ
+Holy-Bible---Chin-Thado---Chongthu-Bible	044	ACT	023	022	MISSING	MID
 Holy-Bible---Cishingini---Cishingini-Bible	001	GEN	017	012	MISSING	MID
 Holy-Bible---Coptic---Coptic-Boharic-NT	041	MAR	009	044	MISSING	MID
 Holy-Bible---Coptic---Coptic-Boharic-NT	041	MAR	009	046	MISSING	MID
