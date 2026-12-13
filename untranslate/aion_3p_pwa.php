@@ -381,7 +381,7 @@ EOF;
 			$G_PWA->bible_text .= <<< EOF
 `
 <h1 class='title'>{$G_FORPRINT['W_OLD']}</h1>
-<div class="map"><img src="images/Gustave-Dore-Bible-Tour-Hebrew-OT-003-Adam-and-Eve-Are-Driven-out-of-Eden.jpg" alt="Adam and Eve are driven out of Eden"></div>
+<div class="map"><img src="images/Gustave-Dore-Bible-Tour-Hebrew-OT-003-Adam-and-Eve-Are-Driven-out-of-Eden.jpg" alt="Old Testament, Adam and Eve expelled from Eden in Genesis 3:24"></div>
 {$G_FORPRINT['GEN3_24']}
 `,
 
@@ -426,7 +426,7 @@ EOF;
 				$G_PWA->bible_text .= <<< EOF
 `
 <h1 class='title'>{$G_FORPRINT['W_NEW']}</h1>
-<div class="map"><img src="images/Gustave-Dore-Bible-Tour-NT-Gospel-215-The-Crucifixion-of-Jesus-and-Two-Criminals.jpg" alt="The Crucifixion of Jesus and Two Criminals"></div>
+<div class="map"><img src="images/Gustave-Dore-Bible-Tour-NT-Gospel-215-The-Crucifixion-of-Jesus-and-Two-Criminals.jpg" alt="New Testament, Christ crucified in Luke 23:34"></div>
 {$G_FORPRINT['LUK23_34']}
 `,
 
@@ -1166,7 +1166,7 @@ Celebrate Jesus Christ’s victory of grace!<br>
 // END IMAGE
 `
 <h1 class='title'>New Jerusalem</h1>
-<div class="map"><img src="images/Gustave-Dore-Bible-Tour-NT-Gospel-241-The-New-Jerusalem.jpg" alt="New Jerusalem"></div>
+<div class="map"><img src="images/Gustave-Dore-Bible-Tour-NT-Gospel-241-The-New-Jerusalem.jpg" alt="Future Glory and The New Jerusalem in Revelation 21:2-3"></div>
 {$G_FORPRINT['REV21_2_3']}
 `,
 
@@ -1415,7 +1415,7 @@ Questioned verse translations do not contain Aionian Glossary words, but may wro
 `
 <h1 class='title'>History Past</h1>
 <div id='maps'>
-<div class="map timeline"><img src="images/Timeline-History-Aionian-Bible.jpg" alt="History Past"></div>
+<div class="map timeline"><img src="images/Timeline-History-Aionian-Bible.jpg" alt="History past timeline from Creation to Christ’s first advent to Christ’s second advent"></div>
 <p class='left'>Derived from <a href='https://www.aionianbible.org/Ussher' target='_blank' title='Download PDF'>The Annals of the World by James Ussher</a> and <a href='https://www.aionianbible.org/Wikipedia-Timeline-of-Christian-Missions' target='_blank' title='Visit Wikipedia'>Timeline of Christian missions, Wikipedia</a>. <a href='https://www.aionianbible.org/Timeline' target='_blank' title='Download printable chart'>Printable version</a></p>
 </div>
 `,
@@ -1429,7 +1429,7 @@ Questioned verse translations do not contain Aionian Glossary words, but may wro
 `
 <h1 class='title'>History Future</h1>
 <div id='maps'>
-<div class="map timeline"><img src="images/Timeline-Eschatology-Aionian-Bible.jpg" alt="History Future"></div>
+<div class="map timeline"><img src="images/Timeline-Eschatology-Aionian-Bible.jpg" alt="History future chart intersecting the locations of God the Father, God the Son, God the Spirit, believing mankind, unbelieving mankind, righteous angels, and fallen angels from eternity past to eternity future"></div>
 <p class='left'>The chart indicates the whereabouts of God, mankind, and angels throughout the ages of history.  Note that the punishment of deceased unbelieving mankind in Hadēs is temporal as promised when Jesus said <i>“the gates of Hadēs will not prevail”</i>, Paul wrote <i>“Hadēs where is your victory?”</i>, and John wrote <i>“Hadēs gives up.”</i>  Also note that certain fallen angels are already held in a separate prison, Tartarus, awaiting final judgment and sentencing to the Lake of Fire which is <i>“prepared for the Devil and his angels,”</i> according to Matthew 25:41.  Satan’s rebellion will be crushed and Christ will be victorious in the salvation of all his people.  You too can know your name is already written in Heaven through faith in Jesus Christ! <a href='https://www.aionianbible.org/Future' target='_blank' title='Download printable chart'>Printable version</a></p>
 </div>
 `,
@@ -1463,7 +1463,7 @@ Questioned verse translations do not contain Aionian Glossary words, but may wro
 `
 <h1 class='title'>Abraham's Journey</h1>
 <div id='maps'>
-<div class="map"><img src="images/MAP-Abrahams-Journey.jpg" alt="Abraham's Journey"></div>
+<div class="map"><img src="images/MAP-Abrahams-Journey.jpg" alt="Abraham’s journeys to the Promised Land as mentioned in Hebrews 11:8"></div>
 <div class='caption'>{$G_FORPRINT['HEB11_8']}</div>
 </div>
 `,
@@ -1477,7 +1477,7 @@ Questioned verse translations do not contain Aionian Glossary words, but may wro
 `
 <h1 class='title'>Israel's Exodus</h1>
 <div id='maps'>
-<div class="map"><img src="images/MAP-Israels-Exodus.jpg" alt="Israel's Exodus"></div>
+<div class="map"><img src="images/MAP-Israels-Exodus.jpg" alt="Israel’s Exodus from Egypt to the Promised Land as mentioned in Exodus 13:17"></div>
 <div class='caption'>{$G_FORPRINT['EXO13_17']}</div>
 </div>
 `,
@@ -1491,7 +1491,7 @@ Questioned verse translations do not contain Aionian Glossary words, but may wro
 `
 <h1 class='title'>Jesus' Journeys</h1>
 <div id='maps'>
-<div class="map portrait"><img src="images/MAP-Jesus-Journeys.jpg" alt="Jesus' Journeys"></div>
+<div class="map portrait"><img src="images/MAP-Jesus-Journeys.jpg" alt="Jesus’ journeys throughout Judea as described in the New Testament and Mark 10:45"></div>
 <div class='caption'>{$G_FORPRINT['MAR10_45']}</div>
 </div>
 `,
@@ -1505,7 +1505,7 @@ Questioned verse translations do not contain Aionian Glossary words, but may wro
 `
 <h1 class='title'>Paul's Missionary Journeys</h1>
 <div id='maps'>
-<div class="map"><img src="images/MAP-Pauls-Missionary-Journeys.jpg" alt="Paul's Missionary Journeys"></div>
+<div class="map"><img src="images/MAP-Pauls-Missionary-Journeys.jpg" alt="Paul’s missionary journeys throughout the Mediterranean as described in Acts and Romans 1:1"></div>
 <div class='caption'>{$G_FORPRINT['ROM1_1']}</div>
 </div>
 `,
@@ -1519,7 +1519,7 @@ Questioned verse translations do not contain Aionian Glossary words, but may wro
 `
 <h1 class='title'>Great Commission</h1>
 <div id='maps'>
-<div class="map"><img src="images/MAP-World-Nations.jpg" alt="Great Commission"></div>
+<div class="map"><img src="images/MAP-World-Nations.jpg" alt="Great Commission world map and command from Matthew 28:19"></div>
 <div class='caption'>{$G_FORPRINT['MAT28_19']}</div>
 </div>
 `

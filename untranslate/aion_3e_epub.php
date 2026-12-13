@@ -478,20 +478,20 @@ EOF;
 	AION_EPUBY_FRONT_3_PREFACE_XHTML($FOLDEPUB);									// CREATE front-3-preface.xhtml
 	AION_EPUBY_FRONT_4_AIONIAN_XHTML($FOLDEPUB);									// CREATE front-4-aionian.xhtml
 	AION_EPUBY_FRONT_INDEX_XHTML($FOLDEPUB, $index_old, $index_new);				// CREATE index.xhtml
-	if (!empty($index_old)) { AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/middle-gen.xhtml",			$G_FORPRINT['W_OLD'],	"images/DORE-OLD.jpg",		$G_FORPRINT["GEN3_24"] ); }
-	if (!empty($index_new)) { AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/middle-mat.xhtml",			$G_FORPRINT['W_NEW'],	"images/DORE-NEW.jpg",		$G_FORPRINT["LUK23_34"] ); }
-	if (!empty($index_new)) { AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/middle-rev.xhtml",			"New Jerusalem",		"images/DORE-REV.jpg",		$G_FORPRINT["REV21_2_3"] ); }
+	if (!empty($index_old)) { AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/middle-gen.xhtml",			$G_FORPRINT['W_OLD'],	"Old Testament, Adam and Eve expelled from Eden in Genesis 3:24",	"images/DORE-OLD.jpg",		$G_FORPRINT["GEN3_24"] ); }
+	if (!empty($index_new)) { AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/middle-mat.xhtml",			$G_FORPRINT['W_NEW'],	"New Testament, Christ crucified in Luke 23:34",	"images/DORE-NEW.jpg",		$G_FORPRINT["LUK23_34"] ); }
+	if (!empty($index_new)) { AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/middle-rev.xhtml",			"New Jerusalem",		"Future Glory and The New Jerusalem in Revelation 21:2-3",	"images/DORE-REV.jpg",		$G_FORPRINT["REV21_2_3"] ); }
 	AION_EPUBY_REAR_1_READERS_GUIDE_XHTML($FOLDEPUB);								// CREATE rear-1-readers-guide.xhtml
 	AION_EPUBY_REAR_1b_PROJECT_HISTORY_XHTML($FOLDEPUB);							// CREATE rear-1b-project-history.xhtml
 	AION_EPUBY_REAR_2_GLOSSARY_XHTML($FOLDEPUB, $h7585, $g12, $g86, $g126, $g165, $g1653, $g166, $g1067, $g3041, $g5020, $questioned); // CREATE rear-2-glossary.xhtml
 	AION_EPUBY_REAR_3_HISTORY_PAST_XHTML($FOLDEPUB);								// CREATE rear-3-history-past.xhtml
 	AION_EPUBY_REAR_4_HISTORY_FUTURE_XHTML($FOLDEPUB);								// CREATE rear-4-history-future.xhtml
 	AION_EPUBY_REAR_5_HISTORY_DESTINY_XHTML($FOLDEPUB);								// CREATE rear-5-history-destiny.xhtml
-	AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/rear-6-map-abraham.xhtml",	"Abraham's Journeys",			"images/MAP-ABRAHAM.jpg",	$G_FORPRINT["HEB11_8"],		TRUE);
-	AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/rear-7-map-exodus.xhtml",	"Israel's Exodus",				"images/MAP-EXODUS.jpg",	$G_FORPRINT["EXO13_17"],	TRUE);
-	AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/rear-8-map-jesus.xhtml",	"Jesus' Journeys",				"images/MAP-JESUS.jpg",		$G_FORPRINT["MAR10_45"],	TRUE, "better");
-	AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/rear-9-map-paul.xhtml",		"Paul's Missionary Journeys",	"images/MAP-PAUL.jpg",		$G_FORPRINT["ROM1_1"],		TRUE);
-	AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/rear-10-map-world.xhtml",	"Great Commission",				"images/MAP-WORLD.jpg",		$G_FORPRINT["MAT28_19"],	TRUE);
+	AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/rear-6-map-abraham.xhtml",	"Abraham's Journeys",			"Abraham’s journeys to the Promised Land as mentioned in Hebrews 11:8",	"images/MAP-ABRAHAM.jpg",	$G_FORPRINT["HEB11_8"],		TRUE);
+	AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/rear-7-map-exodus.xhtml",	"Israel's Exodus",				"Israel’s Exodus from Egypt to the Promised Land as mentioned in Exodus 13:17",	"images/MAP-EXODUS.jpg",	$G_FORPRINT["EXO13_17"],	TRUE);
+	AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/rear-8-map-jesus.xhtml",	"Jesus' Journeys",				"Jesus’ journeys throughout Judea as described in the New Testament and Mark 10:45",	"images/MAP-JESUS.jpg",		$G_FORPRINT["MAR10_45"],	TRUE, "better");
+	AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/rear-9-map-paul.xhtml",		"Paul's Missionary Journeys",	"Paul’s missionary journeys throughout the Mediterranean as described in Acts and Romans 1:1",	"images/MAP-PAUL.jpg",		$G_FORPRINT["ROM1_1"],		TRUE);
+	AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/rear-10-map-world.xhtml",	"Great Commission world map and command from Matthew 28:19",				"",	"images/MAP-WORLD.jpg",		$G_FORPRINT["MAT28_19"],	TRUE);
 	
 	// ZIP
 	$FILE = $args['destiny_zip']."/$bible---Aionian-Edition.epub";
@@ -1496,7 +1496,7 @@ $G_COMMENT
 </head>
 <body><div role='main'>
 <h1 class='title'>History Past</h1>
-<div class='cover'><img src="images/HISTORY-PAST.jpg" alt="History Past" /></div>
+<div class='cover'><img src="images/HISTORY-PAST.jpg" alt="History past timeline from Creation to Christ’s first advent to Christ’s second advent" /></div>
 
 <p>Derived from <a href='https://www.aionianbible.org/Ussher' target='_blank' title='Download PDF'>The Annals of the World by James Ussher</a> and <a href='https://www.aionianbible.org/Wikipedia-Timeline-of-Christian-Missions' target='_blank' title='Visit Wikipedia'>Timeline of Christian missions, Wikipedia</a>.</p>
 
@@ -1527,7 +1527,7 @@ $G_COMMENT
 <body><div role='main'>
 <h1 class='title'>History Future</h1>
 
-<div class='cover'><img src="images/HISTORY-FUTURE.jpg" alt="History Future" /></div>
+<div class='cover'><img src="images/HISTORY-FUTURE.jpg" alt="History future chart intersecting the locations of God the Father, God the Son, God the Spirit, believing mankind, unbelieving mankind, righteous angels, and fallen angels from eternity past to eternity future" /></div>
 
 <p>The chart indicates the whereabouts of God, mankind, and angels throughout the ages of history.  Note that the punishment of deceased unbelieving mankind in Hadēs is temporal as promised when Jesus said <i>“the gates of Hadēs will not prevail”</i>, Paul wrote <i>“Hadēs where is your victory?”</i>, and John wrote <i>“Hadēs gives up.”</i>  Also note that certain fallen angels are already held in a separate prison, Tartarus, awaiting final judgment and sentencing to the Lake of Fire which is <i>“prepared for the Devil and his angels,”</i> according to Matthew 25:41.  Satan’s rebellion will be crushed and Christ will be victorious in the salvation of all his people.  You too can know your name is already written in Heaven through faith in Jesus Christ!</p>
 
@@ -1614,7 +1614,7 @@ return;
 
 
 // CREATE image verse page
-function AION_EPUBY_IMAGE_VERSE_XHTML($file, $title, $image, $verse, $map=FALSE, $css=NULL) {
+function AION_EPUBY_IMAGE_VERSE_XHTML($file, $title, $alt, $image, $verse, $map=FALSE, $css=NULL) {
 global $G_BOOKS, $G_NUMBERS, $G_VERSIONS, $G_FORPRINT, $G_UUID, $G_TITLE, $G_MODIFIED, $G_RTL, $G_COMMENT;
 $title = $title?:$G_TITLE;
 $htitle = "\n<h1 class='title'>$title</h1>";
@@ -1632,7 +1632,7 @@ $G_COMMENT
 </head>
 <body><div role='main'>
 $htitle
-<div class='map $css'><img src="$image" alt="$title" /></div>
+<div class='map $css'><img src="$image" alt="$alt" /></div>
 $verse
 
 <p><a href='index.xhtml' title='Table of Contents'>TOC</a>$map</p>

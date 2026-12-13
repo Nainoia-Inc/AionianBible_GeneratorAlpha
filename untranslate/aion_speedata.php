@@ -2154,8 +2154,8 @@ $fonts
 			<Text fontfamily="FF-Bibl" textformat="bible">
 				<Paragraph $langspeed $bidi_bible>
 					<Switch>
-						<Case test="$rtlinit"><Initial fontfamily="FF-Init" padding-left="5pt" role="H2" actualtext="Chapter {@CHAP}"><Value select="@CHAP"/></Initial></Case>
-						<Otherwise><Initial fontfamily="FF-Init" padding-right="5pt" role="H2" actualtext="Chapter {@CHAP}"><Value select="@CHAP"/></Initial></Otherwise>
+						<Case test="$rtlinit"><Initial fontfamily="FF-Init" padding-left="5pt" role="H2" language="en-US" actualtext="Chapter {@CHAP}"><Value select="@CHAP"/></Initial></Case>
+						<Otherwise><Initial fontfamily="FF-Init" padding-right="5pt" role="H2" language="en-US" actualtext="Chapter {@CHAP}"><Value select="@CHAP"/></Initial></Otherwise>
 					</Switch>
 					<ForAll select="*">
 						<Switch>
