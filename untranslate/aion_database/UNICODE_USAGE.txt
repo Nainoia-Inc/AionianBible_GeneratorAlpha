@@ -74437,13 +74437,13 @@ Holy-Bible---Romani-Vlax---Servi-Bible	1168	Ґ	490	Cyrillic 	3	GEN	024	003	та�
 Holy-Bible---Romani-Vlax---Servi-Bible	1031	Ї	407	Cyrillic 	2	RUT	001	021	Кала мэ уджявас, мандэ сля вса, нэ РАЙ рисарда ман павпалэ нисоґа. Пэ со тумэ акхарэн ман Нооми? РАЇ сундисарда ман, Всазорако бичялда манди бибахталимо.
 Holy-Bible---Romani-Vlax---Servi-Bible	8211	–	2013	General Punctuation 	1	RUT	003	013	Ачпэ пы рят катэ. Дэнзор, кала вов скамэла тэ вытинэ тут, када мишто – мэк кади и тэ авэл. Нэ сар на закамэла, чячимаґа, сар кода, со джюдо РАЙ, када тирава мэ. Сов катэ ды дэнзор.
 Holy-Bible---Romanian---Bayash-Luke	78	N	4e	Basic Latin 	123	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
-Holy-Bible---Romanian---Bayash-Luke	106	j	6a	Basic Latin 	3810	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
-Holy-Bible---Romanian---Bayash-Luke	97	a	61	Basic Latin 	8902	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
-Holy-Bible---Romanian---Bayash-Luke	32	 	20	Basic Latin 	21763	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
+Holy-Bible---Romanian---Bayash-Luke	106	j	6a	Basic Latin 	3811	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
+Holy-Bible---Romanian---Bayash-Luke	97	a	61	Basic Latin 	8897	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
+Holy-Bible---Romanian---Bayash-Luke	32	 	20	Basic Latin 	21767	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	122	z	7a	Basic Latin 	1242	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
-Holy-Bible---Romanian---Bayash-Luke	259	ă	103	Latin Extended-A 	8352	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
-Holy-Bible---Romanian---Bayash-Luke	115	s	73	Basic Latin 	4467	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
-Holy-Bible---Romanian---Bayash-Luke	101	e	65	Basic Latin 	4136	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
+Holy-Bible---Romanian---Bayash-Luke	259	ă	103	Latin Extended-A 	8346	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
+Holy-Bible---Romanian---Bayash-Luke	115	s	73	Basic Latin 	4468	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
+Holy-Bible---Romanian---Bayash-Luke	101	e	65	Basic Latin 	4139	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	107	k	6b	Basic Latin 	3132	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	114	r	72	Basic Latin 	4380	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	108	l	6c	Basic Latin 	4142	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
@@ -74455,7 +74455,7 @@ Holy-Bible---Romanian---Bayash-Luke	112	p	70	Basic Latin 	2410	LUK	001	002	Nja z
 Holy-Bible---Romanian---Bayash-Luke	111	o	6f	Basic Latin 	3895	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	269	č	10d	Latin Extended-A 	1051	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	353	š	161	Latin Extended-A 	2281	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
-Holy-Bible---Romanian---Bayash-Luke	117	u	75	Basic Latin 	6040	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
+Holy-Bible---Romanian---Bayash-Luke	117	u	75	Basic Latin 	6047	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	98	b	62	Basic Latin 	657	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	105	i	69	Basic Latin 	4755	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
 Holy-Bible---Romanian---Bayash-Luke	68	D	44	Basic Latin 	542	LUK	001	002	Nja zăs eja kare lja văzăt dăn početk š kare a urbit orba alu Dimizov.
@@ -74466,8 +74466,8 @@ Holy-Bible---Romanian---Bayash-Luke	99	c	63	Basic Latin 	844	LUK	001	003	Š jo b
 Holy-Bible---Romanian---Bayash-Luke	103	g	67	Basic Latin 	701	LUK	001	003	Š jo bine am ănvăcat tot dăn početk š am găndit kă ar fi maj bine aja će sa dugudit să skriv zarăndu kum sa dugudit.
 Holy-Bible---Romanian---Bayash-Luke	102	f	66	Basic Latin 	756	LUK	001	003	Š jo bine am ănvăcat tot dăn početk š am găndit kă ar fi maj bine aja će sa dugudit să skriv zarăndu kum sa dugudit.
 Holy-Bible---Romanian---Bayash-Luke	263	ć	107	Latin Extended-A 	100	LUK	001	003	Š jo bine am ănvăcat tot dăn početk š am găndit kă ar fi maj bine aja će sa dugudit să skriv zarăndu kum sa dugudit.
-Holy-Bible---Romanian---Bayash-Luke	65	A	41	Basic Latin 	346	LUK	001	004	Ašaka să tă uvirešt ăn istiniti ănvăc kare aj primit.
-Holy-Bible---Romanian---Bayash-Luke	258	Ă	102	Latin Extended-A 	65	LUK	001	005	Ăn vrjame kănd ij car Herod a vladit păn Judeje, a fost unu popă kare sa timat Zaharija. Jel a pripadit ăn Abijin rănd. Mujara luj a fost dăn familije alu Aron š sa timat Elizabeta.
+Holy-Bible---Romanian---Bayash-Luke	65	A	41	Basic Latin 	348	LUK	001	004	Ašaka să tă uvirešt ăn istiniti ănvăc kare aj primit.
+Holy-Bible---Romanian---Bayash-Luke	258	Ă	102	Latin Extended-A 	64	LUK	001	005	Ăn vrjame kănd ij car Herod a vladit păn Judeje, a fost unu popă kare sa timat Zaharija. Jel a pripadit ăn Abijin rănd. Mujara luj a fost dăn familije alu Aron š sa timat Elizabeta.
 Holy-Bible---Romanian---Bayash-Luke	72	H	48	Basic Latin 	48	LUK	001	005	Ăn vrjame kănd ij car Herod a vladit păn Judeje, a fost unu popă kare sa timat Zaharija. Jel a pripadit ăn Abijin rănd. Mujara luj a fost dăn familije alu Aron š sa timat Elizabeta.
 Holy-Bible---Romanian---Bayash-Luke	74	J	4a	Basic Latin 	227	LUK	001	005	Ăn vrjame kănd ij car Herod a vladit păn Judeje, a fost unu popă kare sa timat Zaharija. Jel a pripadit ăn Abijin rănd. Mujara luj a fost dăn familije alu Aron š sa timat Elizabeta.
 Holy-Bible---Romanian---Bayash-Luke	44	,	2c	Basic Latin 	1259	LUK	001	005	Ăn vrjame kănd ij car Herod a vladit păn Judeje, a fost unu popă kare sa timat Zaharija. Jel a pripadit ăn Abijin rănd. Mujara luj a fost dăn familije alu Aron š sa timat Elizabeta.
@@ -74482,8 +74482,8 @@ Holy-Bible---Romanian---Bayash-Luke	273	đ	111	Latin Extended-A 	263	LUK	001	011
 Holy-Bible---Romanian---Bayash-Luke	58	:	3a	Basic Latin 	502	LUK	001	013	Da anđeo ja zăs: Nu săc fije frikă, Zaharija, k Dimizovu a uzăt rugăčămintja taje! Mujara atja Elizabeta u vja kupil š li tima Ivan.
 Holy-Bible---Romanian---Bayash-Luke	33	!	21	Basic Latin 	177	LUK	001	013	Da anđeo ja zăs: Nu săc fije frikă, Zaharija, k Dimizovu a uzăt rugăčămintja taje! Mujara atja Elizabeta u vja kupil š li tima Ivan.
 Holy-Bible---Romanian---Bayash-Luke	73	I	49	Basic Latin 	389	LUK	001	013	Da anđeo ja zăs: Nu săc fije frikă, Zaharija, k Dimizovu a uzăt rugăčămintja taje! Mujara atja Elizabeta u vja kupil š li tima Ivan.
-Holy-Bible---Romanian---Bayash-Luke	83	S	53	Basic Latin 	122	LUK	001	015	Jel u fi mare ăn ojki alu Domnuluj. Jel nu ubja ničesvjaldă vin ni tare bătură, da dă kum sa vut u fi plin dă Svănt Duh.
-Holy-Bible---Romanian---Bayash-Luke	80	P	50	Basic Latin 	139	LUK	001	016	P mult Izraelcur un torče la Domnu, alu Dimizovu lor.
+Holy-Bible---Romanian---Bayash-Luke	83	S	53	Basic Latin 	121	LUK	001	015	Jel u fi mare ăn ojki alu Domnuluj. Jel nu ubja ničesvjaldă vin ni tare bătură, da dă kum sa vut u fi plin dă Svănt Duh.
+Holy-Bible---Romanian---Bayash-Luke	80	P	50	Basic Latin 	140	LUK	001	016	P mult Izraelcur un torče la Domnu, alu Dimizovu lor.
 Holy-Bible---Romanian---Bayash-Luke	8220	“	201c	General Punctuation 	350	LUK	001	018	P aja Zaharija a zăs alu anđeo: “Kum ištija kăj aja istina? Jo mesk bătărn, da š mujara mja ij bătărnă.”
 Holy-Bible---Romanian---Bayash-Luke	63	?	3f	Basic Latin 	155	LUK	001	018	P aja Zaharija a zăs alu anđeo: “Kum ištija kăj aja istina? Jo mesk bătărn, da š mujara mja ij bătărnă.”
 Holy-Bible---Romanian---Bayash-Luke	8221	”	201d	General Punctuation 	332	LUK	001	018	P aja Zaharija a zăs alu anđeo: “Kum ištija kăj aja istina? Jo mesk bătărn, da š mujara mja ij bătărnă.”

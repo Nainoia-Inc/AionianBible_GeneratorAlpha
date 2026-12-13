@@ -491,7 +491,7 @@ EOF;
 	AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/rear-7-map-exodus.xhtml",	"Israel's Exodus",				"Israel’s Exodus from Egypt to the Promised Land as mentioned in Exodus 13:17",	"images/MAP-EXODUS.jpg",	$G_FORPRINT["EXO13_17"],	TRUE);
 	AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/rear-8-map-jesus.xhtml",	"Jesus' Journeys",				"Jesus’ journeys throughout Judea as described in the New Testament and Mark 10:45",	"images/MAP-JESUS.jpg",		$G_FORPRINT["MAR10_45"],	TRUE, "better");
 	AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/rear-9-map-paul.xhtml",		"Paul's Missionary Journeys",	"Paul’s missionary journeys throughout the Mediterranean as described in Acts and Romans 1:1",	"images/MAP-PAUL.jpg",		$G_FORPRINT["ROM1_1"],		TRUE);
-	AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/rear-10-map-world.xhtml",	"Great Commission world map and command from Matthew 28:19",				"",	"images/MAP-WORLD.jpg",		$G_FORPRINT["MAT28_19"],	TRUE);
+	AION_EPUBY_IMAGE_VERSE_XHTML("$FOLDEPUB/rear-10-map-world.xhtml",	"Great Commission",				"Great Commission world map and command from Matthew 28:19",	"images/MAP-WORLD.jpg",		$G_FORPRINT["MAT28_19"],	TRUE);
 	
 	// ZIP
 	$FILE = $args['destiny_zip']."/$bible---Aionian-Edition.epub";
