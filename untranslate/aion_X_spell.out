@@ -1,5 +1,5 @@
 *** AION: INCLUDE aion_common
-4355 ../spellcheck/Holy-Bible---Abureni---Abureni-Bible.WORDS
+4348 ../spellcheck/Holy-Bible---Abureni---Abureni-Bible.WORDS
 28233 ../spellcheck/Holy-Bible---Ahirani---Ahirani-Bible.WORDS
 3773 ../spellcheck/Holy-Bible---Ajiya---Ajiya-Bible.WORDS
 22437 ../spellcheck/Holy-Bible---Alaba-Kabeena---Alaba-Kabeena-Bible.WORDS
@@ -17,7 +17,7 @@
 7235 ../spellcheck/Holy-Bible---Armenian---Armenian-Bible-Western.hy
 18187 ../spellcheck/Holy-Bible---Aruamu---Aruamu-Bible.WORDS
 5377 ../spellcheck/Holy-Bible---Arumanisht---Aromanian-Bible.WORDS
-35065 ../spellcheck/Holy-Bible---Assamese---Assamese-Bible.WORDS
+34993 ../spellcheck/Holy-Bible---Assamese---Assamese-Bible.WORDS
 3844 ../spellcheck/Holy-Bible---Ayta-Ambala---Ayta-Ambala-Bible.WORDS
 51804 ../spellcheck/Holy-Bible---Azerbaijani---Azerbaijani-Bible.WORDS
 40210 ../spellcheck/Holy-Bible---Azerbaijani---Azerbaijani-Bible.az
@@ -26,12 +26,12 @@
 17646 ../spellcheck/Holy-Bible---Bangwinji---Bangwinji-Bible.WORDS
 2712 ../spellcheck/Holy-Bible---Bareli-Palya---Palya-Bareli-Bible.WORDS
 2289 ../spellcheck/Holy-Bible---Basa-Gurmana---Basa-Gurmana-Bible.WORDS
-17839 ../spellcheck/Holy-Bible---Basque---Basque-NT.WORDS
+17836 ../spellcheck/Holy-Bible---Basque---Basque-NT.WORDS
 12466 ../spellcheck/Holy-Bible---Beami---Bedamuni-Bible.WORDS
 3763 ../spellcheck/Holy-Bible---Beaver---Beaver-Mark.WORDS
 10066 ../spellcheck/Holy-Bible---Bekwel---Bekwel-Bible.WORDS
-26444 ../spellcheck/Holy-Bible---Bengali---Bengali-Bible.WORDS
-17760 ../spellcheck/Holy-Bible---Bengali---Bengali-Bible.bn
+26442 ../spellcheck/Holy-Bible---Bengali---Bengali-Bible.WORDS
+17758 ../spellcheck/Holy-Bible---Bengali---Bengali-Bible.bn
 28152 ../spellcheck/Holy-Bible---Bengali---Contemporary.WORDS
 19005 ../spellcheck/Holy-Bible---Bengali---Contemporary.bn
 11603 ../spellcheck/Holy-Bible---Bhadrawahi---Bhadrawahi-Bible.WORDS
@@ -59,13 +59,13 @@
 14324 ../spellcheck/Holy-Bible---Chhattisgarhi---Chhattisgarhi-Bible.WORDS
 52553 ../spellcheck/Holy-Bible---Chichewa---Chichewa-Bible.WORDS
 47536 ../spellcheck/Holy-Bible---Chichewa---Chichewa-Bible.ny
-9719 ../spellcheck/Holy-Bible---Chin-Daai---Daai-Chin-Bible.WORDS
+9714 ../spellcheck/Holy-Bible---Chin-Daai---Daai-Chin-Bible.WORDS
 10808 ../spellcheck/Holy-Bible---Chin-Eastern-Khumi---Asang-Khongca-Bible.WORDS
-11994 ../spellcheck/Holy-Bible---Chin-Matu---Matupi-Chin-2019.WORDS
-12102 ../spellcheck/Holy-Bible---Chin-Matu---Matupi-Chin-Bible.WORDS
+11924 ../spellcheck/Holy-Bible---Chin-Matu---Matupi-Chin-2019.WORDS
+11991 ../spellcheck/Holy-Bible---Chin-Matu---Matupi-Chin-Bible.WORDS
 7237 ../spellcheck/Holy-Bible---Chin-Matu---Tuivang-Matu-Chin-Bible.WORDS
-5422 ../spellcheck/Holy-Bible---Chin-Siyin---Siyin-Chin-Bible.WORDS
-52618 ../spellcheck/Holy-Bible---Chin-Thado---Chongthu-Bible.WORDS
+5492 ../spellcheck/Holy-Bible---Chin-Siyin---Siyin-Chin-Bible.WORDS
+43291 ../spellcheck/Holy-Bible---Chin-Thado---Chongthu-Bible.WORDS
 13242 ../spellcheck/Holy-Bible---Chin-Thaiphum---Thai-Phum-Bible.WORDS
 19151 ../spellcheck/Holy-Bible---Chiyawo---Yao.WORDS
 8521 ../spellcheck/Holy-Bible---Cishingini---Cishingini-Bible.WORDS
@@ -78,8 +78,8 @@
 18006 ../spellcheck/Holy-Bible---Croatian---Croatian-Open-Bible.WORDS
 2642 ../spellcheck/Holy-Bible---Croatian---Croatian-Open-Bible.hr
 3909 ../spellcheck/Holy-Bible---Cung---Chung-Bible.WORDS
-44464 ../spellcheck/Holy-Bible---Czech---Czech-Bible-Kralicka.WORDS
-12559 ../spellcheck/Holy-Bible---Czech---Czech-Bible-Kralicka.cs
+44468 ../spellcheck/Holy-Bible---Czech---Czech-Bible-Kralicka.WORDS
+12561 ../spellcheck/Holy-Bible---Czech---Czech-Bible-Kralicka.cs
 44752 ../spellcheck/Holy-Bible---Czech---Kralicka.WORDS
 12687 ../spellcheck/Holy-Bible---Czech---Kralicka.cs
 21709 ../spellcheck/Holy-Bible---Czech---Living-Bible.WORDS
@@ -95,25 +95,31 @@
 23096 ../spellcheck/Holy-Bible---Dhanki---Dhanki-Devanagari-Bible.WORDS
 33304 ../spellcheck/Holy-Bible---Dholuo---Dholuo-Bible.WORDS
 31456 ../spellcheck/Holy-Bible---Dombe---Dombe-Bible.WORDS
-11896 ../spellcheck/Holy-Bible---Dongxiang---Donxian-Bible.WORDS
+11765 ../spellcheck/Holy-Bible---Dongxiang---Donxian-Bible.WORDS
 24437 ../spellcheck/Holy-Bible---Dutch---Canisiusvertaling.WORDS
 5551 ../spellcheck/Holy-Bible---Dutch---Canisiusvertaling.nl
+18695 ../spellcheck/Holy-Bible---Dutch---Contemporary-Statenvertaling.WORDS
+5738 ../spellcheck/Holy-Bible---Dutch---Contemporary-Statenvertaling.nl
+25092 ../spellcheck/Holy-Bible---Dutch---Leuvense-Bible.WORDS
+21747 ../spellcheck/Holy-Bible---Dutch---Leuvense-Bible.nl
 20056 ../spellcheck/Holy-Bible---Dutch---Schrift.WORDS
 7220 ../spellcheck/Holy-Bible---Dutch---Schrift.nl
-20065 ../spellcheck/Holy-Bible---Dutch---Statenvertaling.WORDS
-7224 ../spellcheck/Holy-Bible---Dutch---Statenvertaling.nl
-7719 ../spellcheck/Holy-Bible---Duya---Duya-Bible.WORDS
+18035 ../spellcheck/Holy-Bible---Dutch---Simple-Statenvertaling.WORDS
+4326 ../spellcheck/Holy-Bible---Dutch---Simple-Statenvertaling.nl
+20102 ../spellcheck/Holy-Bible---Dutch---Statenvertaling.WORDS
+7232 ../spellcheck/Holy-Bible---Dutch---Statenvertaling.nl
+7720 ../spellcheck/Holy-Bible---Duya---Duya-Bible.WORDS
 10783 ../spellcheck/Holy-Bible---Ekajuk---Ekajuk-Bible.WORDS
 13687 ../spellcheck/Holy-Bible---English---A-Conservative-Version.WORDS
 3154 ../spellcheck/Holy-Bible---English---A-Conservative-Version.en
 13463 ../spellcheck/Holy-Bible---English---Aionian-Bible.WORDS
-2903 ../spellcheck/Holy-Bible---English---Aionian-Bible.en
+2905 ../spellcheck/Holy-Bible---English---Aionian-Bible.en
 13473 ../spellcheck/Holy-Bible---English---American-Standard-Version-1901.WORDS
 4302 ../spellcheck/Holy-Bible---English---American-Standard-Version-1901.en
 6511 ../spellcheck/Holy-Bible---English---Anderson-Bible.WORDS
 471 ../spellcheck/Holy-Bible---English---Anderson-Bible.en
-15394 ../spellcheck/Holy-Bible---English---Berean-Standard.WORDS
-2979 ../spellcheck/Holy-Bible---English---Berean-Standard.en
+15395 ../spellcheck/Holy-Bible---English---Berean-Standard.WORDS
+2980 ../spellcheck/Holy-Bible---English---Berean-Standard.en
 6748 ../spellcheck/Holy-Bible---English---Bible-in-Basic-English.WORDS
 2916 ../spellcheck/Holy-Bible---English---Bible-in-Basic-English.en
 13019 ../spellcheck/Holy-Bible---English---Brenton-English-Septuagint.WORDS
@@ -132,8 +138,8 @@
 2969 ../spellcheck/Holy-Bible---English---Free-Bible-Version.en
 15822 ../spellcheck/Holy-Bible---English---Geneva-Bible.WORDS
 9826 ../spellcheck/Holy-Bible---English---Geneva-Bible.en
-6699 ../spellcheck/Holy-Bible---English---Godbey-Bible.WORDS
-649 ../spellcheck/Holy-Bible---English---Godbey-Bible.en
+6698 ../spellcheck/Holy-Bible---English---Godbey-Bible.WORDS
+648 ../spellcheck/Holy-Bible---English---Godbey-Bible.en
 1796 ../spellcheck/Holy-Bible---English---Gods-Living-Word.WORDS
 47 ../spellcheck/Holy-Bible---English---Gods-Living-Word.en
 8129 ../spellcheck/Holy-Bible---English---Haweis-Bible.WORDS
@@ -148,8 +154,8 @@
 4703 ../spellcheck/Holy-Bible---English---King-James-Version-Cambridge.en
 13735 ../spellcheck/Holy-Bible---English---King-James-Version-Restored-Name.WORDS
 4787 ../spellcheck/Holy-Bible---English---King-James-Version-Restored-Name.en
-13528 ../spellcheck/Holy-Bible---English---King-James-Version-Revised.WORDS
-4636 ../spellcheck/Holy-Bible---English---King-James-Version-Revised.en
+13526 ../spellcheck/Holy-Bible---English---King-James-Version-Revised.WORDS
+4634 ../spellcheck/Holy-Bible---English---King-James-Version-Revised.en
 12790 ../spellcheck/Holy-Bible---English---King-James-Version-Updated.WORDS
 3443 ../spellcheck/Holy-Bible---English---King-James-Version-Updated.en
 12973 ../spellcheck/Holy-Bible---English---Leeser-Tanakh.WORDS
@@ -160,6 +166,8 @@
 534 ../spellcheck/Holy-Bible---English---Living-Oracles-NT.en
 12756 ../spellcheck/Holy-Bible---English---LXX2012-U-S-English.WORDS
 3705 ../spellcheck/Holy-Bible---English---LXX2012-U-S-English.en
+15385 ../spellcheck/Holy-Bible---English---Majority-Standard-Bible.WORDS
+2974 ../spellcheck/Holy-Bible---English---Majority-Standard-Bible.en
 8441 ../spellcheck/Holy-Bible---English---Montgomery-NT.WORDS
 501 ../spellcheck/Holy-Bible---English---Montgomery-NT.en
 13919 ../spellcheck/Holy-Bible---English---New-Heart-Aramaic.WORDS
@@ -178,12 +186,14 @@
 1893 ../spellcheck/Holy-Bible---English---Noyes.en
 9517 ../spellcheck/Holy-Bible---English---One-Unity-Resource-Bible.WORDS
 1440 ../spellcheck/Holy-Bible---English---One-Unity-Resource-Bible.en
-10144 ../spellcheck/Holy-Bible---English---Open-English-Bible-Commonwealth.WORDS
-663 ../spellcheck/Holy-Bible---English---Open-English-Bible-Commonwealth.en
-10150 ../spellcheck/Holy-Bible---English---Open-English-Bible-US.WORDS
-662 ../spellcheck/Holy-Bible---English---Open-English-Bible-US.en
-26512 ../spellcheck/Holy-Bible---English---Orthodox-Jewish-Bible.WORDS
-13244 ../spellcheck/Holy-Bible---English---Orthodox-Jewish-Bible.en
+11349 ../spellcheck/Holy-Bible---English---Open-English-Bible-Commonwealth.WORDS
+1353 ../spellcheck/Holy-Bible---English---Open-English-Bible-Commonwealth.en
+11358 ../spellcheck/Holy-Bible---English---Open-English-Bible-US.WORDS
+1352 ../spellcheck/Holy-Bible---English---Open-English-Bible-US.en
+26510 ../spellcheck/Holy-Bible---English---Orthodox-Jewish-Bible.WORDS
+13242 ../spellcheck/Holy-Bible---English---Orthodox-Jewish-Bible.en
+3455 ../spellcheck/Holy-Bible---English---Plain-English-Version.WORDS
+622 ../spellcheck/Holy-Bible---English---Plain-English-Version.en
 13517 ../spellcheck/Holy-Bible---English---Revised-Version.WORDS
 4410 ../spellcheck/Holy-Bible---English---Revised-Version.en
 16401 ../spellcheck/Holy-Bible---English---Rotherham-Bible.WORDS
@@ -196,8 +206,8 @@
 1352 ../spellcheck/Holy-Bible---English---Syriac-Peshitta-Etheridge.en
 7388 ../spellcheck/Holy-Bible---English---Syriac-Peshitta-Murdock.WORDS
 952 ../spellcheck/Holy-Bible---English---Syriac-Peshitta-Murdock.en
-6872 ../spellcheck/Holy-Bible---English---Text-Critical.WORDS
-373 ../spellcheck/Holy-Bible---English---Text-Critical.en
+6874 ../spellcheck/Holy-Bible---English---Text-Critical.WORDS
+370 ../spellcheck/Holy-Bible---English---Text-Critical.en
 12572 ../spellcheck/Holy-Bible---English---Trans-Trans.WORDS
 2504 ../spellcheck/Holy-Bible---English---Trans-Trans.en
 8080 ../spellcheck/Holy-Bible---English---Twentieth-Century-NT.WORDS
@@ -213,15 +223,15 @@
 8780 ../spellcheck/Holy-Bible---English---Weymouth-NT.WORDS
 449 ../spellcheck/Holy-Bible---English---Weymouth-NT.en
 13495 ../spellcheck/Holy-Bible---English---World-English-Bible.WORDS
-2926 ../spellcheck/Holy-Bible---English---World-English-Bible.en
+2928 ../spellcheck/Holy-Bible---English---World-English-Bible.en
 13490 ../spellcheck/Holy-Bible---English---World-English-Bible-British-Edition.WORDS
-2925 ../spellcheck/Holy-Bible---English---World-English-Bible-British-Edition.en
+2927 ../spellcheck/Holy-Bible---English---World-English-Bible-British-Edition.en
 13492 ../spellcheck/Holy-Bible---English---World-English-Bible-Updated.WORDS
-2925 ../spellcheck/Holy-Bible---English---World-English-Bible-Updated.en
+2927 ../spellcheck/Holy-Bible---English---World-English-Bible-Updated.en
 13491 ../spellcheck/Holy-Bible---English---World-Messianic-Bible.WORDS
-2945 ../spellcheck/Holy-Bible---English---World-Messianic-Bible.en
+2947 ../spellcheck/Holy-Bible---English---World-Messianic-Bible.en
 13489 ../spellcheck/Holy-Bible---English---World-Messianic-Bible-British-Edition.WORDS
-2945 ../spellcheck/Holy-Bible---English---World-Messianic-Bible-British-Edition.en
+2947 ../spellcheck/Holy-Bible---English---World-Messianic-Bible-British-Edition.en
 7263 ../spellcheck/Holy-Bible---English---Worsley-Bible.WORDS
 984 ../spellcheck/Holy-Bible---English---Worsley-Bible.en
 19871 ../spellcheck/Holy-Bible---English---Wycliffe-Bible.WORDS
@@ -245,18 +255,20 @@
 7401 ../spellcheck/Holy-Bible---Finnish---Open-Living-News.fi
 9131 ../spellcheck/Holy-Bible---Flemish---Flemish-De-Jonge-Bible.WORDS
 2102 ../spellcheck/Holy-Bible---Flemish---Flemish-De-Jonge-Bible.nl
-22350 ../spellcheck/Holy-Bible---French---Free-for-the-World.WORDS
-3862 ../spellcheck/Holy-Bible---French---Free-for-the-World.fr
-23734 ../spellcheck/Holy-Bible---French---French-Crampon-Bible.WORDS
-3618 ../spellcheck/Holy-Bible---French---French-Crampon-Bible.fr
-23813 ../spellcheck/Holy-Bible---French---French-Crampon-Bible-New.WORDS
-3674 ../spellcheck/Holy-Bible---French---French-Crampon-Bible-New.fr
+23715 ../spellcheck/Holy-Bible---French---Bonnet-Bovet-Bible.WORDS
+3351 ../spellcheck/Holy-Bible---French---Bonnet-Bovet-Bible.fr
+23223 ../spellcheck/Holy-Bible---French---Free-for-the-World.WORDS
+3482 ../spellcheck/Holy-Bible---French---Free-for-the-World.fr
+23732 ../spellcheck/Holy-Bible---French---French-Crampon-Bible.WORDS
+3615 ../spellcheck/Holy-Bible---French---French-Crampon-Bible.fr
+23814 ../spellcheck/Holy-Bible---French---French-Crampon-Bible-New.WORDS
+3672 ../spellcheck/Holy-Bible---French---French-Crampon-Bible-New.fr
 21140 ../spellcheck/Holy-Bible---French---French-Darby-Bible.WORDS
 3199 ../spellcheck/Holy-Bible---French---French-Darby-Bible.fr
-25820 ../spellcheck/Holy-Bible---French---French-Khan-Bible.WORDS
-3707 ../spellcheck/Holy-Bible---French---French-Khan-Bible.fr
-22084 ../spellcheck/Holy-Bible---French---French-Louis-Segond-1910-Bible.WORDS
-3276 ../spellcheck/Holy-Bible---French---French-Louis-Segond-1910-Bible.fr
+25821 ../spellcheck/Holy-Bible---French---French-Khan-Bible.WORDS
+3709 ../spellcheck/Holy-Bible---French---French-Khan-Bible.fr
+21916 ../spellcheck/Holy-Bible---French---French-Louis-Segond-1910-Bible.WORDS
+3108 ../spellcheck/Holy-Bible---French---French-Louis-Segond-1910-Bible.fr
 21881 ../spellcheck/Holy-Bible---French---French-LXX.WORDS
 3867 ../spellcheck/Holy-Bible---French---French-LXX.fr
 22167 ../spellcheck/Holy-Bible---French---French-LXX-TheoTex.WORDS
@@ -273,8 +285,11 @@
 589 ../spellcheck/Holy-Bible---French---French-Stapfer-Bible.fr
 12241 ../spellcheck/Holy-Bible---French---French-Synodale-Bible.WORDS
 644 ../spellcheck/Holy-Bible---French---French-Synodale-Bible.fr
-23154 ../spellcheck/Holy-Bible---French---Vulgate-Glaire.WORDS
-3619 ../spellcheck/Holy-Bible---French---Vulgate-Glaire.fr
+10762 ../spellcheck/Holy-Bible---French---Geneva-Bible.WORDS
+4320 ../spellcheck/Holy-Bible---French---Geneva-Bible.fr
+23131 ../spellcheck/Holy-Bible---French---Vulgate-Glaire.WORDS
+3603 ../spellcheck/Holy-Bible---French---Vulgate-Glaire.fr
+9838 ../spellcheck/Holy-Bible---Gaanda---Gaanda-Bible.WORDS
 11712 ../spellcheck/Holy-Bible---Gamit---Gamit-Bible.WORDS
 40465 ../spellcheck/Holy-Bible---Gamo---Gamo-Bible.WORDS
 45610 ../spellcheck/Holy-Bible---Gamo---Gamo-Bible-Latin.WORDS
@@ -284,8 +299,8 @@
 3766 ../spellcheck/Holy-Bible---Geji---Geji-Bible.WORDS
 15467 ../spellcheck/Holy-Bible---German---German-Albrecht.WORDS
 3044 ../spellcheck/Holy-Bible---German---German-Albrecht.de
-28337 ../spellcheck/Holy-Bible---German---German-Elberfelder-1871.WORDS
-9447 ../spellcheck/Holy-Bible---German---German-Elberfelder-1871.de
+28315 ../spellcheck/Holy-Bible---German---German-Elberfelder-1871.WORDS
+9425 ../spellcheck/Holy-Bible---German---German-Elberfelder-1871.de
 26274 ../spellcheck/Holy-Bible---German---German-Elberfelder-1905.WORDS
 8685 ../spellcheck/Holy-Bible---German---German-Elberfelder-1905.de
 34479 ../spellcheck/Holy-Bible---German---German-Katholiche-Riessler.WORDS
@@ -304,6 +319,12 @@
 8967 ../spellcheck/Holy-Bible---German---German-Schlachter.de
 24300 ../spellcheck/Holy-Bible---German---German-Tafel-Bible.WORDS
 7708 ../spellcheck/Holy-Bible---German---German-Tafel-Bible.de
+27648 ../spellcheck/Holy-Bible---German---Joseph-Franz-Allioli.WORDS
+11000 ../spellcheck/Holy-Bible---German---Joseph-Franz-Allioli.de
+16198 ../spellcheck/Holy-Bible---German---Open-Bible.WORDS
+3061 ../spellcheck/Holy-Bible---German---Open-Bible.de
+28720 ../spellcheck/Holy-Bible---German---Zurich-Bible.WORDS
+9016 ../spellcheck/Holy-Bible---German---Zurich-Bible.de
 7037 ../spellcheck/Holy-Bible---Ghanongga---Kubokota-Adapt-Bible.WORDS
 58529 ../spellcheck/Holy-Bible---Gikuyu---Kikuyu.WORDS
 11702 ../spellcheck/Holy-Bible---Glavda---Glavda-Bible.WORDS
@@ -330,11 +351,13 @@
 1061 ../spellcheck/Holy-Bible---Greek---Greek-Nestle.grc
 17223 ../spellcheck/Holy-Bible---Greek---Greek-Pickering-Family-35.WORDS
 17187 ../spellcheck/Holy-Bible---Greek---Greek-Pickering-Family-35.grc
-22010 ../spellcheck/Holy-Bible---Greek---Greek-SBL.WORDS
-4320 ../spellcheck/Holy-Bible---Greek---Greek-SBL.grc
+19404 ../spellcheck/Holy-Bible---Greek---Greek-SBL.WORDS
+913 ../spellcheck/Holy-Bible---Greek---Greek-SBL.grc
 17277 ../spellcheck/Holy-Bible---Greek---Greek-Scrivener.WORDS
 17241 ../spellcheck/Holy-Bible---Greek---Greek-Scrivener.grc
-19823 ../spellcheck/Holy-Bible---Greek---Greek-Statistical-Restoration.WORDS
+17781 ../spellcheck/Holy-Bible---Greek---Greek-Statistical-Koine.WORDS
+17725 ../spellcheck/Holy-Bible---Greek---Greek-Statistical-Koine.grc
+19818 ../spellcheck/Holy-Bible---Greek---Greek-Statistical-Restoration.WORDS
 918 ../spellcheck/Holy-Bible---Greek---Greek-Statistical-Restoration.grc
 19162 ../spellcheck/Holy-Bible---Greek---Greek-STEPBible.WORDS
 938 ../spellcheck/Holy-Bible---Greek---Greek-STEPBible.grc
@@ -348,30 +371,30 @@
 17265 ../spellcheck/Holy-Bible---Greek---Greek-Textus-Receptus-Elzevir.grc
 19025 ../spellcheck/Holy-Bible---Greek---Greek-Tischendorf.WORDS
 1054 ../spellcheck/Holy-Bible---Greek---Greek-Tischendorf.grc
-19717 ../spellcheck/Holy-Bible---Greek---Greek-Tregelles.WORDS
-1353 ../spellcheck/Holy-Bible---Greek---Greek-Tregelles.grc
+19510 ../spellcheck/Holy-Bible---Greek---Greek-Tregelles.WORDS
+1142 ../spellcheck/Holy-Bible---Greek---Greek-Tregelles.grc
 17297 ../spellcheck/Holy-Bible---Greek---Greek-TR-Stephanus-Scrivener.WORDS
 17261 ../spellcheck/Holy-Bible---Greek---Greek-TR-Stephanus-Scrivener.grc
 17433 ../spellcheck/Holy-Bible---Greek---Greek-Westcott-Hort.WORDS
 17397 ../spellcheck/Holy-Bible---Greek---Greek-Westcott-Hort.grc
-19985 ../spellcheck/Holy-Bible---Greek---Text-Critical.WORDS
-814 ../spellcheck/Holy-Bible---Greek---Text-Critical.grc
+19508 ../spellcheck/Holy-Bible---Greek---Text-Critical.WORDS
+786 ../spellcheck/Holy-Bible---Greek---Text-Critical.grc
 4959 ../spellcheck/Holy-Bible---Guduf-Gava---Guduf-Gava-Bible.WORDS
 36004 ../spellcheck/Holy-Bible---Gujarati---Gujarati-Bible.WORDS
 30372 ../spellcheck/Holy-Bible---Gujarati---Gujarati-Bible.gu
 36874 ../spellcheck/Holy-Bible---Gujii---Guji-Oromo-Bible.WORDS
 8529 ../spellcheck/Holy-Bible---Haitian---Haitian-Creole-Bible.WORDS
-10051 ../spellcheck/Holy-Bible---Haitian---Haitian-Creole-Smith.WORDS
+9793 ../spellcheck/Holy-Bible---Haitian---Haitian-Creole-Smith.WORDS
 8167 ../spellcheck/Holy-Bible---Halbi---Halbi-Bible.WORDS
 7824 ../spellcheck/Holy-Bible---Haryanvi---Haryanvi-Bible.WORDS
-15661 ../spellcheck/Holy-Bible---Hausa---Contemporary.WORDS
+15645 ../spellcheck/Holy-Bible---Hausa---Contemporary.WORDS
 8441 ../spellcheck/Holy-Bible---Hausa---Hausa-Bible.WORDS
 8207 ../spellcheck/Holy-Bible---Havu---Havu-Bible.WORDS
 9399 ../spellcheck/Holy-Bible---Hawaiian---Hawaiian-Bible-1868.WORDS
 40068 ../spellcheck/Holy-Bible---Hebrew---Hebrew-Aleppo-Codex.WORDS
 9313 ../spellcheck/Holy-Bible---Hebrew---Hebrew-Aleppo-Codex.he
-62090 ../spellcheck/Holy-Bible---Hebrew---Hebrew-Aleppo-Miqra-Mesorah.WORDS
-13520 ../spellcheck/Holy-Bible---Hebrew---Hebrew-Aleppo-Miqra-Mesorah.he
+62012 ../spellcheck/Holy-Bible---Hebrew---Hebrew-Aleppo-Miqra-Mesorah.WORDS
+13522 ../spellcheck/Holy-Bible---Hebrew---Hebrew-Aleppo-Miqra-Mesorah.he
 112026 ../spellcheck/Holy-Bible---Hebrew---Hebrew-Masoretic-OT.WORDS
 28761 ../spellcheck/Holy-Bible---Hebrew---Hebrew-Masoretic-OT.he
 111147 ../spellcheck/Holy-Bible---Hebrew---Hebrew-STEPBible.WORDS
@@ -390,8 +413,10 @@
 19593 ../spellcheck/Holy-Bible---Hebrew---Westminster-Leningrad-Philadelphia.he
 16723 ../spellcheck/Holy-Bible---Hindi---Contemporary.WORDS
 8800 ../spellcheck/Holy-Bible---Hindi---Contemporary.hi
-15570 ../spellcheck/Holy-Bible---Hindi---Hindi-Bible.WORDS
-9349 ../spellcheck/Holy-Bible---Hindi---Hindi-Bible.hi
+15409 ../spellcheck/Holy-Bible---Hindi---Hindi-Bible.WORDS
+9187 ../spellcheck/Holy-Bible---Hindi---Hindi-Bible.hi
+8444 ../spellcheck/Holy-Bible---Hona---Hwana-Bible.WORDS
+5066 ../spellcheck/Holy-Bible---Hre---Hre-Bible.WORDS
 4703 ../spellcheck/Holy-Bible---Hruso---Hrusso-Angka-Bible.WORDS
 52338 ../spellcheck/Holy-Bible---Hungarian---Hungarian-Jewish-Bible.WORDS
 10317 ../spellcheck/Holy-Bible---Hungarian---Hungarian-Jewish-Bible.hu
@@ -399,9 +424,11 @@
 17655 ../spellcheck/Holy-Bible---Hungarian---Hungarian-Karoli.hu
 21504 ../spellcheck/Holy-Bible---Hungarian---Magyar-Bible.WORDS
 1426 ../spellcheck/Holy-Bible---Hungarian---Magyar-Bible.hu
+2781 ../spellcheck/Holy-Bible---Icelandic---Icelandic-316.WORDS
+90 ../spellcheck/Holy-Bible---Icelandic---Icelandic-316.is
 18326 ../spellcheck/Holy-Bible---Icelandic---Open-Living-Word.WORDS
 1112 ../spellcheck/Holy-Bible---Icelandic---Open-Living-Word.is
-16654 ../spellcheck/Holy-Bible---Igbo---Igbo-Bible.WORDS
+16631 ../spellcheck/Holy-Bible---Igbo---Igbo-Bible.WORDS
 17070 ../spellcheck/Holy-Bible---Ikizu---Ikizu-Bible.WORDS
 45595 ../spellcheck/Holy-Bible---Ilocano---Ilocano-Bible.WORDS
 18907 ../spellcheck/Holy-Bible---Ilonggo---Hiligaynon-Free-Bible.WORDS
@@ -413,32 +440,33 @@
 6325 ../spellcheck/Holy-Bible---Indonesian---New-Indonesian-Translation.id
 14241 ../spellcheck/Holy-Bible---Indonesian---Simple.WORDS
 4087 ../spellcheck/Holy-Bible---Indonesian---Simple.id
-5440 ../spellcheck/Holy-Bible---Irish---Odomhnuill-Modern.WORDS
-Error: No word lists can be found for the language "ga".
-0 ../spellcheck/Holy-Bible---Irish---Odomhnuill-Modern.ga
+5435 ../spellcheck/Holy-Bible---Irish---Odomhnuill-Modern.WORDS
+4134 ../spellcheck/Holy-Bible---Irish---Odomhnuill-Modern.ga
 26715 ../spellcheck/Holy-Bible---Isanzu---Isanzu-Bible.WORDS
 32557 ../spellcheck/Holy-Bible---Italian---Conferenza-Episcopale-Italiana.WORDS
 3836 ../spellcheck/Holy-Bible---Italian---Conferenza-Episcopale-Italiana.it
+28776 ../spellcheck/Holy-Bible---Italian---Freedom-Bible.WORDS
+2943 ../spellcheck/Holy-Bible---Italian---Freedom-Bible.it
 29174 ../spellcheck/Holy-Bible---Italian---Italian-Giovanni-Diodati-Bible.WORDS
 6470 ../spellcheck/Holy-Bible---Italian---Italian-Giovanni-Diodati-Bible.it
 31251 ../spellcheck/Holy-Bible---Italian---Italian-Riveduta-Bible.WORDS
 4646 ../spellcheck/Holy-Bible---Italian---Italian-Riveduta-Bible.it
 14527 ../spellcheck/Holy-Bible---Janji---Janji-Bible.WORDS
-5392 ../spellcheck/Holy-Bible---Jumjum---Jumjum-Bible.WORDS
+5387 ../spellcheck/Holy-Bible---Jumjum---Jumjum-Bible.WORDS
 13540 ../spellcheck/Holy-Bible---Juray---Juray-Bible.WORDS
 48591 ../spellcheck/Holy-Bible---Kamano---Kamano-Kafe.WORDS
-85644 ../spellcheck/Holy-Bible---Kannada---Indian-Revised-Version.WORDS
-77647 ../spellcheck/Holy-Bible---Kannada---Indian-Revised-Version.kn
+85491 ../spellcheck/Holy-Bible---Kannada---Indian-Revised-Version.WORDS
+77492 ../spellcheck/Holy-Bible---Kannada---Indian-Revised-Version.kn
 76730 ../spellcheck/Holy-Bible---Kannada---Open-Contemporary.WORDS
 68487 ../spellcheck/Holy-Bible---Kannada---Open-Contemporary.kn
 15627 ../spellcheck/Holy-Bible---Kannada---Siddi-Bible.WORDS
 15327 ../spellcheck/Holy-Bible---Kannada---Siddi-Bible.kn
 2400 ../spellcheck/Holy-Bible---Kapin---Kapin-Bible.WORDS
 24722 ../spellcheck/Holy-Bible---Kara---Kara-Bible.WORDS
-9715 ../spellcheck/Holy-Bible---Kiche---Totonicapan.WORDS
+9714 ../spellcheck/Holy-Bible---Kiche---Totonicapan.WORDS
 42380 ../spellcheck/Holy-Bible---Kinga---Mahanji-Bible.WORDS
 23088 ../spellcheck/Holy-Bible---Kisi---Kisi-Bible.WORDS
-8120 ../spellcheck/Holy-Bible---Kituba---Kituba-Bible.WORDS
+8117 ../spellcheck/Holy-Bible---Kituba---Kituba-Bible.WORDS
 21566 ../spellcheck/Holy-Bible---Kizalamo---Zaramo-Kizalamo-Bible.WORDS
 13448 ../spellcheck/Holy-Bible---Koda---Koda-Bible.WORDS
 28261 ../spellcheck/Holy-Bible---Kolami-Southeastern---Kolami-Bible.WORDS
@@ -450,7 +478,7 @@ Error: No word lists can be found for the language "ga".
 42965 ../spellcheck/Holy-Bible---Kurdish---Sorani-Bible.WORDS
 63 ../spellcheck/Holy-Bible---Kurdish---Sorani-Bible.ku
 15573 ../spellcheck/Holy-Bible---Kutu---Kutu-Bible.WORDS
-3289 ../spellcheck/Holy-Bible---Kuturmi---Kuturmi-Bible.WORDS
+3287 ../spellcheck/Holy-Bible---Kuturmi---Kuturmi-Bible.WORDS
 10179 ../spellcheck/Holy-Bible---Kuvi---Kuvi-Bible.WORDS
 46405 ../spellcheck/Holy-Bible---Latin---Clementine-Vulgate-1598.WORDS
 23791 ../spellcheck/Holy-Bible---Latin---Clementine-Vulgate-1598.la
@@ -466,13 +494,13 @@ Error: No word lists can be found for the language "ga".
 22124 ../spellcheck/Holy-Bible---Latin---Vulgate-Jerome.la
 34304 ../spellcheck/Holy-Bible---Latvian---Latvian-Gluck-Bible.WORDS
 28125 ../spellcheck/Holy-Bible---Latvian---Latvian-Gluck-Bible.lv
-17313 ../spellcheck/Holy-Bible---Lingala---Lingala-Bible.WORDS
-9125 ../spellcheck/Holy-Bible---Lithuanian---Believers-Heritage.WORDS
+17312 ../spellcheck/Holy-Bible---Lingala---Lingala-Bible.WORDS
+9126 ../spellcheck/Holy-Bible---Lithuanian---Believers-Heritage.WORDS
 436 ../spellcheck/Holy-Bible---Lithuanian---Believers-Heritage.lt
 9104 ../spellcheck/Holy-Bible---Lithuanian---Open-Lithuanian-Bible.WORDS
 470 ../spellcheck/Holy-Bible---Lithuanian---Open-Lithuanian-Bible.lt
 9742 ../spellcheck/Holy-Bible---Lodhi---Lodhi-Bible.WORDS
-59093 ../spellcheck/Holy-Bible---Luganda---Luganda-Bible.WORDS
+59079 ../spellcheck/Holy-Bible---Luganda---Luganda-Bible.WORDS
 8600 ../spellcheck/Holy-Bible---Lungga---Lungga-Bible.WORDS
 16554 ../spellcheck/Holy-Bible---Luyana---Luyana-Bible.WORDS
 7296 ../spellcheck/Holy-Bible---Mahasu-Pahari---Baghlayani-Bible.WORDS
@@ -484,23 +512,23 @@ Error: No word lists can be found for the language "ga".
 73204 ../spellcheck/Holy-Bible---Malayalam---1910-Contemporary.ml
 95123 ../spellcheck/Holy-Bible---Malayalam---Contemporary.WORDS
 90830 ../spellcheck/Holy-Bible---Malayalam---Contemporary.ml
-78553 ../spellcheck/Holy-Bible---Malayalam---Malayalam-Bible.WORDS
-73437 ../spellcheck/Holy-Bible---Malayalam---Malayalam-Bible.ml
+78529 ../spellcheck/Holy-Bible---Malayalam---Malayalam-Bible.WORDS
+73408 ../spellcheck/Holy-Bible---Malayalam---Malayalam-Bible.ml
 76594 ../spellcheck/Holy-Bible---Malayalam---Malayalam-Bible-1910.WORDS
 73698 ../spellcheck/Holy-Bible---Malayalam---Malayalam-Bible-1910.ml
 39681 ../spellcheck/Holy-Bible---Male---Maale-Bible.WORDS
 18420 ../spellcheck/Holy-Bible---Manipuri---Meitei-Bible.WORDS
 9219 ../spellcheck/Holy-Bible---Maori---Maori-Bible.WORDS
 5160 ../spellcheck/Holy-Bible---Maori---Maori-Bible.mi
-50316 ../spellcheck/Holy-Bible---Marathi---Marathi-Bible.WORDS
-36002 ../spellcheck/Holy-Bible---Marathi---Marathi-Bible.mr
+50309 ../spellcheck/Holy-Bible---Marathi---Marathi-Bible.WORDS
+35995 ../spellcheck/Holy-Bible---Marathi---Marathi-Bible.mr
 43375 ../spellcheck/Holy-Bible---Marathi---Marathi-Indian-Bible.WORDS
 30428 ../spellcheck/Holy-Bible---Marathi---Marathi-Indian-Bible.mr
 3825 ../spellcheck/Holy-Bible---Marghi-South---Marghi-South-Bible.WORDS
 22922 ../spellcheck/Holy-Bible---Matengo---Amatengu-Bible.WORDS
 13752 ../spellcheck/Holy-Bible---Matumbi---Matumbi-Bible.WORDS
 9274 ../spellcheck/Holy-Bible---Mbe---Mbe-Bible.WORDS
-11006 ../spellcheck/Holy-Bible---Mbula-Bwazza---Mbula-Bwazza-Bible.WORDS
+10991 ../spellcheck/Holy-Bible---Mbula-Bwazza---Mbula-Bwazza-Bible.WORDS
 14812 ../spellcheck/Holy-Bible---Melo---Melo-Bible.WORDS
 3573 ../spellcheck/Holy-Bible---Mori-Atas---Mori-Atas-Bible.WORDS
 19407 ../spellcheck/Holy-Bible---Mpoto---Mpoto-Bible.WORDS
@@ -513,7 +541,8 @@ Error: No word lists can be found for the language "ga".
 119765 ../spellcheck/Holy-Bible---Myanmar---Myanmar-Burmese-Judson.WORDS
 3517 ../spellcheck/Holy-Bible---Naga-Pidgin---Nagamese-Bible.WORDS
 9830 ../spellcheck/Holy-Bible---Naga-Tutsa---Tutsa-Naga-Bible.WORDS
-4276 ../spellcheck/Holy-Bible---Ncane---Ncane-Bible.WORDS
+9048 ../spellcheck/Holy-Bible---Nahali---Nahali-Bible.WORDS
+4274 ../spellcheck/Holy-Bible---Ncane---Ncane-Bible.WORDS
 87448 ../spellcheck/Holy-Bible---Ndebele---Accessible-Bible.WORDS
 80366 ../spellcheck/Holy-Bible---Ndebele---Ndebele-Bible.WORDS
 19724 ../spellcheck/Holy-Bible---Ndendeule---Ndendeule-Bible.WORDS
@@ -525,16 +554,16 @@ Error: No word lists can be found for the language "ga".
 43150 ../spellcheck/Holy-Bible---Nepali---Nepali-Contemporary.WORDS
 17954 ../spellcheck/Holy-Bible---Ngoni---Ngoni-Bible.WORDS
 15650 ../spellcheck/Holy-Bible---Nkangala---Nkangala-Bible.WORDS
-8599 ../spellcheck/Holy-Bible---Norwegian---Living-Bible.WORDS
-509 ../spellcheck/Holy-Bible---Norwegian---Living-Bible.nb
+8597 ../spellcheck/Holy-Bible---Norwegian---Living-Bible.WORDS
+508 ../spellcheck/Holy-Bible---Norwegian---Living-Bible.nb
 20063 ../spellcheck/Holy-Bible---Norwegian---Norwegian-Bible.WORDS
 5208 ../spellcheck/Holy-Bible---Norwegian---Norwegian-Bible.nb
 24274 ../spellcheck/Holy-Bible---Norwegian---Norwegian-Student-Bible.WORDS
 11883 ../spellcheck/Holy-Bible---Norwegian---Norwegian-Student-Bible.nn
-27723 ../spellcheck/Holy-Bible---Oriya---Oriya-Bible.WORDS
-28130 ../spellcheck/Holy-Bible---Oriya---Oriya-Bible.or
-37981 ../spellcheck/Holy-Bible---Oromo---New-World.WORDS
-49160 ../spellcheck/Holy-Bible---Oromo---West-Central-Oromo-Bible.WORDS
+27722 ../spellcheck/Holy-Bible---Oriya---Oriya-Bible.WORDS
+28129 ../spellcheck/Holy-Bible---Oriya---Oriya-Bible.or
+37962 ../spellcheck/Holy-Bible---Oromo---New-World.WORDS
+49159 ../spellcheck/Holy-Bible---Oromo---West-Central-Oromo-Bible.WORDS
 15082 ../spellcheck/Holy-Bible---Oyda---Oyda-Bible-Latin.WORDS
 13286 ../spellcheck/Holy-Bible---Oyda---Oyde-Bible-Ethiopic.WORDS
 3714 ../spellcheck/Holy-Bible---Padoe---Padoe-Bible.WORDS
@@ -542,14 +571,16 @@ Error: No word lists can be found for the language "ga".
 17970 ../spellcheck/Holy-Bible---Panjabi---Punjabi-Bible.WORDS
 17247 ../spellcheck/Holy-Bible---Panjabi---Punjabi-Bible.pa
 13506 ../spellcheck/Holy-Bible---Pengo---Pengo-Bible.WORDS
-34763 ../spellcheck/Holy-Bible---Persian---Old-Persion-Version-Bible.WORDS
-24798 ../spellcheck/Holy-Bible---Persian---Old-Persion-Version-Bible.fa
+34764 ../spellcheck/Holy-Bible---Persian---Old-Persian-Version-Bible.WORDS
+24799 ../spellcheck/Holy-Bible---Persian---Old-Persian-Version-Bible.fa
 22596 ../spellcheck/Holy-Bible---Persian---Open-Contemporary.WORDS
 10222 ../spellcheck/Holy-Bible---Persian---Open-Contemporary.fa
 18677 ../spellcheck/Holy-Bible---Pogolo---Pogoro-Bible.WORDS
 6878 ../spellcheck/Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-New-Alphabet.WORDS
 7515 ../spellcheck/Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-Old-Alphabet.WORDS
 4547 ../spellcheck/Holy-Bible---Polci---Polci-Bible.WORDS
+46977 ../spellcheck/Holy-Bible---Polish---Jakub-Wujek-Bible.WORDS
+12426 ../spellcheck/Holy-Bible---Polish---Jakub-Wujek-Bible.pl
 18999 ../spellcheck/Holy-Bible---Polish---Open-Access-Word-of-Life.WORDS
 287 ../spellcheck/Holy-Bible---Polish---Open-Access-Word-of-Life.pl
 45469 ../spellcheck/Holy-Bible---Polish---Polish-Gdansk.WORDS
@@ -564,39 +595,42 @@ Error: No word lists can be found for the language "ga".
 19707 ../spellcheck/Holy-Bible---Portuguese---Biblia-Livre.pt_PT
 10986 ../spellcheck/Holy-Bible---Portuguese---Free-for-All.WORDS
 7231 ../spellcheck/Holy-Bible---Portuguese---Free-for-All.pt_PT
+28057 ../spellcheck/Holy-Bible---Portuguese---New-Open-Access.WORDS
+21225 ../spellcheck/Holy-Bible---Portuguese---New-Open-Access.pt_PT
 24865 ../spellcheck/Holy-Bible---Portuguese---Open-New-Bible.WORDS
 18291 ../spellcheck/Holy-Bible---Portuguese---Open-New-Bible.pt_PT
 13667 ../spellcheck/Holy-Bible---Portuguese---Portuguese-Trans-Trans.WORDS
 9340 ../spellcheck/Holy-Bible---Portuguese---Portuguese-Trans-Trans.pt_PT
-24381 ../spellcheck/Holy-Bible---Portuguese---World-Portuguese-Bible.WORDS
-18056 ../spellcheck/Holy-Bible---Portuguese---World-Portuguese-Bible.pt_PT
+23629 ../spellcheck/Holy-Bible---Portuguese---World-Portuguese-Bible.WORDS
+17457 ../spellcheck/Holy-Bible---Portuguese---World-Portuguese-Bible.pt_PT
+9772 ../spellcheck/Holy-Bible---Potawatomi---Potawatomi-Bible.WORDS
 9061 ../spellcheck/Holy-Bible---Powari---Powari-Bible.WORDS
 39994 ../spellcheck/Holy-Bible---Rakhine---Rakhine-Bible.WORDS
-16395 ../spellcheck/Holy-Bible---Rangi---Rangi-Bible.WORDS
+16386 ../spellcheck/Holy-Bible---Rangi---Rangi-Bible.WORDS
 15243 ../spellcheck/Holy-Bible---Reli---Reli-Bible.WORDS
-7839 ../spellcheck/Holy-Bible---Rohingya---Kitabul-Mukaddos-Bible.WORDS
+7820 ../spellcheck/Holy-Bible---Rohingya---Kitabul-Mukaddos-Bible.WORDS
 9231 ../spellcheck/Holy-Bible---Rohingya---Rohingya-Bible.WORDS
-3421 ../spellcheck/Holy-Bible---Romanian---Bayash-Luke.WORDS
-2994 ../spellcheck/Holy-Bible---Romanian---Bayash-Luke.ro
-23500 ../spellcheck/Holy-Bible---Romanian---BTF-Bible.WORDS
-5467 ../spellcheck/Holy-Bible---Romanian---BTF-Bible.ro
-23443 ../spellcheck/Holy-Bible---Romanian---Cyrillic.WORDS
-48 ../spellcheck/Holy-Bible---Romanian---Cyrillic.ro
-11006 ../spellcheck/Holy-Bible---Romanian---Free-Bible.WORDS
-607 ../spellcheck/Holy-Bible---Romanian---Free-Bible.ro
+3696 ../spellcheck/Holy-Bible---Romanian---Bayash-Luke.WORDS
+3145 ../spellcheck/Holy-Bible---Romanian---Bayash-Luke.ro
+23015 ../spellcheck/Holy-Bible---Romanian---Cyrillic.WORDS
+38 ../spellcheck/Holy-Bible---Romanian---Cyrillic.ro
+10723 ../spellcheck/Holy-Bible---Romanian---Free-Bible.WORDS
+587 ../spellcheck/Holy-Bible---Romanian---Free-Bible.ro
 3474 ../spellcheck/Holy-Bible---Romanian---Ludari-Luke.WORDS
 3130 ../spellcheck/Holy-Bible---Romanian---Ludari-Luke.ro
 9737 ../spellcheck/Holy-Bible---Romani---Balkans-Arli-Bible.WORDS
 8203 ../spellcheck/Holy-Bible---Romani---Eastern-Vlakh.WORDS
-3474 ../spellcheck/Holy-Bible---Romani-Vlax---Arli-Luke.WORDS
+3476 ../spellcheck/Holy-Bible---Romani-Vlax---Arli-Luke.WORDS
 10958 ../spellcheck/Holy-Bible---Romani-Vlax---Chergash-Luke.WORDS
 9160 ../spellcheck/Holy-Bible---Romani-Vlax---Gurbet-Luke.WORDS
 4032 ../spellcheck/Holy-Bible---Romani-Vlax---Lovaric-Bible.WORDS
 8197 ../spellcheck/Holy-Bible---Romani-Vlax---Servi-Bible.WORDS
 6874 ../spellcheck/Holy-Bible---Rote-Dela---Rote-Dela-Bible.WORDS
+43744 ../spellcheck/Holy-Bible---Russian---Freedom-Bible.WORDS
+6932 ../spellcheck/Holy-Bible---Russian---Freedom-Bible.ru
 45667 ../spellcheck/Holy-Bible---Russian---Russian-Synodal-Translation.WORDS
 8677 ../spellcheck/Holy-Bible---Russian---Russian-Synodal-Translation.ru
-12430 ../spellcheck/Holy-Bible---Saafi-Saafi---Saafi-Saafi-Bible.WORDS
+12423 ../spellcheck/Holy-Bible---Saafi-Saafi---Saafi-Saafi-Bible.WORDS
 37760 ../spellcheck/Holy-Bible---Safwa---Safwa-Bible.WORDS
 10419 ../spellcheck/Holy-Bible---Sakachep---Sakachep-Bible.WORDS
 2879 ../spellcheck/Holy-Bible---Sanga---Sanga-Bible.WORDS
@@ -627,8 +661,8 @@ Error: No word lists can be found for the language "ga".
 3878 ../spellcheck/Holy-Bible---Satawalese---Satawalese-Bible.WORDS
 2226 ../spellcheck/Holy-Bible---Scots-Gaelic---Scots-Gaelic-Gospel-Mark.WORDS
 933 ../spellcheck/Holy-Bible---Scots-Gaelic---Scots-Gaelic-Gospel-Mark.gd
-37265 ../spellcheck/Holy-Bible---Serbian---Karadzic-Danicic-Latin-Script.WORDS
-15640 ../spellcheck/Holy-Bible---Serbian---Karadzic-Danicic-Latin-Script.sr
+37354 ../spellcheck/Holy-Bible---Serbian---Karadzic-Danicic-Latin-Script.WORDS
+9198 ../spellcheck/Holy-Bible---Serbian---Karadzic-Danicic-Latin-Script.sr
 37454 ../spellcheck/Holy-Bible---Serbian---Serbian-Ekavski-Bible.WORDS
 9202 ../spellcheck/Holy-Bible---Serbian---Serbian-Ekavski-Bible.sr
 45318 ../spellcheck/Holy-Bible---Serbian---Serbian-ONSP-Cyrillic.WORDS
@@ -637,42 +671,49 @@ Error: No word lists can be found for the language "ga".
 7879 ../spellcheck/Holy-Bible---Serbian---Serbian-ONST-Latin.sr
 9756 ../spellcheck/Holy-Bible---Setswana---Open-Tswana-Living.WORDS
 5962 ../spellcheck/Holy-Bible---Setswana---Open-Tswana-Living.tn
-78579 ../spellcheck/Holy-Bible---Shi---Mashi-Bible.WORDS
+100905 ../spellcheck/Holy-Bible---Sgaw-Karen---Mason-Bible.WORDS
+78570 ../spellcheck/Holy-Bible---Shi---Mashi-Bible.WORDS
 17661 ../spellcheck/Holy-Bible---Sholaga---Sholaga-Bible.WORDS
 68829 ../spellcheck/Holy-Bible---Shona---Rakasununguka.WORDS
 23115 ../spellcheck/Holy-Bible---Shona---Shona-Bible.WORDS
 47523 ../spellcheck/Holy-Bible---SlavonicChurch---Church-Slavonic-Elizabeth.WORDS
 19552 ../spellcheck/Holy-Bible---Slovak---Slovak-Bible.WORDS
 861 ../spellcheck/Holy-Bible---Slovak---Slovak-Bible.sk
-37034 ../spellcheck/Holy-Bible---Slovene---Slovene-Savli-Bible.WORDS
-6347 ../spellcheck/Holy-Bible---Slovene---Slovene-Savli-Bible.sl
+37110 ../spellcheck/Holy-Bible---Slovene---Slovene-Savli-Bible.WORDS
+6391 ../spellcheck/Holy-Bible---Slovene---Slovene-Savli-Bible.sl
 19354 ../spellcheck/Holy-Bible---Slovene---Slovene-Stritarja-NT.WORDS
 4026 ../spellcheck/Holy-Bible---Slovene---Slovene-Stritarja-NT.sl
 23330 ../spellcheck/Holy-Bible---Soli---Soli-Bible.WORDS
 40934 ../spellcheck/Holy-Bible---Somali---Somali-Bible.WORDS
-9025 ../spellcheck/Holy-Bible---Somau-Karia---Somau-Karia-Bible.WORDS
+9020 ../spellcheck/Holy-Bible---Somau-Karia---Somau-Karia-Bible.WORDS
+27865 ../spellcheck/Holy-Bible---Spanish---Biblia-Libre-Latino.WORDS
+3193 ../spellcheck/Holy-Bible---Spanish---Biblia-Libre-Latino.es
 33093 ../spellcheck/Holy-Bible---Spanish---Biblia-Platense-Straubinger.WORDS
 3795 ../spellcheck/Holy-Bible---Spanish---Biblia-Platense-Straubinger.es
-29787 ../spellcheck/Holy-Bible---Spanish---Free-Bible.WORDS
-3944 ../spellcheck/Holy-Bible---Spanish---Free-Bible.es
-27033 ../spellcheck/Holy-Bible---Spanish---Free-for-the-World.WORDS
-3619 ../spellcheck/Holy-Bible---Spanish---Free-for-the-World.es
+12924 ../spellcheck/Holy-Bible---Spanish---FelipeScioDeSanMiguel.WORDS
+2406 ../spellcheck/Holy-Bible---Spanish---FelipeScioDeSanMiguel.es
+29619 ../spellcheck/Holy-Bible---Spanish---Free-Bible.WORDS
+3776 ../spellcheck/Holy-Bible---Spanish---Free-Bible.es
+29378 ../spellcheck/Holy-Bible---Spanish---Free-for-the-World.WORDS
+3316 ../spellcheck/Holy-Bible---Spanish---Free-for-the-World.es
 29699 ../spellcheck/Holy-Bible---Spanish---Gods-Word-for-You.WORDS
 3214 ../spellcheck/Holy-Bible---Spanish---Gods-Word-for-You.es
-28832 ../spellcheck/Holy-Bible---Spanish---Reina-Valera-1865.WORDS
-6386 ../spellcheck/Holy-Bible---Spanish---Reina-Valera-1865.es
+28831 ../spellcheck/Holy-Bible---Spanish---Reina-Valera-1865.WORDS
+6322 ../spellcheck/Holy-Bible---Spanish---Reina-Valera-1865.es
 31097 ../spellcheck/Holy-Bible---Spanish---Reina-Valera-1909.WORDS
 6140 ../spellcheck/Holy-Bible---Spanish---Reina-Valera-1909.es
 12068 ../spellcheck/Holy-Bible---Spanish---Reina-Valera-NT-1858.WORDS
 1915 ../spellcheck/Holy-Bible---Spanish---Reina-Valera-NT-1858.es
 27601 ../spellcheck/Holy-Bible---Spanish---Sagradas-Escrituras-1569.WORDS
 3471 ../spellcheck/Holy-Bible---Spanish---Sagradas-Escrituras-1569.es
-21820 ../spellcheck/Holy-Bible---Spanish---Sencillo-Bible.WORDS
-3511 ../spellcheck/Holy-Bible---Spanish---Sencillo-Bible.es
-30971 ../spellcheck/Holy-Bible---Spanish---Spanish-New-Open-Bible.WORDS
-2954 ../spellcheck/Holy-Bible---Spanish---Spanish-New-Open-Bible.es
-50358 ../spellcheck/Holy-Bible---Swahili---Contemporary.WORDS
-33599 ../spellcheck/Holy-Bible---Swahili---Contemporary.sw
+23432 ../spellcheck/Holy-Bible---Spanish---Sencillo-Bible.WORDS
+2925 ../spellcheck/Holy-Bible---Spanish---Sencillo-Bible.es
+30970 ../spellcheck/Holy-Bible---Spanish---Spanish-New-Open-Bible.WORDS
+2953 ../spellcheck/Holy-Bible---Spanish---Spanish-New-Open-Bible.es
+37807 ../spellcheck/Holy-Bible---Spanish---Torres-Amat-Bible.WORDS
+7698 ../spellcheck/Holy-Bible---Spanish---Torres-Amat-Bible.es
+50344 ../spellcheck/Holy-Bible---Swahili---Contemporary.WORDS
+33587 ../spellcheck/Holy-Bible---Swahili---Contemporary.sw
 56491 ../spellcheck/Holy-Bible---Swahili---New-Swahili-Bible.WORDS
 38975 ../spellcheck/Holy-Bible---Swahili---New-Swahili-Bible.sw
 18079 ../spellcheck/Holy-Bible---Swahili---Swahili-Bible.WORDS
@@ -681,6 +722,8 @@ Error: No word lists can be found for the language "ga".
 33404 ../spellcheck/Holy-Bible---Swahili---Swahili-Open-Bible.sw
 25387 ../spellcheck/Holy-Bible---Swedish---Swedish-Bible.WORDS
 6442 ../spellcheck/Holy-Bible---Swedish---Swedish-Bible.sv
+22962 ../spellcheck/Holy-Bible---Swedish---Swedish-Bible-1703.WORDS
+12433 ../spellcheck/Holy-Bible---Swedish---Swedish-Bible-1703.sv
 25344 ../spellcheck/Holy-Bible---Swedish---Swedish-Bible-1873.WORDS
 12845 ../spellcheck/Holy-Bible---Swedish---Swedish-Bible-1873.sv
 25581 ../spellcheck/Holy-Bible---Swedish---Swedish-Bible-1917.WORDS
@@ -692,45 +735,54 @@ Error: No word lists can be found for the language "ga".
 24820 ../spellcheck/Holy-Bible---Tagalog---Tagalog-Bible-Unlocked.WORDS
 14774 ../spellcheck/Holy-Bible---Tagalog---Tagalog-Bible-Unlocked.tl
 15968 ../spellcheck/Holy-Bible---Tagin---Tagin-First-Bible.WORDS
+4656 ../spellcheck/Holy-Bible---Tai---Tay-Bible.WORDS
 86959 ../spellcheck/Holy-Bible---Tamil---Open-Contemporary.WORDS
 84059 ../spellcheck/Holy-Bible---Tamil---Open-Contemporary.ta
 88320 ../spellcheck/Holy-Bible---Tamil---Tamil-Bible.WORDS
 85663 ../spellcheck/Holy-Bible---Tamil---Tamil-Bible.ta
 7578 ../spellcheck/Holy-Bible---Tarok---Tarok-Nigeria-Bible.WORDS
 35662 ../spellcheck/Holy-Bible---Tavoyan---Tavoyan-Bible.WORDS
-9106 ../spellcheck/Holy-Bible---Teke-Tyee---Teke-Tyee-Bible.WORDS
-62778 ../spellcheck/Holy-Bible---Telugu---Telugu-Bible.WORDS
-52317 ../spellcheck/Holy-Bible---Telugu---Telugu-Bible.te
+9105 ../spellcheck/Holy-Bible---Teke-Tyee---Teke-Tyee-Bible.WORDS
+62777 ../spellcheck/Holy-Bible---Telugu---Telugu-Bible.WORDS
+52316 ../spellcheck/Holy-Bible---Telugu---Telugu-Bible.te
 52329 ../spellcheck/Holy-Bible---Telugu---Telugu-Open-Contemporary.WORDS
 43454 ../spellcheck/Holy-Bible---Telugu---Telugu-Open-Contemporary.te
+95670 ../spellcheck/Holy-Bible---Thai---Thai-Freedom-Bible.WORDS
+Error: No word lists can be found for the language "th".
+cat: write error: Broken pipe
+0 ../spellcheck/Holy-Bible---Thai---Thai-Freedom-Bible.th
 7974 ../spellcheck/Holy-Bible---Tharu-Rana---Rana-Tharu-Bible.WORDS
 7106 ../spellcheck/Holy-Bible---Thur---Leb-Thur-Bible.WORDS
 4421 ../spellcheck/Holy-Bible---Tichurong---Tichurong-Bible.WORDS
 7953 ../spellcheck/Holy-Bible---Tongan---Revised-West-Version.WORDS
-19401 ../spellcheck/Holy-Bible---Tsakhur---Tsakhur-Bible.WORDS
+19399 ../spellcheck/Holy-Bible---Tsakhur---Tsakhur-Bible.WORDS
 1897 ../spellcheck/Holy-Bible---Tsikimba---Tsikimba-Bible.WORDS
 2538 ../spellcheck/Holy-Bible---Tsishingini---Tsishingini-Bible.WORDS
-21446 ../spellcheck/Holy-Bible---Turkish---Open-Basic-Turkish.WORDS
-17785 ../spellcheck/Holy-Bible---Turkish---Open-Basic-Turkish.tr
+3230 ../spellcheck/Holy-Bible---Tswana---Setswana-Bible.WORDS
+1387 ../spellcheck/Holy-Bible---Tswana---Setswana-Bible.tn
+4720 ../spellcheck/Holy-Bible---Tswana---Setswana-Freedom-Bible.WORDS
+2270 ../spellcheck/Holy-Bible---Tswana---Setswana-Freedom-Bible.tn
+21421 ../spellcheck/Holy-Bible---Turkish---Open-Basic-Turkish.WORDS
+17753 ../spellcheck/Holy-Bible---Turkish---Open-Basic-Turkish.tr
 55515 ../spellcheck/Holy-Bible---Turkish---Turkish-Bible.WORDS
 47616 ../spellcheck/Holy-Bible---Turkish---Turkish-Bible.tr
-22385 ../spellcheck/Holy-Bible---Twi---Akuapem-Twi-Bible.WORDS
-23761 ../spellcheck/Holy-Bible---Twi---Asante-Twi-WASNA.WORDS
-20079 ../spellcheck/Holy-Bible---Ukrainian---New-Translation.WORDS
-2065 ../spellcheck/Holy-Bible---Ukrainian---New-Translation.uk
+22380 ../spellcheck/Holy-Bible---Twi---Akuapem-Twi-Bible.WORDS
+23759 ../spellcheck/Holy-Bible---Twi---Asante-Twi-WASNA.WORDS
+20068 ../spellcheck/Holy-Bible---Ukrainian---New-Translation.WORDS
+2054 ../spellcheck/Holy-Bible---Ukrainian---New-Translation.uk
 58174 ../spellcheck/Holy-Bible---Ukrainian---Ukrainian-Freedom-Bible.WORDS
 28920 ../spellcheck/Holy-Bible---Ukrainian---Ukrainian-Freedom-Bible.uk
 18065 ../spellcheck/Holy-Bible---Ukrainian---Ukrainian-NT.WORDS
 7192 ../spellcheck/Holy-Bible---Ukrainian---Ukrainian-NT.uk
-57587 ../spellcheck/Holy-Bible---Ukrainian---Ukrainian-Ogienko.WORDS
-27301 ../spellcheck/Holy-Bible---Ukrainian---Ukrainian-Ogienko.uk
-19421 ../spellcheck/Holy-Bible---Urdu---Urdu-Bible.WORDS
+57589 ../spellcheck/Holy-Bible---Ukrainian---Ukrainian-Ogienko.WORDS
+27300 ../spellcheck/Holy-Bible---Ukrainian---Ukrainian-Ogienko.uk
+19411 ../spellcheck/Holy-Bible---Urdu---Urdu-Bible.WORDS
 14877 ../spellcheck/Holy-Bible---Urdu---Urdu-Free-Contemporary.WORDS
 3715 ../spellcheck/Holy-Bible---Ut-Ma-in---Ut-Ma-in-Bible.WORDS
-59127 ../spellcheck/Holy-Bible---Uyghur---Uyghur-Bible-Arabic.WORDS
-63104 ../spellcheck/Holy-Bible---Uyghur---Uyghur-Bible-Cyrillic.WORDS
-63214 ../spellcheck/Holy-Bible---Uyghur---Uyghur-Bible-Latin.WORDS
-63756 ../spellcheck/Holy-Bible---Uyghur---Uyghur-Bible-Pinyin.WORDS
+58975 ../spellcheck/Holy-Bible---Uyghur---Uyghur-Bible-Arabic.WORDS
+63003 ../spellcheck/Holy-Bible---Uyghur---Uyghur-Bible-Cyrillic.WORDS
+63099 ../spellcheck/Holy-Bible---Uyghur---Uyghur-Bible-Latin.WORDS
+63606 ../spellcheck/Holy-Bible---Uyghur---Uyghur-Bible-Pinyin.WORDS
 23629 ../spellcheck/Holy-Bible---Vaagri-Booli---Vaagri-Booli-Bible.WORDS
 39600 ../spellcheck/Holy-Bible---Vaghri---Vaghri-Bible.WORDS
 36108 ../spellcheck/Holy-Bible---Vidunda---Vidunda-Bible.WORDS
@@ -738,22 +790,23 @@ Error: No word lists can be found for the language "ga".
 284 ../spellcheck/Holy-Bible---Vietnamese---Contemporary.vi
 5324 ../spellcheck/Holy-Bible---Vietnamese---Vietnamese-Bible.WORDS
 418 ../spellcheck/Holy-Bible---Vietnamese---Vietnamese-Bible.vi
-5423 ../spellcheck/Holy-Bible---Vietnamese---Vietnamese-Bible-1934.WORDS
-473 ../spellcheck/Holy-Bible---Vietnamese---Vietnamese-Bible-1934.vi
+5424 ../spellcheck/Holy-Bible---Vietnamese---Vietnamese-Bible-1934.WORDS
+474 ../spellcheck/Holy-Bible---Vietnamese---Vietnamese-Bible-1934.vi
 26288 ../spellcheck/Holy-Bible---Vwanji---Vwanji-Bible.WORDS
 14815 ../spellcheck/Holy-Bible---Waddar---Waddar-Bible.WORDS
 2909 ../spellcheck/Holy-Bible---Waja---Waja-Bible.WORDS
 16038 ../spellcheck/Holy-Bible---Wolio---Kitabi-Momangkilona-Bible.WORDS
-9943 ../spellcheck/Holy-Bible---Yaka---Ivatan-Bible.WORDS
+9943 ../spellcheck/Holy-Bible---Yaka---Congo-Bible.WORDS
 13988 ../spellcheck/Holy-Bible---Yaka---Yaka-Bible.WORDS
+5626 ../spellcheck/Holy-Bible---Yale---Yale-Bible.WORDS
 12356 ../spellcheck/Holy-Bible---Yalunka---Yalunka-Bible.WORDS
 2138 ../spellcheck/Holy-Bible---Yamap---Yamap-Bible.WORDS
 10267 ../spellcheck/Holy-Bible---Yansi---Yansi-Bible.WORDS
 22085 ../spellcheck/Holy-Bible---Yemsa---Yemsa-Bible-Ethiopic.WORDS
 21913 ../spellcheck/Holy-Bible---Yemsa---Yemsa-Bible-Latin.WORDS
-8012 ../spellcheck/Holy-Bible---Yiddish-Eastern---Eastern-Yiddish-Bible.WORDS
+8030 ../spellcheck/Holy-Bible---Yiddish-Eastern---Eastern-Yiddish-Bible.WORDS
 8598 ../spellcheck/Holy-Bible---Yipunu---Punu-Bible.WORDS
-15880 ../spellcheck/Holy-Bible---Yombe---Yombe-Bible.WORDS
+15879 ../spellcheck/Holy-Bible---Yombe---Yombe-Bible.WORDS
 10005 ../spellcheck/Holy-Bible---Yoruba---Yoruba-Bible.WORDS
 8244 ../spellcheck/Holy-Bible---Zapotec-Loxicha---Loxicha-Zapotec-Bible.WORDS
 17420 ../spellcheck/Holy-Bible---Zaramo---Kizalamo-Bible.WORDS
@@ -859,8 +912,14 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Dongxiang---Donxian-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Dongxiang---Donxian-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Dutch---Canisiusvertaling.WORDS VS ../spellcheck-MARKER/Holy-Bible---Dutch---Canisiusvertaling.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Dutch---Canisiusvertaling.nl VS ../spellcheck-MARKER/Holy-Bible---Dutch---Canisiusvertaling.nl
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Dutch---Contemporary-Statenvertaling.WORDS VS ../spellcheck-MARKER/Holy-Bible---Dutch---Contemporary-Statenvertaling.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Dutch---Contemporary-Statenvertaling.nl VS ../spellcheck-MARKER/Holy-Bible---Dutch---Contemporary-Statenvertaling.nl
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Dutch---Leuvense-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Dutch---Leuvense-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Dutch---Leuvense-Bible.nl VS ../spellcheck-MARKER/Holy-Bible---Dutch---Leuvense-Bible.nl
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Dutch---Schrift.WORDS VS ../spellcheck-MARKER/Holy-Bible---Dutch---Schrift.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Dutch---Schrift.nl VS ../spellcheck-MARKER/Holy-Bible---Dutch---Schrift.nl
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Dutch---Simple-Statenvertaling.WORDS VS ../spellcheck-MARKER/Holy-Bible---Dutch---Simple-Statenvertaling.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Dutch---Simple-Statenvertaling.nl VS ../spellcheck-MARKER/Holy-Bible---Dutch---Simple-Statenvertaling.nl
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Dutch---Statenvertaling.WORDS VS ../spellcheck-MARKER/Holy-Bible---Dutch---Statenvertaling.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Dutch---Statenvertaling.nl VS ../spellcheck-MARKER/Holy-Bible---Dutch---Statenvertaling.nl
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Duya---Duya-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Duya---Duya-Bible.WORDS
@@ -921,6 +980,8 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---English---Literal-Standard.en VS ../spellcheck-MARKER/Holy-Bible---English---Literal-Standard.en
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---English---Living-Oracles-NT.WORDS VS ../spellcheck-MARKER/Holy-Bible---English---Living-Oracles-NT.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---English---Living-Oracles-NT.en VS ../spellcheck-MARKER/Holy-Bible---English---Living-Oracles-NT.en
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---English---Majority-Standard-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---English---Majority-Standard-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---English---Majority-Standard-Bible.en VS ../spellcheck-MARKER/Holy-Bible---English---Majority-Standard-Bible.en
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---English---Montgomery-NT.WORDS VS ../spellcheck-MARKER/Holy-Bible---English---Montgomery-NT.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---English---Montgomery-NT.en VS ../spellcheck-MARKER/Holy-Bible---English---Montgomery-NT.en
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---English---New-Heart-Aramaic.WORDS VS ../spellcheck-MARKER/Holy-Bible---English---New-Heart-Aramaic.WORDS
@@ -945,6 +1006,8 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---English---Open-English-Bible-US.en VS ../spellcheck-MARKER/Holy-Bible---English---Open-English-Bible-US.en
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---English---Orthodox-Jewish-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---English---Orthodox-Jewish-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---English---Orthodox-Jewish-Bible.en VS ../spellcheck-MARKER/Holy-Bible---English---Orthodox-Jewish-Bible.en
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---English---Plain-English-Version.WORDS VS ../spellcheck-MARKER/Holy-Bible---English---Plain-English-Version.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---English---Plain-English-Version.en VS ../spellcheck-MARKER/Holy-Bible---English---Plain-English-Version.en
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---English---Revised-Version.WORDS VS ../spellcheck-MARKER/Holy-Bible---English---Revised-Version.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---English---Revised-Version.en VS ../spellcheck-MARKER/Holy-Bible---English---Revised-Version.en
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---English---Rotherham-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---English---Rotherham-Bible.WORDS
@@ -1006,6 +1069,8 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Finnish---Open-Living-News.fi VS ../spellcheck-MARKER/Holy-Bible---Finnish---Open-Living-News.fi
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Flemish---Flemish-De-Jonge-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Flemish---Flemish-De-Jonge-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Flemish---Flemish-De-Jonge-Bible.nl VS ../spellcheck-MARKER/Holy-Bible---Flemish---Flemish-De-Jonge-Bible.nl
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---French---Bonnet-Bovet-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---French---Bonnet-Bovet-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---French---Bonnet-Bovet-Bible.fr VS ../spellcheck-MARKER/Holy-Bible---French---Bonnet-Bovet-Bible.fr
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---French---Free-for-the-World.WORDS VS ../spellcheck-MARKER/Holy-Bible---French---Free-for-the-World.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---French---Free-for-the-World.fr VS ../spellcheck-MARKER/Holy-Bible---French---Free-for-the-World.fr
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---French---French-Crampon-Bible-New.WORDS VS ../spellcheck-MARKER/Holy-Bible---French---French-Crampon-Bible-New.WORDS
@@ -1034,8 +1099,11 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---French---French-Stapfer-Bible.fr VS ../spellcheck-MARKER/Holy-Bible---French---French-Stapfer-Bible.fr
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---French---French-Synodale-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---French---French-Synodale-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---French---French-Synodale-Bible.fr VS ../spellcheck-MARKER/Holy-Bible---French---French-Synodale-Bible.fr
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---French---Geneva-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---French---Geneva-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---French---Geneva-Bible.fr VS ../spellcheck-MARKER/Holy-Bible---French---Geneva-Bible.fr
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---French---Vulgate-Glaire.WORDS VS ../spellcheck-MARKER/Holy-Bible---French---Vulgate-Glaire.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---French---Vulgate-Glaire.fr VS ../spellcheck-MARKER/Holy-Bible---French---Vulgate-Glaire.fr
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Gaanda---Gaanda-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Gaanda---Gaanda-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Gamit---Gamit-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Gamit---Gamit-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Gamo---Gamo-Bible-Latin.WORDS VS ../spellcheck-MARKER/Holy-Bible---Gamo---Gamo-Bible-Latin.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Gamo---Gamo-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Gamo---Gamo-Bible.WORDS
@@ -1065,6 +1133,12 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---German---German-Schlachter.de VS ../spellcheck-MARKER/Holy-Bible---German---German-Schlachter.de
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---German---German-Tafel-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---German---German-Tafel-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---German---German-Tafel-Bible.de VS ../spellcheck-MARKER/Holy-Bible---German---German-Tafel-Bible.de
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---German---Joseph-Franz-Allioli.WORDS VS ../spellcheck-MARKER/Holy-Bible---German---Joseph-Franz-Allioli.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---German---Joseph-Franz-Allioli.de VS ../spellcheck-MARKER/Holy-Bible---German---Joseph-Franz-Allioli.de
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---German---Open-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---German---Open-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---German---Open-Bible.de VS ../spellcheck-MARKER/Holy-Bible---German---Open-Bible.de
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---German---Zurich-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---German---Zurich-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---German---Zurich-Bible.de VS ../spellcheck-MARKER/Holy-Bible---German---Zurich-Bible.de
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Ghanongga---Kubokota-Adapt-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Ghanongga---Kubokota-Adapt-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Gikuyu---Kikuyu.WORDS VS ../spellcheck-MARKER/Holy-Bible---Gikuyu---Kikuyu.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Glavda---Glavda-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Glavda---Glavda-Bible.WORDS
@@ -1097,6 +1171,8 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Greek---Greek-STEPBible.grc VS ../spellcheck-MARKER/Holy-Bible---Greek---Greek-STEPBible.grc
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Greek---Greek-Scrivener.WORDS VS ../spellcheck-MARKER/Holy-Bible---Greek---Greek-Scrivener.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Greek---Greek-Scrivener.grc VS ../spellcheck-MARKER/Holy-Bible---Greek---Greek-Scrivener.grc
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Greek---Greek-Statistical-Koine.WORDS VS ../spellcheck-MARKER/Holy-Bible---Greek---Greek-Statistical-Koine.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Greek---Greek-Statistical-Koine.grc VS ../spellcheck-MARKER/Holy-Bible---Greek---Greek-Statistical-Koine.grc
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Greek---Greek-Statistical-Restoration.WORDS VS ../spellcheck-MARKER/Holy-Bible---Greek---Greek-Statistical-Restoration.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Greek---Greek-Statistical-Restoration.grc VS ../spellcheck-MARKER/Holy-Bible---Greek---Greek-Statistical-Restoration.grc
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Greek---Greek-Stephanus.WORDS VS ../spellcheck-MARKER/Holy-Bible---Greek---Greek-Stephanus.WORDS
@@ -1153,6 +1229,8 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Hindi---Contemporary.hi VS ../spellcheck-MARKER/Holy-Bible---Hindi---Contemporary.hi
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Hindi---Hindi-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Hindi---Hindi-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Hindi---Hindi-Bible.hi VS ../spellcheck-MARKER/Holy-Bible---Hindi---Hindi-Bible.hi
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Hona---Hwana-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Hona---Hwana-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Hre---Hre-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Hre---Hre-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Hruso---Hrusso-Angka-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Hruso---Hrusso-Angka-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Hungarian---Hungarian-Jewish-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Hungarian---Hungarian-Jewish-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Hungarian---Hungarian-Jewish-Bible.hu VS ../spellcheck-MARKER/Holy-Bible---Hungarian---Hungarian-Jewish-Bible.hu
@@ -1160,6 +1238,8 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Hungarian---Hungarian-Karoli.hu VS ../spellcheck-MARKER/Holy-Bible---Hungarian---Hungarian-Karoli.hu
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Hungarian---Magyar-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Hungarian---Magyar-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Hungarian---Magyar-Bible.hu VS ../spellcheck-MARKER/Holy-Bible---Hungarian---Magyar-Bible.hu
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Icelandic---Icelandic-316.WORDS VS ../spellcheck-MARKER/Holy-Bible---Icelandic---Icelandic-316.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Icelandic---Icelandic-316.is VS ../spellcheck-MARKER/Holy-Bible---Icelandic---Icelandic-316.is
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Icelandic---Open-Living-Word.WORDS VS ../spellcheck-MARKER/Holy-Bible---Icelandic---Open-Living-Word.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Icelandic---Open-Living-Word.is VS ../spellcheck-MARKER/Holy-Bible---Icelandic---Open-Living-Word.is
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Igbo---Igbo-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Igbo---Igbo-Bible.WORDS
@@ -1179,6 +1259,8 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Isanzu---Isanzu-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Isanzu---Isanzu-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Italian---Conferenza-Episcopale-Italiana.WORDS VS ../spellcheck-MARKER/Holy-Bible---Italian---Conferenza-Episcopale-Italiana.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Italian---Conferenza-Episcopale-Italiana.it VS ../spellcheck-MARKER/Holy-Bible---Italian---Conferenza-Episcopale-Italiana.it
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Italian---Freedom-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Italian---Freedom-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Italian---Freedom-Bible.it VS ../spellcheck-MARKER/Holy-Bible---Italian---Freedom-Bible.it
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Italian---Italian-Giovanni-Diodati-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Italian---Italian-Giovanni-Diodati-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Italian---Italian-Giovanni-Diodati-Bible.it VS ../spellcheck-MARKER/Holy-Bible---Italian---Italian-Giovanni-Diodati-Bible.it
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Italian---Italian-Riveduta-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Italian---Italian-Riveduta-Bible.WORDS
@@ -1273,6 +1355,7 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Myanmar---Myanmar-Burmese-Judson.WORDS VS ../spellcheck-MARKER/Holy-Bible---Myanmar---Myanmar-Burmese-Judson.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Naga-Pidgin---Nagamese-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Naga-Pidgin---Nagamese-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Naga-Tutsa---Tutsa-Naga-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Naga-Tutsa---Tutsa-Naga-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Nahali---Nahali-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Nahali---Nahali-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Ncane---Ncane-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Ncane---Ncane-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Ndebele---Accessible-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Ndebele---Accessible-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Ndebele---Ndebele-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Ndebele---Ndebele-Bible.WORDS
@@ -1302,14 +1385,16 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Panjabi---Punjabi-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Panjabi---Punjabi-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Panjabi---Punjabi-Bible.pa VS ../spellcheck-MARKER/Holy-Bible---Panjabi---Punjabi-Bible.pa
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Pengo---Pengo-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Pengo---Pengo-Bible.WORDS
-*** AION: DIFF REG: ../spellcheck/Holy-Bible---Persian---Old-Persion-Version-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Persian---Old-Persion-Version-Bible.WORDS
-*** AION: DIFF REG: ../spellcheck/Holy-Bible---Persian---Old-Persion-Version-Bible.fa VS ../spellcheck-MARKER/Holy-Bible---Persian---Old-Persion-Version-Bible.fa
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Persian---Old-Persian-Version-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Persian---Old-Persian-Version-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Persian---Old-Persian-Version-Bible.fa VS ../spellcheck-MARKER/Holy-Bible---Persian---Old-Persian-Version-Bible.fa
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Persian---Open-Contemporary.WORDS VS ../spellcheck-MARKER/Holy-Bible---Persian---Open-Contemporary.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Persian---Open-Contemporary.fa VS ../spellcheck-MARKER/Holy-Bible---Persian---Open-Contemporary.fa
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Pogolo---Pogoro-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Pogolo---Pogoro-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-New-Alphabet.WORDS VS ../spellcheck-MARKER/Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-New-Alphabet.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-Old-Alphabet.WORDS VS ../spellcheck-MARKER/Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-Old-Alphabet.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Polci---Polci-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Polci---Polci-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Polish---Jakub-Wujek-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Polish---Jakub-Wujek-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Polish---Jakub-Wujek-Bible.pl VS ../spellcheck-MARKER/Holy-Bible---Polish---Jakub-Wujek-Bible.pl
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Polish---Open-Access-Word-of-Life.WORDS VS ../spellcheck-MARKER/Holy-Bible---Polish---Open-Access-Word-of-Life.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Polish---Open-Access-Word-of-Life.pl VS ../spellcheck-MARKER/Holy-Bible---Polish---Open-Access-Word-of-Life.pl
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Polish---Polish-Gdansk.WORDS VS ../spellcheck-MARKER/Holy-Bible---Polish---Polish-Gdansk.WORDS
@@ -1324,12 +1409,15 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Portuguese---Biblia-Livre.pt_PT VS ../spellcheck-MARKER/Holy-Bible---Portuguese---Biblia-Livre.pt_PT
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Portuguese---Free-for-All.WORDS VS ../spellcheck-MARKER/Holy-Bible---Portuguese---Free-for-All.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Portuguese---Free-for-All.pt_PT VS ../spellcheck-MARKER/Holy-Bible---Portuguese---Free-for-All.pt_PT
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Portuguese---New-Open-Access.WORDS VS ../spellcheck-MARKER/Holy-Bible---Portuguese---New-Open-Access.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Portuguese---New-Open-Access.pt_PT VS ../spellcheck-MARKER/Holy-Bible---Portuguese---New-Open-Access.pt_PT
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Portuguese---Open-New-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Portuguese---Open-New-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Portuguese---Open-New-Bible.pt_PT VS ../spellcheck-MARKER/Holy-Bible---Portuguese---Open-New-Bible.pt_PT
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Portuguese---Portuguese-Trans-Trans.WORDS VS ../spellcheck-MARKER/Holy-Bible---Portuguese---Portuguese-Trans-Trans.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Portuguese---Portuguese-Trans-Trans.pt_PT VS ../spellcheck-MARKER/Holy-Bible---Portuguese---Portuguese-Trans-Trans.pt_PT
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Portuguese---World-Portuguese-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Portuguese---World-Portuguese-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Portuguese---World-Portuguese-Bible.pt_PT VS ../spellcheck-MARKER/Holy-Bible---Portuguese---World-Portuguese-Bible.pt_PT
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Potawatomi---Potawatomi-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Potawatomi---Potawatomi-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Powari---Powari-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Powari---Powari-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Rakhine---Rakhine-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Rakhine---Rakhine-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Rangi---Rangi-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Rangi---Rangi-Bible.WORDS
@@ -1343,8 +1431,6 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Romani-Vlax---Gurbet-Luke.WORDS VS ../spellcheck-MARKER/Holy-Bible---Romani-Vlax---Gurbet-Luke.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Romani-Vlax---Lovaric-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Romani-Vlax---Lovaric-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Romani-Vlax---Servi-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Romani-Vlax---Servi-Bible.WORDS
-*** AION: DIFF REG: ../spellcheck/Holy-Bible---Romanian---BTF-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Romanian---BTF-Bible.WORDS
-*** AION: DIFF REG: ../spellcheck/Holy-Bible---Romanian---BTF-Bible.ro VS ../spellcheck-MARKER/Holy-Bible---Romanian---BTF-Bible.ro
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Romanian---Bayash-Luke.WORDS VS ../spellcheck-MARKER/Holy-Bible---Romanian---Bayash-Luke.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Romanian---Bayash-Luke.ro VS ../spellcheck-MARKER/Holy-Bible---Romanian---Bayash-Luke.ro
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Romanian---Cyrillic.WORDS VS ../spellcheck-MARKER/Holy-Bible---Romanian---Cyrillic.WORDS
@@ -1354,6 +1440,8 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Romanian---Ludari-Luke.WORDS VS ../spellcheck-MARKER/Holy-Bible---Romanian---Ludari-Luke.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Romanian---Ludari-Luke.ro VS ../spellcheck-MARKER/Holy-Bible---Romanian---Ludari-Luke.ro
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Rote-Dela---Rote-Dela-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Rote-Dela---Rote-Dela-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Russian---Freedom-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Russian---Freedom-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Russian---Freedom-Bible.ru VS ../spellcheck-MARKER/Holy-Bible---Russian---Freedom-Bible.ru
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Russian---Russian-Synodal-Translation.WORDS VS ../spellcheck-MARKER/Holy-Bible---Russian---Russian-Synodal-Translation.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Russian---Russian-Synodal-Translation.ru VS ../spellcheck-MARKER/Holy-Bible---Russian---Russian-Synodal-Translation.ru
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Saafi-Saafi---Saafi-Saafi-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Saafi-Saafi---Saafi-Saafi-Bible.WORDS
@@ -1397,6 +1485,7 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Serbian---Serbian-ONST-Latin.sr VS ../spellcheck-MARKER/Holy-Bible---Serbian---Serbian-ONST-Latin.sr
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Setswana---Open-Tswana-Living.WORDS VS ../spellcheck-MARKER/Holy-Bible---Setswana---Open-Tswana-Living.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Setswana---Open-Tswana-Living.tn VS ../spellcheck-MARKER/Holy-Bible---Setswana---Open-Tswana-Living.tn
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Sgaw-Karen---Mason-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Sgaw-Karen---Mason-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Shi---Mashi-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Shi---Mashi-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Sholaga---Sholaga-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Sholaga---Sholaga-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Shona---Rakasununguka.WORDS VS ../spellcheck-MARKER/Holy-Bible---Shona---Rakasununguka.WORDS
@@ -1411,8 +1500,12 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Soli---Soli-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Soli---Soli-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Somali---Somali-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Somali---Somali-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Somau-Karia---Somau-Karia-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Somau-Karia---Somau-Karia-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Spanish---Biblia-Libre-Latino.WORDS VS ../spellcheck-MARKER/Holy-Bible---Spanish---Biblia-Libre-Latino.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Spanish---Biblia-Libre-Latino.es VS ../spellcheck-MARKER/Holy-Bible---Spanish---Biblia-Libre-Latino.es
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Spanish---Biblia-Platense-Straubinger.WORDS VS ../spellcheck-MARKER/Holy-Bible---Spanish---Biblia-Platense-Straubinger.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Spanish---Biblia-Platense-Straubinger.es VS ../spellcheck-MARKER/Holy-Bible---Spanish---Biblia-Platense-Straubinger.es
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Spanish---FelipeScioDeSanMiguel.WORDS VS ../spellcheck-MARKER/Holy-Bible---Spanish---FelipeScioDeSanMiguel.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Spanish---FelipeScioDeSanMiguel.es VS ../spellcheck-MARKER/Holy-Bible---Spanish---FelipeScioDeSanMiguel.es
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Spanish---Free-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Spanish---Free-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Spanish---Free-Bible.es VS ../spellcheck-MARKER/Holy-Bible---Spanish---Free-Bible.es
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Spanish---Free-for-the-World.WORDS VS ../spellcheck-MARKER/Holy-Bible---Spanish---Free-for-the-World.WORDS
@@ -1431,6 +1524,8 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Spanish---Sencillo-Bible.es VS ../spellcheck-MARKER/Holy-Bible---Spanish---Sencillo-Bible.es
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Spanish---Spanish-New-Open-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Spanish---Spanish-New-Open-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Spanish---Spanish-New-Open-Bible.es VS ../spellcheck-MARKER/Holy-Bible---Spanish---Spanish-New-Open-Bible.es
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Spanish---Torres-Amat-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Spanish---Torres-Amat-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Spanish---Torres-Amat-Bible.es VS ../spellcheck-MARKER/Holy-Bible---Spanish---Torres-Amat-Bible.es
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Swahili---Contemporary.WORDS VS ../spellcheck-MARKER/Holy-Bible---Swahili---Contemporary.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Swahili---Contemporary.sw VS ../spellcheck-MARKER/Holy-Bible---Swahili---Contemporary.sw
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Swahili---New-Swahili-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Swahili---New-Swahili-Bible.WORDS
@@ -1439,6 +1534,8 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Swahili---Swahili-Bible.sw VS ../spellcheck-MARKER/Holy-Bible---Swahili---Swahili-Bible.sw
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Swahili---Swahili-Open-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Swahili---Swahili-Open-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Swahili---Swahili-Open-Bible.sw VS ../spellcheck-MARKER/Holy-Bible---Swahili---Swahili-Open-Bible.sw
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Swedish---Swedish-Bible-1703.WORDS VS ../spellcheck-MARKER/Holy-Bible---Swedish---Swedish-Bible-1703.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Swedish---Swedish-Bible-1703.sv VS ../spellcheck-MARKER/Holy-Bible---Swedish---Swedish-Bible-1703.sv
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Swedish---Swedish-Bible-1873.WORDS VS ../spellcheck-MARKER/Holy-Bible---Swedish---Swedish-Bible-1873.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Swedish---Swedish-Bible-1873.sv VS ../spellcheck-MARKER/Holy-Bible---Swedish---Swedish-Bible-1873.sv
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Swedish---Swedish-Bible-1917.WORDS VS ../spellcheck-MARKER/Holy-Bible---Swedish---Swedish-Bible-1917.WORDS
@@ -1452,6 +1549,7 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Tagalog---Tagalog-Bible-Unlocked.WORDS VS ../spellcheck-MARKER/Holy-Bible---Tagalog---Tagalog-Bible-Unlocked.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Tagalog---Tagalog-Bible-Unlocked.tl VS ../spellcheck-MARKER/Holy-Bible---Tagalog---Tagalog-Bible-Unlocked.tl
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Tagin---Tagin-First-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Tagin---Tagin-First-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Tai---Tay-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Tai---Tay-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Tamil---Open-Contemporary.WORDS VS ../spellcheck-MARKER/Holy-Bible---Tamil---Open-Contemporary.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Tamil---Open-Contemporary.ta VS ../spellcheck-MARKER/Holy-Bible---Tamil---Open-Contemporary.ta
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Tamil---Tamil-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Tamil---Tamil-Bible.WORDS
@@ -1463,6 +1561,8 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Telugu---Telugu-Bible.te VS ../spellcheck-MARKER/Holy-Bible---Telugu---Telugu-Bible.te
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Telugu---Telugu-Open-Contemporary.WORDS VS ../spellcheck-MARKER/Holy-Bible---Telugu---Telugu-Open-Contemporary.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Telugu---Telugu-Open-Contemporary.te VS ../spellcheck-MARKER/Holy-Bible---Telugu---Telugu-Open-Contemporary.te
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Thai---Thai-Freedom-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Thai---Thai-Freedom-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Thai---Thai-Freedom-Bible.th VS ../spellcheck-MARKER/Holy-Bible---Thai---Thai-Freedom-Bible.th
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Tharu-Rana---Rana-Tharu-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Tharu-Rana---Rana-Tharu-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Thur---Leb-Thur-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Thur---Leb-Thur-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Tichurong---Tichurong-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Tichurong---Tichurong-Bible.WORDS
@@ -1470,6 +1570,10 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Tsakhur---Tsakhur-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Tsakhur---Tsakhur-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Tsikimba---Tsikimba-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Tsikimba---Tsikimba-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Tsishingini---Tsishingini-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Tsishingini---Tsishingini-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Tswana---Setswana-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Tswana---Setswana-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Tswana---Setswana-Bible.tn VS ../spellcheck-MARKER/Holy-Bible---Tswana---Setswana-Bible.tn
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Tswana---Setswana-Freedom-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Tswana---Setswana-Freedom-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Tswana---Setswana-Freedom-Bible.tn VS ../spellcheck-MARKER/Holy-Bible---Tswana---Setswana-Freedom-Bible.tn
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Turkish---Open-Basic-Turkish.WORDS VS ../spellcheck-MARKER/Holy-Bible---Turkish---Open-Basic-Turkish.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Turkish---Open-Basic-Turkish.tr VS ../spellcheck-MARKER/Holy-Bible---Turkish---Open-Basic-Turkish.tr
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Turkish---Turkish-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Turkish---Turkish-Bible.WORDS
@@ -1504,8 +1608,9 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Waddar---Waddar-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Waddar---Waddar-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Waja---Waja-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Waja---Waja-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Wolio---Kitabi-Momangkilona-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Wolio---Kitabi-Momangkilona-Bible.WORDS
-*** AION: DIFF REG: ../spellcheck/Holy-Bible---Yaka---Ivatan-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Yaka---Ivatan-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Yaka---Congo-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Yaka---Congo-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Yaka---Yaka-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Yaka---Yaka-Bible.WORDS
+*** AION: DIFF REG: ../spellcheck/Holy-Bible---Yale---Yale-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Yale---Yale-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Yalunka---Yalunka-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Yalunka---Yalunka-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Yamap---Yamap-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Yamap---Yamap-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Yansi---Yansi-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Yansi---Yansi-Bible.WORDS
@@ -1518,4 +1623,4 @@ Error: No word lists can be found for the language "ga".
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Zapotec-Loxicha---Loxicha-Zapotec-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Zapotec-Loxicha---Loxicha-Zapotec-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Zaramo---Kizalamo-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Zaramo---Kizalamo-Bible.WORDS
 *** AION: DIFF REG: ../spellcheck/Holy-Bible---Zinza---Zinza-Bible.WORDS VS ../spellcheck-MARKER/Holy-Bible---Zinza---Zinza-Bible.WORDS
-*** AION: LOOP DONE! Function=AION_LOOP_DIFF_DOIT Files processed=760
+*** AION: LOOP DONE! Function=AION_LOOP_DIFF_DOIT Files processed=812

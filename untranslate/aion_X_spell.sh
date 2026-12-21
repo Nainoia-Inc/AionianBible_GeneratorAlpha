@@ -696,6 +696,11 @@ system('wc -l ../spellcheck/Holy-Bible---Chin-Eastern-Khumi---Asang-Khongca-Bibl
 
 
 
+// SPELL CHECK: Holy-Bible---Chinese---World-Chinese-Bible (SKIP)
+
+
+
+
 // SPELL CHECK: Holy-Bible---Chin-Matu---Matupi-Chin-2019 (WORDS)
 system("cat ../www-stageresources/Holy-Bible---Chin-Matu---Matupi-Chin-2019---Source-Edition.noia | ".
 "perl -CS -pe 's/^#.*$/\\n/g' | ".
@@ -1068,6 +1073,38 @@ system('wc -l ../spellcheck/Holy-Bible---Dutch---Canisiusvertaling.nl');
 
 
 
+// SPELL CHECK: Holy-Bible---Dutch---Contemporary-Statenvertaling (nl)
+system("cat ../www-stageresources/Holy-Bible---Dutch---Contemporary-Statenvertaling---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Dutch---Contemporary-Statenvertaling.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Dutch---Contemporary-Statenvertaling.WORDS');
+system("cat ../spellcheck/Holy-Bible---Dutch---Contemporary-Statenvertaling.WORDS | ".
+"aspell list --lang=nl  ".
+"> ../spellcheck/Holy-Bible---Dutch---Contemporary-Statenvertaling.nl");
+system('wc -l ../spellcheck/Holy-Bible---Dutch---Contemporary-Statenvertaling.nl');
+
+
+
+
+// SPELL CHECK: Holy-Bible---Dutch---Leuvense-Bible (nl)
+system("cat ../www-stageresources/Holy-Bible---Dutch---Leuvense-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Dutch---Leuvense-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Dutch---Leuvense-Bible.WORDS');
+system("cat ../spellcheck/Holy-Bible---Dutch---Leuvense-Bible.WORDS | ".
+"aspell list --lang=nl  ".
+"> ../spellcheck/Holy-Bible---Dutch---Leuvense-Bible.nl");
+system('wc -l ../spellcheck/Holy-Bible---Dutch---Leuvense-Bible.nl');
+
+
+
+
 // SPELL CHECK: Holy-Bible---Dutch---Schrift (nl)
 system("cat ../www-stageresources/Holy-Bible---Dutch---Schrift---Source-Edition.noia | ".
 "perl -CS -pe 's/^#.*$/\\n/g' | ".
@@ -1080,6 +1117,22 @@ system("cat ../spellcheck/Holy-Bible---Dutch---Schrift.WORDS | ".
 "aspell list --lang=nl  ".
 "> ../spellcheck/Holy-Bible---Dutch---Schrift.nl");
 system('wc -l ../spellcheck/Holy-Bible---Dutch---Schrift.nl');
+
+
+
+
+// SPELL CHECK: Holy-Bible---Dutch---Simple-Statenvertaling (nl)
+system("cat ../www-stageresources/Holy-Bible---Dutch---Simple-Statenvertaling---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Dutch---Simple-Statenvertaling.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Dutch---Simple-Statenvertaling.WORDS');
+system("cat ../spellcheck/Holy-Bible---Dutch---Simple-Statenvertaling.WORDS | ".
+"aspell list --lang=nl  ".
+"> ../spellcheck/Holy-Bible---Dutch---Simple-Statenvertaling.nl");
+system('wc -l ../spellcheck/Holy-Bible---Dutch---Simple-Statenvertaling.nl');
 
 
 
@@ -1572,6 +1625,22 @@ system('wc -l ../spellcheck/Holy-Bible---English---LXX2012-U-S-English.en');
 
 
 
+// SPELL CHECK: Holy-Bible---English---Majority-Standard-Bible (en)
+system("cat ../www-stageresources/Holy-Bible---English---Majority-Standard-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---English---Majority-Standard-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---English---Majority-Standard-Bible.WORDS');
+system("cat ../spellcheck/Holy-Bible---English---Majority-Standard-Bible.WORDS | ".
+"aspell list --lang=en --personal=/home/inmoti55/public_html/domain.aionianbible.org/spellcheck/.aspell.en.pws ".
+"> ../spellcheck/Holy-Bible---English---Majority-Standard-Bible.en");
+system('wc -l ../spellcheck/Holy-Bible---English---Majority-Standard-Bible.en');
+
+
+
+
 // SPELL CHECK: Holy-Bible---English---Montgomery-NT (en)
 system("cat ../www-stageresources/Holy-Bible---English---Montgomery-NT---Source-Edition.noia | ".
 "perl -CS -pe 's/^#.*$/\\n/g' | ".
@@ -1760,6 +1829,22 @@ system("cat ../spellcheck/Holy-Bible---English---Orthodox-Jewish-Bible.WORDS | "
 "aspell list --lang=en --personal=/home/inmoti55/public_html/domain.aionianbible.org/spellcheck/.aspell.en.pws ".
 "> ../spellcheck/Holy-Bible---English---Orthodox-Jewish-Bible.en");
 system('wc -l ../spellcheck/Holy-Bible---English---Orthodox-Jewish-Bible.en');
+
+
+
+
+// SPELL CHECK: Holy-Bible---English---Plain-English-Version (en)
+system("cat ../www-stageresources/Holy-Bible---English---Plain-English-Version---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---English---Plain-English-Version.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---English---Plain-English-Version.WORDS');
+system("cat ../spellcheck/Holy-Bible---English---Plain-English-Version.WORDS | ".
+"aspell list --lang=en --personal=/home/inmoti55/public_html/domain.aionianbible.org/spellcheck/.aspell.en.pws ".
+"> ../spellcheck/Holy-Bible---English---Plain-English-Version.en");
+system('wc -l ../spellcheck/Holy-Bible---English---Plain-English-Version.en');
 
 
 
@@ -2264,6 +2349,22 @@ system('wc -l ../spellcheck/Holy-Bible---Flemish---Flemish-De-Jonge-Bible.nl');
 
 
 
+// SPELL CHECK: Holy-Bible---French---Bonnet-Bovet-Bible (fr)
+system("cat ../www-stageresources/Holy-Bible---French---Bonnet-Bovet-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---French---Bonnet-Bovet-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---French---Bonnet-Bovet-Bible.WORDS');
+system("cat ../spellcheck/Holy-Bible---French---Bonnet-Bovet-Bible.WORDS | ".
+"aspell list --lang=fr  ".
+"> ../spellcheck/Holy-Bible---French---Bonnet-Bovet-Bible.fr");
+system('wc -l ../spellcheck/Holy-Bible---French---Bonnet-Bovet-Bible.fr');
+
+
+
+
 // SPELL CHECK: Holy-Bible---French---Free-for-the-World (fr)
 system("cat ../www-stageresources/Holy-Bible---French---Free-for-the-World---Source-Edition.noia | ".
 "perl -CS -pe 's/^#.*$/\\n/g' | ".
@@ -2488,6 +2589,22 @@ system('wc -l ../spellcheck/Holy-Bible---French---French-Synodale-Bible.fr');
 
 
 
+// SPELL CHECK: Holy-Bible---French---Geneva-Bible (fr)
+system("cat ../www-stageresources/Holy-Bible---French---Geneva-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---French---Geneva-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---French---Geneva-Bible.WORDS');
+system("cat ../spellcheck/Holy-Bible---French---Geneva-Bible.WORDS | ".
+"aspell list --lang=fr  ".
+"> ../spellcheck/Holy-Bible---French---Geneva-Bible.fr");
+system('wc -l ../spellcheck/Holy-Bible---French---Geneva-Bible.fr');
+
+
+
+
 // SPELL CHECK: Holy-Bible---French---Vulgate-Glaire (fr)
 system("cat ../www-stageresources/Holy-Bible---French---Vulgate-Glaire---Source-Edition.noia | ".
 "perl -CS -pe 's/^#.*$/\\n/g' | ".
@@ -2500,6 +2617,18 @@ system("cat ../spellcheck/Holy-Bible---French---Vulgate-Glaire.WORDS | ".
 "aspell list --lang=fr  ".
 "> ../spellcheck/Holy-Bible---French---Vulgate-Glaire.fr");
 system('wc -l ../spellcheck/Holy-Bible---French---Vulgate-Glaire.fr');
+
+
+
+
+// SPELL CHECK: Holy-Bible---Gaanda---Gaanda-Bible (WORDS)
+system("cat ../www-stageresources/Holy-Bible---Gaanda---Gaanda-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Gaanda---Gaanda-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Gaanda---Gaanda-Bible.WORDS');
 
 
 
@@ -2760,6 +2889,54 @@ system("cat ../spellcheck/Holy-Bible---German---German-Tafel-Bible.WORDS | ".
 "aspell list --lang=de  ".
 "> ../spellcheck/Holy-Bible---German---German-Tafel-Bible.de");
 system('wc -l ../spellcheck/Holy-Bible---German---German-Tafel-Bible.de');
+
+
+
+
+// SPELL CHECK: Holy-Bible---German---Joseph-Franz-Allioli (de)
+system("cat ../www-stageresources/Holy-Bible---German---Joseph-Franz-Allioli---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---German---Joseph-Franz-Allioli.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---German---Joseph-Franz-Allioli.WORDS');
+system("cat ../spellcheck/Holy-Bible---German---Joseph-Franz-Allioli.WORDS | ".
+"aspell list --lang=de  ".
+"> ../spellcheck/Holy-Bible---German---Joseph-Franz-Allioli.de");
+system('wc -l ../spellcheck/Holy-Bible---German---Joseph-Franz-Allioli.de');
+
+
+
+
+// SPELL CHECK: Holy-Bible---German---Open-Bible (de)
+system("cat ../www-stageresources/Holy-Bible---German---Open-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---German---Open-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---German---Open-Bible.WORDS');
+system("cat ../spellcheck/Holy-Bible---German---Open-Bible.WORDS | ".
+"aspell list --lang=de  ".
+"> ../spellcheck/Holy-Bible---German---Open-Bible.de");
+system('wc -l ../spellcheck/Holy-Bible---German---Open-Bible.de');
+
+
+
+
+// SPELL CHECK: Holy-Bible---German---Zurich-Bible (de)
+system("cat ../www-stageresources/Holy-Bible---German---Zurich-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---German---Zurich-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---German---Zurich-Bible.WORDS');
+system("cat ../spellcheck/Holy-Bible---German---Zurich-Bible.WORDS | ".
+"aspell list --lang=de  ".
+"> ../spellcheck/Holy-Bible---German---Zurich-Bible.de");
+system('wc -l ../spellcheck/Holy-Bible---German---Zurich-Bible.de');
 
 
 
@@ -3040,6 +3217,22 @@ system("cat ../spellcheck/Holy-Bible---Greek---Greek-Scrivener.WORDS | ".
 "aspell list --lang=grc  ".
 "> ../spellcheck/Holy-Bible---Greek---Greek-Scrivener.grc");
 system('wc -l ../spellcheck/Holy-Bible---Greek---Greek-Scrivener.grc');
+
+
+
+
+// SPELL CHECK: Holy-Bible---Greek---Greek-Statistical-Koine (grc)
+system("cat ../www-stageresources/Holy-Bible---Greek---Greek-Statistical-Koine---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Greek---Greek-Statistical-Koine.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Greek---Greek-Statistical-Koine.WORDS');
+system("cat ../spellcheck/Holy-Bible---Greek---Greek-Statistical-Koine.WORDS | ".
+"aspell list --lang=grc  ".
+"> ../spellcheck/Holy-Bible---Greek---Greek-Statistical-Koine.grc");
+system('wc -l ../spellcheck/Holy-Bible---Greek---Greek-Statistical-Koine.grc');
 
 
 
@@ -3548,6 +3741,30 @@ system('wc -l ../spellcheck/Holy-Bible---Hindi---Hindi-Bible.hi');
 
 
 
+// SPELL CHECK: Holy-Bible---Hona---Hwana-Bible (WORDS)
+system("cat ../www-stageresources/Holy-Bible---Hona---Hwana-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Hona---Hwana-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Hona---Hwana-Bible.WORDS');
+
+
+
+
+// SPELL CHECK: Holy-Bible---Hre---Hre-Bible (WORDS)
+system("cat ../www-stageresources/Holy-Bible---Hre---Hre-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Hre---Hre-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Hre---Hre-Bible.WORDS');
+
+
+
+
 // SPELL CHECK: Holy-Bible---Hruso---Hrusso-Angka-Bible (WORDS)
 system("cat ../www-stageresources/Holy-Bible---Hruso---Hrusso-Angka-Bible---Source-Edition.noia | ".
 "perl -CS -pe 's/^#.*$/\\n/g' | ".
@@ -3604,6 +3821,22 @@ system("cat ../spellcheck/Holy-Bible---Hungarian---Magyar-Bible.WORDS | ".
 "aspell list --lang=hu  ".
 "> ../spellcheck/Holy-Bible---Hungarian---Magyar-Bible.hu");
 system('wc -l ../spellcheck/Holy-Bible---Hungarian---Magyar-Bible.hu');
+
+
+
+
+// SPELL CHECK: Holy-Bible---Icelandic---Icelandic-316 (is)
+system("cat ../www-stageresources/Holy-Bible---Icelandic---Icelandic-316---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Icelandic---Icelandic-316.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Icelandic---Icelandic-316.WORDS');
+system("cat ../spellcheck/Holy-Bible---Icelandic---Icelandic-316.WORDS | ".
+"aspell list --lang=is  ".
+"> ../spellcheck/Holy-Bible---Icelandic---Icelandic-316.is");
+system('wc -l ../spellcheck/Holy-Bible---Icelandic---Icelandic-316.is');
 
 
 
@@ -3780,6 +4013,22 @@ system('wc -l ../spellcheck/Holy-Bible---Italian---Conferenza-Episcopale-Italian
 
 
 
+// SPELL CHECK: Holy-Bible---Italian---Freedom-Bible (it)
+system("cat ../www-stageresources/Holy-Bible---Italian---Freedom-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Italian---Freedom-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Italian---Freedom-Bible.WORDS');
+system("cat ../spellcheck/Holy-Bible---Italian---Freedom-Bible.WORDS | ".
+"aspell list --lang=it  ".
+"> ../spellcheck/Holy-Bible---Italian---Freedom-Bible.it");
+system('wc -l ../spellcheck/Holy-Bible---Italian---Freedom-Bible.it');
+
+
+
+
 // SPELL CHECK: Holy-Bible---Italian---Italian-Giovanni-Diodati-Bible (it)
 system("cat ../www-stageresources/Holy-Bible---Italian---Italian-Giovanni-Diodati-Bible---Source-Edition.noia | ".
 "perl -CS -pe 's/^#.*$/\\n/g' | ".
@@ -3830,6 +4079,11 @@ system('wc -l ../spellcheck/Holy-Bible---Janji---Janji-Bible.WORDS');
 
 
 // SPELL CHECK: Holy-Bible---Japanese---Japanese-Electronic-Network-Bible (SKIP)
+
+
+
+
+// SPELL CHECK: Holy-Bible---Japanese---Japanese-Freedom-Bible (SKIP)
 
 
 
@@ -4769,6 +5023,18 @@ system('wc -l ../spellcheck/Holy-Bible---Naga-Tutsa---Tutsa-Naga-Bible.WORDS');
 
 
 
+// SPELL CHECK: Holy-Bible---Nahali---Nahali-Bible (WORDS)
+system("cat ../www-stageresources/Holy-Bible---Nahali---Nahali-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Nahali---Nahali-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Nahali---Nahali-Bible.WORDS');
+
+
+
+
 // SPELL CHECK: Holy-Bible---Ncane---Ncane-Bible (WORDS)
 system("cat ../www-stageresources/Holy-Bible---Ncane---Ncane-Bible---Source-Edition.noia | ".
 "perl -CS -pe 's/^#.*$/\\n/g' | ".
@@ -5077,18 +5343,18 @@ system('wc -l ../spellcheck/Holy-Bible---Pengo---Pengo-Bible.WORDS');
 
 
 
-// SPELL CHECK: Holy-Bible---Persian---Old-Persion-Version-Bible (fa)
-system("cat ../www-stageresources/Holy-Bible---Persian---Old-Persion-Version-Bible---Source-Edition.noia | ".
+// SPELL CHECK: Holy-Bible---Persian---Old-Persian-Version-Bible (fa)
+system("cat ../www-stageresources/Holy-Bible---Persian---Old-Persian-Version-Bible---Source-Edition.noia | ".
 "perl -CS -pe 's/^#.*$/\\n/g' | ".
 "perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
 "perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
 "sort | uniq ".
-"> ../spellcheck/Holy-Bible---Persian---Old-Persion-Version-Bible.WORDS");
-system('wc -l ../spellcheck/Holy-Bible---Persian---Old-Persion-Version-Bible.WORDS');
-system("cat ../spellcheck/Holy-Bible---Persian---Old-Persion-Version-Bible.WORDS | ".
+"> ../spellcheck/Holy-Bible---Persian---Old-Persian-Version-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Persian---Old-Persian-Version-Bible.WORDS');
+system("cat ../spellcheck/Holy-Bible---Persian---Old-Persian-Version-Bible.WORDS | ".
 "aspell list --lang=fa  ".
-"> ../spellcheck/Holy-Bible---Persian---Old-Persion-Version-Bible.fa");
-system('wc -l ../spellcheck/Holy-Bible---Persian---Old-Persion-Version-Bible.fa');
+"> ../spellcheck/Holy-Bible---Persian---Old-Persian-Version-Bible.fa");
+system('wc -l ../spellcheck/Holy-Bible---Persian---Old-Persian-Version-Bible.fa');
 
 
 
@@ -5153,6 +5419,22 @@ system("cat ../www-stageresources/Holy-Bible---Polci---Polci-Bible---Source-Edit
 "sort | uniq ".
 "> ../spellcheck/Holy-Bible---Polci---Polci-Bible.WORDS");
 system('wc -l ../spellcheck/Holy-Bible---Polci---Polci-Bible.WORDS');
+
+
+
+
+// SPELL CHECK: Holy-Bible---Polish---Jakub-Wujek-Bible (pl)
+system("cat ../www-stageresources/Holy-Bible---Polish---Jakub-Wujek-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Polish---Jakub-Wujek-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Polish---Jakub-Wujek-Bible.WORDS');
+system("cat ../spellcheck/Holy-Bible---Polish---Jakub-Wujek-Bible.WORDS | ".
+"aspell list --lang=pl  ".
+"> ../spellcheck/Holy-Bible---Polish---Jakub-Wujek-Bible.pl");
+system('wc -l ../spellcheck/Holy-Bible---Polish---Jakub-Wujek-Bible.pl');
 
 
 
@@ -5269,6 +5551,22 @@ system('wc -l ../spellcheck/Holy-Bible---Portuguese---Free-for-All.pt_PT');
 
 
 
+// SPELL CHECK: Holy-Bible---Portuguese---New-Open-Access (pt_PT)
+system("cat ../www-stageresources/Holy-Bible---Portuguese---New-Open-Access---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Portuguese---New-Open-Access.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Portuguese---New-Open-Access.WORDS');
+system("cat ../spellcheck/Holy-Bible---Portuguese---New-Open-Access.WORDS | ".
+"aspell list --lang=pt_PT  ".
+"> ../spellcheck/Holy-Bible---Portuguese---New-Open-Access.pt_PT");
+system('wc -l ../spellcheck/Holy-Bible---Portuguese---New-Open-Access.pt_PT');
+
+
+
+
 // SPELL CHECK: Holy-Bible---Portuguese---Open-New-Bible (pt_PT)
 system("cat ../www-stageresources/Holy-Bible---Portuguese---Open-New-Bible---Source-Edition.noia | ".
 "perl -CS -pe 's/^#.*$/\\n/g' | ".
@@ -5313,6 +5611,18 @@ system("cat ../spellcheck/Holy-Bible---Portuguese---World-Portuguese-Bible.WORDS
 "aspell list --lang=pt_PT  ".
 "> ../spellcheck/Holy-Bible---Portuguese---World-Portuguese-Bible.pt_PT");
 system('wc -l ../spellcheck/Holy-Bible---Portuguese---World-Portuguese-Bible.pt_PT');
+
+
+
+
+// SPELL CHECK: Holy-Bible---Potawatomi---Potawatomi-Bible (WORDS)
+system("cat ../www-stageresources/Holy-Bible---Potawatomi---Potawatomi-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Potawatomi---Potawatomi-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Potawatomi---Potawatomi-Bible.WORDS');
 
 
 
@@ -5401,22 +5711,6 @@ system("cat ../spellcheck/Holy-Bible---Romanian---Bayash-Luke.WORDS | ".
 "aspell list --lang=ro  ".
 "> ../spellcheck/Holy-Bible---Romanian---Bayash-Luke.ro");
 system('wc -l ../spellcheck/Holy-Bible---Romanian---Bayash-Luke.ro');
-
-
-
-
-// SPELL CHECK: Holy-Bible---Romanian---BTF-Bible (ro)
-system("cat ../www-stageresources/Holy-Bible---Romanian---BTF-Bible---Source-Edition.noia | ".
-"perl -CS -pe 's/^#.*$/\\n/g' | ".
-"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
-"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
-"sort | uniq ".
-"> ../spellcheck/Holy-Bible---Romanian---BTF-Bible.WORDS");
-system('wc -l ../spellcheck/Holy-Bible---Romanian---BTF-Bible.WORDS');
-system("cat ../spellcheck/Holy-Bible---Romanian---BTF-Bible.WORDS | ".
-"aspell list --lang=ro  ".
-"> ../spellcheck/Holy-Bible---Romanian---BTF-Bible.ro");
-system('wc -l ../spellcheck/Holy-Bible---Romanian---BTF-Bible.ro');
 
 
 
@@ -5561,6 +5855,22 @@ system("cat ../www-stageresources/Holy-Bible---Rote-Dela---Rote-Dela-Bible---Sou
 "sort | uniq ".
 "> ../spellcheck/Holy-Bible---Rote-Dela---Rote-Dela-Bible.WORDS");
 system('wc -l ../spellcheck/Holy-Bible---Rote-Dela---Rote-Dela-Bible.WORDS');
+
+
+
+
+// SPELL CHECK: Holy-Bible---Russian---Freedom-Bible (ru)
+system("cat ../www-stageresources/Holy-Bible---Russian---Freedom-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Russian---Freedom-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Russian---Freedom-Bible.WORDS');
+system("cat ../spellcheck/Holy-Bible---Russian---Freedom-Bible.WORDS | ".
+"aspell list --lang=ru  ".
+"> ../spellcheck/Holy-Bible---Russian---Freedom-Bible.ru");
+system('wc -l ../spellcheck/Holy-Bible---Russian---Freedom-Bible.ru');
 
 
 
@@ -6025,6 +6335,18 @@ system('wc -l ../spellcheck/Holy-Bible---Setswana---Open-Tswana-Living.tn');
 
 
 
+// SPELL CHECK: Holy-Bible---Sgaw-Karen---Mason-Bible (WORDS)
+system("cat ../www-stageresources/Holy-Bible---Sgaw-Karen---Mason-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Sgaw-Karen---Mason-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Sgaw-Karen---Mason-Bible.WORDS');
+
+
+
+
 // SPELL CHECK: Holy-Bible---Shi---Mashi-Bible (WORDS)
 system("cat ../www-stageresources/Holy-Bible---Shi---Mashi-Bible---Source-Edition.noia | ".
 "perl -CS -pe 's/^#.*$/\\n/g' | ".
@@ -6169,6 +6491,22 @@ system('wc -l ../spellcheck/Holy-Bible---Somau-Karia---Somau-Karia-Bible.WORDS')
 
 
 
+// SPELL CHECK: Holy-Bible---Spanish---Biblia-Libre-Latino (es)
+system("cat ../www-stageresources/Holy-Bible---Spanish---Biblia-Libre-Latino---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Spanish---Biblia-Libre-Latino.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Spanish---Biblia-Libre-Latino.WORDS');
+system("cat ../spellcheck/Holy-Bible---Spanish---Biblia-Libre-Latino.WORDS | ".
+"aspell list --lang=es  ".
+"> ../spellcheck/Holy-Bible---Spanish---Biblia-Libre-Latino.es");
+system('wc -l ../spellcheck/Holy-Bible---Spanish---Biblia-Libre-Latino.es');
+
+
+
+
 // SPELL CHECK: Holy-Bible---Spanish---Biblia-Platense-Straubinger (es)
 system("cat ../www-stageresources/Holy-Bible---Spanish---Biblia-Platense-Straubinger---Source-Edition.noia | ".
 "perl -CS -pe 's/^#.*$/\\n/g' | ".
@@ -6181,6 +6519,22 @@ system("cat ../spellcheck/Holy-Bible---Spanish---Biblia-Platense-Straubinger.WOR
 "aspell list --lang=es  ".
 "> ../spellcheck/Holy-Bible---Spanish---Biblia-Platense-Straubinger.es");
 system('wc -l ../spellcheck/Holy-Bible---Spanish---Biblia-Platense-Straubinger.es');
+
+
+
+
+// SPELL CHECK: Holy-Bible---Spanish---FelipeScioDeSanMiguel (es)
+system("cat ../www-stageresources/Holy-Bible---Spanish---FelipeScioDeSanMiguel---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Spanish---FelipeScioDeSanMiguel.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Spanish---FelipeScioDeSanMiguel.WORDS');
+system("cat ../spellcheck/Holy-Bible---Spanish---FelipeScioDeSanMiguel.WORDS | ".
+"aspell list --lang=es  ".
+"> ../spellcheck/Holy-Bible---Spanish---FelipeScioDeSanMiguel.es");
+system('wc -l ../spellcheck/Holy-Bible---Spanish---FelipeScioDeSanMiguel.es');
 
 
 
@@ -6329,6 +6683,22 @@ system('wc -l ../spellcheck/Holy-Bible---Spanish---Spanish-New-Open-Bible.es');
 
 
 
+// SPELL CHECK: Holy-Bible---Spanish---Torres-Amat-Bible (es)
+system("cat ../www-stageresources/Holy-Bible---Spanish---Torres-Amat-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Spanish---Torres-Amat-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Spanish---Torres-Amat-Bible.WORDS');
+system("cat ../spellcheck/Holy-Bible---Spanish---Torres-Amat-Bible.WORDS | ".
+"aspell list --lang=es  ".
+"> ../spellcheck/Holy-Bible---Spanish---Torres-Amat-Bible.es");
+system('wc -l ../spellcheck/Holy-Bible---Spanish---Torres-Amat-Bible.es');
+
+
+
+
 // SPELL CHECK: Holy-Bible---Swahili---Contemporary (sw)
 system("cat ../www-stageresources/Holy-Bible---Swahili---Contemporary---Source-Edition.noia | ".
 "perl -CS -pe 's/^#.*$/\\n/g' | ".
@@ -6405,6 +6775,22 @@ system("cat ../spellcheck/Holy-Bible---Swedish---Swedish-Bible.WORDS | ".
 "aspell list --lang=sv  ".
 "> ../spellcheck/Holy-Bible---Swedish---Swedish-Bible.sv");
 system('wc -l ../spellcheck/Holy-Bible---Swedish---Swedish-Bible.sv');
+
+
+
+
+// SPELL CHECK: Holy-Bible---Swedish---Swedish-Bible-1703 (sv)
+system("cat ../www-stageresources/Holy-Bible---Swedish---Swedish-Bible-1703---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Swedish---Swedish-Bible-1703.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Swedish---Swedish-Bible-1703.WORDS');
+system("cat ../spellcheck/Holy-Bible---Swedish---Swedish-Bible-1703.WORDS | ".
+"aspell list --lang=sv  ".
+"> ../spellcheck/Holy-Bible---Swedish---Swedish-Bible-1703.sv");
+system('wc -l ../spellcheck/Holy-Bible---Swedish---Swedish-Bible-1703.sv');
 
 
 
@@ -6509,6 +6895,18 @@ system('wc -l ../spellcheck/Holy-Bible---Tagin---Tagin-First-Bible.WORDS');
 
 
 
+// SPELL CHECK: Holy-Bible---Tai---Tay-Bible (WORDS)
+system("cat ../www-stageresources/Holy-Bible---Tai---Tay-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Tai---Tay-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Tai---Tay-Bible.WORDS');
+
+
+
+
 // SPELL CHECK: Holy-Bible---Tamil---Open-Contemporary (ta)
 system("cat ../www-stageresources/Holy-Bible---Tamil---Open-Contemporary---Source-Edition.noia | ".
 "perl -CS -pe 's/^#.*$/\\n/g' | ".
@@ -6609,6 +7007,22 @@ system('wc -l ../spellcheck/Holy-Bible---Telugu---Telugu-Open-Contemporary.te');
 
 
 
+// SPELL CHECK: Holy-Bible---Thai---Thai-Freedom-Bible (th)
+system("cat ../www-stageresources/Holy-Bible---Thai---Thai-Freedom-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Thai---Thai-Freedom-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Thai---Thai-Freedom-Bible.WORDS');
+system("cat ../spellcheck/Holy-Bible---Thai---Thai-Freedom-Bible.WORDS | ".
+"aspell list --lang=th  ".
+"> ../spellcheck/Holy-Bible---Thai---Thai-Freedom-Bible.th");
+system('wc -l ../spellcheck/Holy-Bible---Thai---Thai-Freedom-Bible.th');
+
+
+
+
 // SPELL CHECK: Holy-Bible---Tharu-Rana---Rana-Tharu-Bible (WORDS)
 system("cat ../www-stageresources/Holy-Bible---Tharu-Rana---Rana-Tharu-Bible---Source-Edition.noia | ".
 "perl -CS -pe 's/^#.*$/\\n/g' | ".
@@ -6689,6 +7103,38 @@ system("cat ../www-stageresources/Holy-Bible---Tsishingini---Tsishingini-Bible--
 "sort | uniq ".
 "> ../spellcheck/Holy-Bible---Tsishingini---Tsishingini-Bible.WORDS");
 system('wc -l ../spellcheck/Holy-Bible---Tsishingini---Tsishingini-Bible.WORDS');
+
+
+
+
+// SPELL CHECK: Holy-Bible---Tswana---Setswana-Bible (tn)
+system("cat ../www-stageresources/Holy-Bible---Tswana---Setswana-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Tswana---Setswana-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Tswana---Setswana-Bible.WORDS');
+system("cat ../spellcheck/Holy-Bible---Tswana---Setswana-Bible.WORDS | ".
+"aspell list --lang=tn  ".
+"> ../spellcheck/Holy-Bible---Tswana---Setswana-Bible.tn");
+system('wc -l ../spellcheck/Holy-Bible---Tswana---Setswana-Bible.tn');
+
+
+
+
+// SPELL CHECK: Holy-Bible---Tswana---Setswana-Freedom-Bible (tn)
+system("cat ../www-stageresources/Holy-Bible---Tswana---Setswana-Freedom-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Tswana---Setswana-Freedom-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Tswana---Setswana-Freedom-Bible.WORDS');
+system("cat ../spellcheck/Holy-Bible---Tswana---Setswana-Freedom-Bible.WORDS | ".
+"aspell list --lang=tn  ".
+"> ../spellcheck/Holy-Bible---Tswana---Setswana-Freedom-Bible.tn");
+system('wc -l ../spellcheck/Holy-Bible---Tswana---Setswana-Freedom-Bible.tn');
 
 
 
@@ -7029,14 +7475,14 @@ system('wc -l ../spellcheck/Holy-Bible---Wolio---Kitabi-Momangkilona-Bible.WORDS
 
 
 
-// SPELL CHECK: Holy-Bible---Yaka---Ivatan-Bible (WORDS)
-system("cat ../www-stageresources/Holy-Bible---Yaka---Ivatan-Bible---Source-Edition.noia | ".
+// SPELL CHECK: Holy-Bible---Yaka---Congo-Bible (WORDS)
+system("cat ../www-stageresources/Holy-Bible---Yaka---Congo-Bible---Source-Edition.noia | ".
 "perl -CS -pe 's/^#.*$/\\n/g' | ".
 "perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
 "perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
 "sort | uniq ".
-"> ../spellcheck/Holy-Bible---Yaka---Ivatan-Bible.WORDS");
-system('wc -l ../spellcheck/Holy-Bible---Yaka---Ivatan-Bible.WORDS');
+"> ../spellcheck/Holy-Bible---Yaka---Congo-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Yaka---Congo-Bible.WORDS');
 
 
 
@@ -7049,6 +7495,18 @@ system("cat ../www-stageresources/Holy-Bible---Yaka---Yaka-Bible---Source-Editio
 "sort | uniq ".
 "> ../spellcheck/Holy-Bible---Yaka---Yaka-Bible.WORDS");
 system('wc -l ../spellcheck/Holy-Bible---Yaka---Yaka-Bible.WORDS');
+
+
+
+
+// SPELL CHECK: Holy-Bible---Yale---Yale-Bible (WORDS)
+system("cat ../www-stageresources/Holy-Bible---Yale---Yale-Bible---Source-Edition.noia | ".
+"perl -CS -pe 's/^#.*$/\\n/g' | ".
+"perl -CS -pe 's/[[:space:][:punct:]]+/\\n/g' | ".
+"perl -CS -pe 's/^[[:space:][:digit:]]*$/\\n/g' | ".
+"sort | uniq ".
+"> ../spellcheck/Holy-Bible---Yale---Yale-Bible.WORDS");
+system('wc -l ../spellcheck/Holy-Bible---Yale---Yale-Bible.WORDS');
 
 
 
