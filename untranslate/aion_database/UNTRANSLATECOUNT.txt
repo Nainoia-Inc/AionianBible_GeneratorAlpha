@@ -1,6 +1,6 @@
 # File Name: UNTRANSLATECOUNT.txt
-# File Size: 54075       
-# File Date: 12/13/2026 00:31:34
+# File Size: 55405       
+# File Date: 12/19/2026 05:34:54
 # File Purpose: Supporting resource for the Aionian Bible project
 # File Location: https://resources.AionianBible.org
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
@@ -100,8 +100,10 @@ Holy-Bible---Dholuo---Dholuo-Bible	0	0	64	12	1	11	9	1	5	94	63	10	2	0	1	0	272	265
 Holy-Bible---Dombe---Dombe-Bible	0	0	0	12	1	11	9	1	5	94	63	10	2	0	1	0	208	201	200	0	64	0	1
 Holy-Bible---Dongxiang---Donxian-Bible	0	0	0	12	1	11	9	1	5	94	63	10	2	0	1	0	208	200	199	1	64	0	1
 Holy-Bible---Dutch---Canisiusvertaling	0	2	64	12	1	11	9	1	5	94	63	10	2	0	0	2	272	264	264	0	0	0	0
+Holy-Bible---Dutch---Contemporary-Statenvertaling	0	1	64	12	1	11	9	1	5	94	63	10	2	0	0	1	272	264	264	0	0	0	0
 Holy-Bible---Dutch---Leuvense-Bible	0	1	64	12	1	11	9	1	5	94	63	10	2	0	2	1	272	265	264	0	0	0	1
 Holy-Bible---Dutch---Schrift	0	1	64	12	1	11	9	1	5	94	63	10	2	0	1	1	272	265	264	0	0	0	1
+Holy-Bible---Dutch---Simple-Statenvertaling	0	3	64	12	1	11	9	1	5	94	63	10	2	0	0	3	272	264	264	0	0	0	0
 Holy-Bible---Dutch---Statenvertaling	0	1	64	12	1	11	9	1	5	94	63	10	2	0	1	1	272	265	264	0	0	0	1
 Holy-Bible---Duya---Duya-Bible	0	0	0	12	1	11	9	1	5	94	63	10	2	0	0	0	208	200	200	0	64	0	0
 Holy-Bible---Ekajuk---Ekajuk-Bible	0	0	10	12	1	11	9	1	5	91	60	10	2	0	0	0	212	204	204	0	60	0	0
@@ -196,6 +198,7 @@ Holy-Bible---French---French-Stapfer-Bible	17	0	0	12	1	11	9	1	5	94	63	10	2	0	0	0
 Holy-Bible---French---French-Synodale-Bible	27	0	15	12	1	11	9	1	5	94	63	10	2	0	0	0	223	215	215	0	49	0	0
 Holy-Bible---French---Geneva-Bible	8	0	0	12	1	11	9	1	5	94	63	10	2	0	0	0	208	200	200	0	64	0	0
 Holy-Bible---French---Vulgate-Glaire	76	3	64	12	1	11	9	1	5	94	63	10	2	0	2	3	272	265	264	0	0	0	1
+Holy-Bible---Gaanda---Gaanda-Bible	0	0	0	10	1	3	1	0	0	46	37	8	1	0	0	0	107	103	103	0	161	0	0
 Holy-Bible---Gamit---Gamit-Bible	0	0	0	12	1	11	9	1	4	93	63	10	2	0	1	0	206	198	197	3	64	0	1
 Holy-Bible---Gamo---Gamo-Bible	0	0	64	12	1	11	9	1	5	94	63	10	2	0	4	0	272	264	260	4	0	0	4
 Holy-Bible---Gamo---Gamo-Bible-Latin	0	0	64	12	1	11	9	1	5	94	63	10	2	0	4	0	272	264	260	4	0	0	4
@@ -214,6 +217,7 @@ Holy-Bible---German---German-Menge	11	0	64	12	1	11	9	1	5	94	63	10	2	0	0	0	272	26
 Holy-Bible---German---German-Reinhardt-Bible	0	0	0	11	0	4	1	0	0	26	24	10	0	0	1	0	76	72	71	0	193	0	1
 Holy-Bible---German---German-Schlachter	18	1	64	12	1	11	9	1	5	94	63	10	2	0	0	1	272	264	264	0	0	0	0
 Holy-Bible---German---German-Tafel-Bible	62	0	45	12	1	11	9	1	5	94	63	10	2	0	1	0	253	246	245	0	19	0	1
+Holy-Bible---German---Joseph-Franz-Allioli	75	6	64	12	1	11	9	1	5	94	63	10	2	0	0	6	272	264	264	0	0	0	0
 Holy-Bible---German---Open-Bible	10	0	20	10	1	5	1	0	0	53	42	10	1	0	0	0	143	137	137	0	47	80	0
 Holy-Bible---German---Zurich-Bible	12	0	64	12	1	11	9	1	5	94	63	10	2	0	0	0	272	264	264	0	0	0	0
 Holy-Bible---Ghanongga---Kubokota-Adapt-Bible	0	0	0	12	1	11	9	1	5	94	63	10	2	0	0	0	208	200	200	0	64	0	0
@@ -277,6 +281,7 @@ Holy-Bible---Hruso---Hrusso-Angka-Bible	0	0	0	1	0	2	1	0	0	6	4	2	0	0	0	0	16	15	15
 Holy-Bible---Hungarian---Hungarian-Jewish-Bible	0	0	64	0	0	0	0	0	0	0	0	0	0	0	0	0	64	64	64	0	200	0	0
 Holy-Bible---Hungarian---Hungarian-Karoli	14	2	64	12	1	11	9	1	5	94	63	10	2	0	1	2	272	265	264	0	0	0	1
 Holy-Bible---Hungarian---Magyar-Bible	4	0	0	12	1	11	9	1	5	94	63	10	2	0	1	0	208	201	200	0	64	0	1
+Holy-Bible---Icelandic---Icelandic-316	0	0	0	3	0	0	0	0	0	2	1	4	0	0	0	0	10	8	8	0	256	0	0
 Holy-Bible---Icelandic---Open-Living-Word	0	2	15	12	1	11	9	1	5	94	63	10	2	0	1	2	223	216	215	0	49	0	1
 Holy-Bible---Igbo---Igbo-Bible	0	1	64	12	1	11	9	1	5	94	63	10	2	0	0	1	272	264	264	0	0	0	0
 Holy-Bible---Ikizu---Ikizu-Bible	0	0	0	12	1	11	9	1	5	94	63	10	2	0	0	0	208	200	200	0	64	0	0
@@ -289,6 +294,7 @@ Holy-Bible---Indonesian---Simple	0	18	32	12	1	11	9	1	5	94	63	10	2	0	7	18	240	235
 Holy-Bible---Irish---Odomhnuill-Modern	0	0	0	1	0	2	1	0	0	6	3	2	0	0	0	0	15	14	14	0	250	0	0
 Holy-Bible---Isanzu---Isanzu-Bible	0	0	0	12	1	11	9	1	5	94	63	10	2	0	1	0	208	201	200	0	64	0	1
 Holy-Bible---Italian---Conferenza-Episcopale-Italiana	3	0	64	12	1	11	9	1	5	94	63	10	2	0	0	0	272	264	264	0	0	0	0
+Holy-Bible---Italian---Freedom-Bible	0	0	64	12	1	11	9	1	5	94	63	10	2	0	0	0	272	264	264	0	0	0	0
 Holy-Bible---Italian---Italian-Giovanni-Diodati-Bible	29	0	64	12	1	11	9	1	5	94	63	10	2	0	0	0	272	264	264	0	0	0	0
 Holy-Bible---Italian---Italian-Riveduta-Bible	0	0	64	12	1	11	9	1	5	94	63	10	2	0	0	0	272	264	264	0	0	0	0
 Holy-Bible---Janji---Janji-Bible	0	0	0	12	1	11	9	1	5	94	63	10	2	0	2	0	208	201	199	1	64	0	2
@@ -370,6 +376,7 @@ Holy-Bible---Myanmar---Burmese-Judson	0	0	64	12	1	11	9	1	5	94	63	10	2	0	15	0	272
 Holy-Bible---Myanmar---Myanmar-Burmese-Judson	0	0	64	12	1	11	9	1	5	94	63	10	2	0	2	0	272	265	263	1	0	0	2
 Holy-Bible---Naga-Pidgin---Nagamese-Bible	0	0	0	12	1	11	9	1	5	94	63	10	2	0	1	0	208	201	200	0	64	0	1
 Holy-Bible---Naga-Tutsa---Tutsa-Naga-Bible	0	0	0	12	1	11	9	1	5	93	62	12	2	0	2	0	208	200	199	1	64	0	1
+Holy-Bible---Nahali---Nahali-Bible	0	0	0	12	1	11	9	1	5	94	63	10	2	0	0	0	208	200	200	0	64	0	0
 Holy-Bible---Ncane---Ncane-Bible	0	0	0	12	1	11	9	1	5	94	63	10	2	0	1	0	208	200	199	1	64	0	1
 Holy-Bible---Ndebele---Accessible-Bible	0	3	64	12	1	11	9	1	5	94	63	10	2	0	0	3	272	264	264	0	0	0	0
 Holy-Bible---Ndebele---Ndebele-Bible	0	0	64	12	1	11	9	1	5	94	63	10	2	0	1	0	272	265	264	0	0	0	1
@@ -400,6 +407,7 @@ Holy-Bible---Pogolo---Pogoro-Bible	0	2	0	12	1	11	9	1	5	94	63	10	2	0	1	2	208	201	
 Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-New-Alphabet	0	0	15	12	1	11	9	1	5	94	63	10	2	0	1	0	223	216	215	0	49	0	1
 Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-Old-Alphabet	0	0	15	12	1	11	9	1	5	94	63	10	2	0	1	0	223	216	215	0	49	0	1
 Holy-Bible---Polci---Polci-Bible	0	0	0	12	0	7	1	0	0	50	36	10	0	0	0	0	116	111	111	0	153	0	0
+Holy-Bible---Polish---Jakub-Wujek-Bible	0	6	64	12	1	11	9	1	4	94	63	10	2	0	0	6	271	263	263	0	0	1	0
 Holy-Bible---Polish---Open-Access-Word-of-Life	0	2	0	12	1	11	9	1	5	93	62	12	2	0	3	2	208	200	198	2	64	0	2
 Holy-Bible---Polish---Polish-Gdansk	0	1	64	12	1	11	9	1	5	94	63	10	2	0	1	1	272	265	264	0	0	0	1
 Holy-Bible---Polish---Polish-Updated-Gdansk	0	1	64	12	1	11	9	1	5	94	63	10	2	0	1	1	272	265	264	0	0	0	1
@@ -430,6 +438,7 @@ Holy-Bible---Romanian---Cyrillic	0	0	64	12	1	11	9	1	5	94	63	10	2	0	1	0	272	265	2
 Holy-Bible---Romanian---Free-Bible	0	0	0	12	1	11	9	1	5	94	63	10	2	0	1	0	208	201	200	0	64	0	1
 Holy-Bible---Romanian---Ludari-Luke	0	0	0	1	0	2	1	0	0	6	3	2	0	0	0	0	15	14	14	0	250	0	0
 Holy-Bible---Rote-Dela---Rote-Dela-Bible	0	0	4	12	1	11	9	1	5	93	62	12	2	0	2	0	212	204	203	1	60	0	1
+Holy-Bible---Russian---Freedom-Bible	22	4	64	12	1	11	9	1	5	94	63	10	2	0	0	4	272	264	264	0	0	0	0
 Holy-Bible---Russian---Russian-Synodal-Translation	104	7	64	12	1	11	9	1	5	94	63	10	2	0	6	7	272	270	264	0	0	0	6
 Holy-Bible---Saafi-Saafi---Saafi-Saafi-Bible	0	0	5	12	1	11	9	1	5	94	63	10	2	0	1	0	213	205	204	1	59	0	1
 Holy-Bible---Safwa---Safwa-Bible	0	0	0	12	1	11	9	1	5	94	63	10	2	0	1	0	208	201	200	0	64	0	1
@@ -490,6 +499,7 @@ Holy-Bible---Spanish---Reina-Valera-NT-1858	36	0	0	12	1	11	9	1	5	94	63	10	2	0	1	
 Holy-Bible---Spanish---Sagradas-Escrituras-1569	69	1	64	12	1	11	9	1	5	94	63	10	2	0	1	1	272	265	264	0	0	0	1
 Holy-Bible---Spanish---Sencillo-Bible	35	0	64	12	1	11	9	1	5	94	63	10	2	0	1	0	272	265	264	0	0	0	1
 Holy-Bible---Spanish---Spanish-New-Open-Bible	58	4	64	12	1	11	9	1	5	94	62	10	2	0	4	4	271	263	259	5	0	0	4
+Holy-Bible---Spanish---Torres-Amat-Bible	108	5	64	12	1	11	9	1	5	94	63	10	2	0	0	5	272	264	264	0	0	0	0
 Holy-Bible---Swahili---Contemporary	41	3	64	12	1	11	9	1	5	94	63	10	2	0	0	3	272	264	264	0	0	0	0
 Holy-Bible---Swahili---New-Swahili-Bible	59	0	64	12	1	11	9	1	5	94	63	10	2	0	0	0	272	264	264	0	0	0	0
 Holy-Bible---Swahili---Swahili-Bible	21	2	0	12	1	11	9	1	5	93	63	10	2	0	0	2	207	199	199	1	64	0	0
@@ -503,6 +513,7 @@ Holy-Bible---Tagakaulo---Tagakaulo-Bible	0	0	0	11	1	11	9	1	5	94	63	10	2	0	0	0	20
 Holy-Bible---Tagalog---Tagalog-Bible-1905	0	0	64	12	1	11	9	1	5	94	63	10	2	0	0	0	272	264	264	0	0	0	0
 Holy-Bible---Tagalog---Tagalog-Bible-Unlocked	0	0	64	12	1	11	9	1	5	94	63	10	2	0	0	0	272	264	264	0	0	0	0
 Holy-Bible---Tagin---Tagin-First-Bible	0	0	0	12	1	11	9	1	5	94	63	10	2	0	1	0	208	201	200	0	64	0	1
+Holy-Bible---Tai---Tay-Bible	0	0	0	12	1	11	8	1	5	89	62	10	2	0	0	0	201	193	193	0	64	7	0
 Holy-Bible---Tamil---Open-Contemporary	0	2	64	12	1	11	9	1	5	94	63	10	2	0	1	2	272	265	264	0	0	0	1
 Holy-Bible---Tamil---Tamil-Bible	0	0	64	12	1	11	9	1	5	94	62	10	2	0	22	0	271	275	264	0	0	0	11
 Holy-Bible---Tarok---Tarok-Nigeria-Bible	0	0	9	1	1	3	1	0	0	54	37	0	2	0	0	0	108	108	108	0	156	0	0
@@ -518,6 +529,8 @@ Holy-Bible---Tongan---Revised-West-Version	0	0	64	12	1	11	9	1	5	94	63	10	2	0	1	0
 Holy-Bible---Tsakhur---Tsakhur-Bible	0	0	12	8	0	2	0	0	0	18	21	4	0	0	0	0	65	63	63	0	193	8	0
 Holy-Bible---Tsikimba---Tsikimba-Bible	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	263	0	0
 Holy-Bible---Tsishingini---Tsishingini-Bible	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	2	2	2	0	262	0	0
+Holy-Bible---Tswana---Setswana-Bible	0	0	0	3	0	0	0	0	0	2	1	4	0	0	0	0	10	8	8	0	256	0	0
+Holy-Bible---Tswana---Setswana-Freedom-Bible	0	0	0	11	0	4	1	0	0	26	24	10	0	0	0	0	76	71	71	0	193	0	0
 Holy-Bible---Turkish---Open-Basic-Turkish	0	0	0	12	1	11	9	1	5	94	63	10	2	0	0	0	208	200	200	0	64	0	0
 Holy-Bible---Turkish---Turkish-Bible	0	0	64	12	1	11	9	1	5	94	63	10	2	0	0	0	272	264	264	0	0	0	0
 Holy-Bible---Twi---Akuapem-Twi-Bible	0	2	64	12	1	11	9	1	5	94	63	10	2	0	1	2	272	265	264	0	0	0	1
@@ -545,6 +558,7 @@ Holy-Bible---Waja---Waja-Bible	0	0	0	8	0	2	0	0	0	15	19	0	0	0	0	0	44	44	44	0	220	
 Holy-Bible---Wolio---Kitabi-Momangkilona-Bible	0	0	19	12	0	11	8	1	5	71	46	10	0	0	1	0	183	175	174	1	89	0	1
 Holy-Bible---Yaka---Congo-Bible	0	0	0	12	1	11	9	1	5	94	63	10	2	0	0	0	208	200	200	0	64	0	0
 Holy-Bible---Yaka---Yaka-Bible	0	0	0	12	1	7	2	0	0	71	55	10	1	0	0	0	159	154	154	0	110	0	0
+Holy-Bible---Yale---Yale-Bible	0	0	0	5	0	2	1	0	0	8	4	6	0	0	0	0	26	23	23	0	240	1	0
 Holy-Bible---Yalunka---Yalunka-Bible	0	0	64	12	1	11	9	1	5	94	63	10	2	0	0	0	272	264	264	0	0	0	0
 Holy-Bible---Yamap---Yamap-Bible	0	0	0	11	0	4	1	0	0	16	9	6	0	0	0	0	47	44	44	0	220	0	0
 Holy-Bible---Yansi---Yansi-Bible	0	0	0	12	1	11	9	1	5	94	63	10	2	0	0	0	208	200	200	0	64	0	0

@@ -1,6 +1,6 @@
 # File Name: IVERSE.txt
-# File Size: 1249265     
-# File Date: 12/13/2026 01:05:39
+# File Size: 1276143     
+# File Date: 12/19/2026 06:11:09
 # File Purpose: Supporting resource for the Aionian Bible project
 # File Location: https://resources.AionianBible.org
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
@@ -797,6 +797,15 @@ Holy-Bible---Dutch---Canisiusvertaling	EXO-013-017	Exodus 13:17	Nadat Farao het 
 Holy-Bible---Dutch---Canisiusvertaling	MAR-010-045	Markus 10:45	Ook de Mensenzoon is niet gekomen om gediend te worden, maar om te dienen, en zijn leven te geven tot losprijs voor velen.
 Holy-Bible---Dutch---Canisiusvertaling	ROM-001-001	Romeinen 1:1	Paulus, dienaar van Christus Jesus, geroepen als apostel en bestemd voor het Evangelie van God,
 Holy-Bible---Dutch---Canisiusvertaling	MAT-028-019	Mattheüs 28:19	Gaat dus heen; onderwijst alle volken, doopt ze in de naam van den Vader en van den Zoon en van den Heiligen Geest,
+Holy-Bible---Dutch---Contemporary-Statenvertaling	JOH-003-016	Johannes 3:16	Want zo lief heeft God de wereld gehad, dat Hij Zijn eniggeboren Zoon gegeven heeft, opdat een ieder die in Hem gelooft, niet verderft, maar het eeuwige leven heeft.
+Holy-Bible---Dutch---Contemporary-Statenvertaling	GEN-003-024	Genesis 3:24	En Hij dreef de mens uit; en plaatste cherubim tegen het oosten van de hof van Eden, en een vlammig lemmer van een zwaard, dat zich omkeerde, om te bewaren de weg van de boom van het leven.
+Holy-Bible---Dutch---Contemporary-Statenvertaling	LUK-023-034	Lukas 23:34	En Jezus zei: Vader, vergeef het hun; want zij weten niet, wat zij doen. En zij verdeelden Zijn kleren, en wierpen het lot.
+Holy-Bible---Dutch---Contemporary-Statenvertaling	REV-021-002	Openbaring 21:2-3	En ik, Johannes, zag de heilige stad, het nieuwe Jeruzalem, neerdalend van God uit de hemel, toebereid als een bruid, die voor haar man versierd is. En ik hoorde een luide stem uit de hemel, die zei: Zie, de tabernakel van God is bij de mensen, en Hij zal bij hen wonen, en zij zullen Zijn volk zijn, en God Zelf zal bij hen en hun God zijn.
+Holy-Bible---Dutch---Contemporary-Statenvertaling	HEB-011-008	Hebreeën 11:8	Door het geloof is Abraham, toen hij geroepen werd, gehoorzaam geweest, om uit te gaan naar de plaats, die hij tot een erfdeel ontvangen zou; en hij is uitgegaan, zonder te weten, waar hij komen zou.
+Holy-Bible---Dutch---Contemporary-Statenvertaling	EXO-013-017	Exodus 13:17	En het is gebeurd, toen Farao het volk had laten trekken, zo leidde hen God niet op de weg van het land van de Filistijnen, hoewel die nader was; want God zei: Dat het volk er geen spijt van krijgt, als zij de strijd zien zouden, en terugkeren naar Egypte.
+Holy-Bible---Dutch---Contemporary-Statenvertaling	MAR-010-045	Markus 10:45.0000	Want ook de Zoon des mensen is niet gekomen om gediend te worden, maar om te dienen, en Zijn ziel te geven tot een losprijs voor velen.
+Holy-Bible---Dutch---Contemporary-Statenvertaling	ROM-001-001	Romeinen 1:1	Paulus, een dienaar van Jezus Christus, een geroepen apostel, afgezonderd tot het Evangelie van God,
+Holy-Bible---Dutch---Contemporary-Statenvertaling	MAT-028-019	Mattheüs 28:19	Ga dan heen, onderwijs al de volken, en doop hen in de Naam van de Vader, en van de Zoon, en van de Heilige Geest; en leer hen onderhouden alles, wat Ik u geboden heb.
 Holy-Bible---Dutch---Leuvense-Bible	JOH-003-016	Johannes 3:16	Want alsoe lief heeft Godt die werelt ghehadt dat hy sijnen eenighen sone ghegheuen heeft op dat alle die in hem ghelooft niet en vergae, maer hebbe dat eewich leuen.
 Holy-Bible---Dutch---Leuvense-Bible	GEN-003-024	Genesis 3:24	ende hy heeft Adam daer wt gheworpen, ende heeft voert paradijs der weelden ghestelt Cherubim, ende een vlammich sweert licht om keeren, om te bewaren den wech totten boom des leuens.
 Holy-Bible---Dutch---Leuvense-Bible	LUK-023-034	Lukas 23:34	Maer Iesus seyde, Vader vergheuet hen, want sij en weeten niet wat sij doen. Maer sij deylende sijn cleederen hebben loten gheworpen.
@@ -815,6 +824,15 @@ Holy-Bible---Dutch---Schrift	EXO-013-017	Exodus 13:17	En het is geschied, toen F
 Holy-Bible---Dutch---Schrift	MAR-010-045	Markus 10:45	Want ook de Zoon des mensen is niet gekomen om gediend te worden, maar om te dienen, en Zijn ziel te geven tot een rantsoen voor velen.
 Holy-Bible---Dutch---Schrift	ROM-001-001	Romeinen 1:1	Paulus, een dienstknecht van Jezus Christus, een geroepen apostel, afgezonderd tot het Evangelie van God,
 Holy-Bible---Dutch---Schrift	MAT-028-019	Mattheüs 28:19	Gaat dan henen, onderwijst al de volken, dezelve dopende in den Naam des Vaders, en des Zoons, en des Heiligen Geestes;
+Holy-Bible---Dutch---Simple-Statenvertaling	JOH-003-016	Johannes 3:16	Want God had de wereld zo lief dat Hij Zijn enige Zoon gaf. Hij deed dat zodat iedereen die in Hem gelooft niet verloren zal gaan, maar eeuwig leven zal hebben.
+Holy-Bible---Dutch---Simple-Statenvertaling	GEN-003-024	Genesis 3:24	God verdreef de mens. Ten oosten van de tuin van Eden plaatste Hij cherubs en een vlammend zwaard dat heen en weer draaide. Zo liet Hij de weg naar de boom van het leven bewaken.
+Holy-Bible---Dutch---Simple-Statenvertaling	LUK-023-034	Lukas 23:34	Jezus zei: Vader, vergeef het hun, want zij weten niet wat zij doen. Zij verdeelden Zijn kleren door erom te loten.
+Holy-Bible---Dutch---Simple-Statenvertaling	REV-021-002	Openbaring 21:2-3	En ik, Johannes, zag de heilige stad, het nieuwe Jeruzalem, uit de hemel neerdalen van God. Zij was klaargemaakt als een bruid die zich mooi gemaakt heeft voor haar man. En ik hoorde een luide stem uit de hemel zeggen: Kijk, de tent van God is bij de mensen. Hij zal bij hen wonen en zij zullen Zijn volk zijn. God Zelf zal bij hen zijn en hun God zijn.
+Holy-Bible---Dutch---Simple-Statenvertaling	HEB-011-008	Hebreeën 11:8	Door het geloof is Abraham gehoorzaam geweest toen hij geroepen werd. Hij ging weg naar de plaats die hij als erfenis zou krijgen, en hij wist niet waar hij zou komen.
+Holy-Bible---Dutch---Simple-Statenvertaling	EXO-013-017	Exodus 13:17	Toen Farao het volk had laten gaan, leidde God hen niet via het land van de Filistijnen, hoewel die route korter was. God zei namelijk: Als het volk de strijd ziet, krijgt het misschien spijt en keert het terug naar Egypte.
+Holy-Bible---Dutch---Simple-Statenvertaling	MAR-010-045	Markus 10:45.0000	Ook de Mensenzoon kwam niet om gediend te worden, maar om te dienen. Hij kwam om Zijn leven te geven als losprijs voor velen.
+Holy-Bible---Dutch---Simple-Statenvertaling	ROM-001-001	Romeinen 1:1	Van Paulus, dienaar van Jezus Christus. Ik ben geroepen als apostel en afgezonderd voor het evangelie van God.
+Holy-Bible---Dutch---Simple-Statenvertaling	MAT-028-019	Mattheüs 28:19	Ga daarom op weg en onderwijs alle volken. Doop hen in de naam van de Vader, de Zoon en de Heilige Geest.
 Holy-Bible---Dutch---Statenvertaling	JOH-003-016	Johannes 3:16	Want alzo lief heeft God de wereld gehad, dat Hij Zijn eniggeboren Zoon gegeven heeft, opdat een iegelijk die in Hem gelooft, niet verderve, maar het eeuwige leven hebbe.
 Holy-Bible---Dutch---Statenvertaling	GEN-003-024	Genesis 3:24	En Hij dreef de mens uit; en stelde cherubim tegen het oosten des hofs van Eden, en een vlammig lemmer eens zwaards, dat zich omkeerde, om te bewaren den weg van den boom des levens.
 Holy-Bible---Dutch---Statenvertaling	LUK-023-034	Lukas 23:34	En Jezus zeide: Vader, vergeef het hun; want zij weten niet, wat zij doen. En verdelende Zijn klederen, wierpen zij het lot.
@@ -1661,6 +1679,15 @@ Holy-Bible---French---Vulgate-Glaire	EXO-013-017	Exode 13:17	Or, quand Pharaon e
 Holy-Bible---French---Vulgate-Glaire	MAR-010-045	Marc 10:45	Car le Fils de l’homme même n’est pas venu pour être servi, mais pour servir, et donner sa vie pour la rédemption d’un grand nombre.
 Holy-Bible---French---Vulgate-Glaire	ROM-001-001	Romains 1:1	Paul, serviteur de Jésus-Christ, appelé à l’apostolat, choisi pour l’Évangile de Dieu,
 Holy-Bible---French---Vulgate-Glaire	MAT-028-019	Matthieu 28:19	Allez donc, enseignez toutes les nations, les baptisant au nom du Père, et du Fils, et du Saint-Esprit;
+Holy-Bible---Gaanda---Gaanda-Bible	JOH-003-016	Yohanna 3:16	“Kǝthlǝm yah Farta heshi kaan, fǝrkan Wanɗengthlutiyan, kǝthlǝm thla fǝrchǝ kit kǝ anchi kǝ saa ɓahtǝha wa. Kǝ mbǝs tǝ shishingndǝ kǝ kwekichi.
+Holy-Bible---Gaanda---Gaanda-Bible	GEN-003-024		
+Holy-Bible---Gaanda---Gaanda-Bible	LUK-023-034		
+Holy-Bible---Gaanda---Gaanda-Bible	REV-021-002		 
+Holy-Bible---Gaanda---Gaanda-Bible	HEB-011-008		
+Holy-Bible---Gaanda---Gaanda-Bible	EXO-013-017		
+Holy-Bible---Gaanda---Gaanda-Bible	MAR-010-045	Maruku 10:45.0000	Kǝthlǝm chǝka Waˈi Nefa, ngga ɓechan kǝthlǝm kǝ chan fee tar mafa kǝta wa. Paɗ ɓechan kǝthlǝm kǝ chan tǝ nafchǝ tar mafa kǝta, kǝ fǝr tǝ shishingndiyan kǝthlǝm kǝ pǝltǝ nafchi terchan hur ɓǝɓifechˈyanda.”
+Holy-Bible---Gaanda---Gaanda-Bible	ROM-001-001	Romawecha 1:1	Yara ndiktǝɗiya ɓechan mǝɗi Bulus, mafati Yesu Kǝristi, thla ˈya fee ndi kǝ chok kǝ tatǝ kimshaˈyan. Paɗ tataˈan, kǝthlǝm ɓas ndiktǝ Farta.
+Holy-Bible---Gaanda---Gaanda-Bible	MAT-028-019	Matiyu 28:19	Kǝthlǝm ndaˈan ɗama kǝmɗi nafchi heshi nat kǝ ɗǝfwun tandǝ kǝ chok ndǝ kǝ kǝmsichinchi. Kǝnowun chan tandǝ baptisma hur thlǝm Chinda, tǝ yi Wanan, tǝ yi Shemeti thla chiɗchiɗ.
 Holy-Bible---Gamit---Gamit-Bible	JOH-003-016	યોહાન 3:16	“પોરમેહેરે દુનિયા લોકહાવોય ઓહડા મહાન પ્રેમ કોઅયા, યા લીદે ચ્યા યોકને-યોક પોહાલ બલિદાન કોઇ દેનો, યાહાટી કા જીં કાદાં માઅહું ચ્ચાવોય બોરહો કોઅહે, ચ્યા નાશ નાંય ઓઅય, બાકી ચ્યાલ અનંતજીવન મીળે.
 Holy-Bible---Gamit---Gamit-Bible	GEN-003-024		
 Holy-Bible---Gamit---Gamit-Bible	LUK-023-034	લુક 23:34	તોવે ઈસુવે આખ્યાં, “આબા, ચ્યાહાન માફ કોઓ, કાહાકા ચ્યા કાય કોઅતા ચ્યા જાંએત નાંય” ચ્યા ફાડકે વાટી લા હાટી ચ્યાહાય ચિઠ્ઠી ટાકી.
@@ -1731,7 +1758,7 @@ Holy-Bible---German---German-Albrecht	REV-021-002	Offenbarung 21:2-3	Darauf sah 
 Holy-Bible---German---German-Albrecht	HEB-011-008	Hebraeer 11:8	Im Glauben folgte Abraham dem göttlichen Befehl, auszuziehen an einen Ort, den er zum Erbe empfangen sollte; und er zog aus, ohne zu wissen, wohin.
 Holy-Bible---German---German-Albrecht	EXO-013-017		
 Holy-Bible---German---German-Albrecht	MAR-010-045	Markus 10:45	Denn auch der Menschensohn ist nicht gekommen, um sich dienen zu lassen, sondern um selbst zu dienen und sein Leben dahinzugeben als Lösegeld für viele."
-Holy-Bible---German---German-Albrecht	ROM-001-001	Roemers 1:1	Paulus, ein Knecht Jesu Christ, berufen zum Apostel und auserkoren, um Gottes Frohe Botschaft zu verkünden. —
+Holy-Bible---German---German-Albrecht	ROM-001-001	Roemer 1:1	Paulus, ein Knecht Jesu Christ, berufen zum Apostel und auserkoren, um Gottes Frohe Botschaft zu verkünden. —
 Holy-Bible---German---German-Albrecht	MAT-028-019	Matthaeus 28:19	So geht denn hin und sammelt mir aus allen Völkern Jünger: führt sie durch die Taufe in die Gemeinschaft des Vaters, des Sohnes und des Heiligen Geistes
 Holy-Bible---German---German-Elberfelder-1871	JOH-003-016	Johannes 3:16	Denn also hat Gott die Welt geliebt, daß er seinen eingeborenen Sohn gab, auf daß jeder, der an ihn glaubt, nicht verloren gehe, sondern ewiges Leben habe.
 Holy-Bible---German---German-Elberfelder-1871	GEN-003-024	1 Mose 3:24	und er trieb den Menschen aus und ließ lagern gegen Osten vom Garten Eden die Cherubim und die Flamme des kreisenden Schwertes, um den Weg zum Baume des Lebens zu bewahren.
@@ -1740,7 +1767,7 @@ Holy-Bible---German---German-Elberfelder-1871	REV-021-002	Offenbarung 21:2-3	Und
 Holy-Bible---German---German-Elberfelder-1871	HEB-011-008	Hebraeer 11:8	Durch Glauben war Abraham, als er gerufen wurde, gehorsam, auszuziehen an den Ort, den er zum Erbteil empfangen sollte; und er zog aus, nicht wissend, wohin er komme.
 Holy-Bible---German---German-Elberfelder-1871	EXO-013-017	2 Mose 13:17	Und es geschah, als der Pharao das Volk ziehen ließ, da führte Gott sie nicht den Weg durch das Land der Philister, wiewohl er nahe war; denn Gott sprach: Damit es das Volk nicht gereue, wenn sie den Streit sehen, und sie nicht nach Ägypten zurückkehren.
 Holy-Bible---German---German-Elberfelder-1871	MAR-010-045	Markus 10:45	Denn auch der Sohn des Menschen ist nicht gekommen, um bedient zu werden, sondern um zu dienen und sein Leben zu geben als Lösegeld für viele.
-Holy-Bible---German---German-Elberfelder-1871	ROM-001-001	Roemers 1:1	Paulus, Knecht [O. Sklave; so auch später] Jesu Christi, berufener Apostel, abgesondert zum Evangelium Gottes
+Holy-Bible---German---German-Elberfelder-1871	ROM-001-001	Roemer 1:1	Paulus, Knecht [O. Sklave; so auch später] Jesu Christi, berufener Apostel, abgesondert zum Evangelium Gottes
 Holy-Bible---German---German-Elberfelder-1871	MAT-028-019	Matthaeus 28:19	Gehet nun hin und machet alle Nationen zu Jüngern, und taufet sie auf den Namen des Vaters und des Sohnes und des Heiligen Geistes,
 Holy-Bible---German---German-Elberfelder-1905	JOH-003-016	Johannes 3:16	Denn also hat Gott die Welt geliebt, daß er seinen eingeborenen Sohn gab, auf daß jeder, der an ihn glaubt, nicht verloren gehe, sondern ewiges Leben habe.
 Holy-Bible---German---German-Elberfelder-1905	GEN-003-024	1 Mose 3:24	und er trieb den Menschen aus und ließ lagern gegen Osten vom Garten Eden die Cherubim und die Flamme des kreisenden Schwertes, um den Weg zum Baume des Lebens zu bewahren.
@@ -1749,7 +1776,7 @@ Holy-Bible---German---German-Elberfelder-1905	REV-021-002	Offenbarung 21:2-3	Und
 Holy-Bible---German---German-Elberfelder-1905	HEB-011-008	Hebraeer 11:8	Durch Glauben war Abraham, als er gerufen wurde, gehorsam, auszuziehen an den Ort, den er zum Erbteil empfangen sollte; und er zog aus, ohne zu wissen, wohin er komme.
 Holy-Bible---German---German-Elberfelder-1905	EXO-013-017	2 Mose 13:17	Und es geschah, als der Pharao das Volk ziehen ließ, da führte Gott sie nicht den Weg durch das Land der Philister, wiewohl er nahe war; denn Gott sprach: Damit es das Volk nicht gereue, wenn sie den Streit sehen, und sie nicht nach Ägypten zurückkehren.
 Holy-Bible---German---German-Elberfelder-1905	MAR-010-045	Markus 10:45	Denn auch der Sohn des Menschen ist nicht gekommen, um bedient zu werden, sondern um zu dienen und sein Leben zu geben als Lösegeld für viele.
-Holy-Bible---German---German-Elberfelder-1905	ROM-001-001	Roemers 1:1	Paulus, Knecht Jesu Christi, berufener Apostel, abgesondert zum Evangelium Gottes
+Holy-Bible---German---German-Elberfelder-1905	ROM-001-001	Roemer 1:1	Paulus, Knecht Jesu Christi, berufener Apostel, abgesondert zum Evangelium Gottes
 Holy-Bible---German---German-Elberfelder-1905	MAT-028-019	Matthaeus 28:19	Gehet [nun] hin und machet alle Nationen zu Jüngern, und taufet sie auf den Namen des Vaters und des Sohnes und des Heiligen Geistes,
 Holy-Bible---German---German-Katholiche-Riessler	JOH-003-016	Johannes 3:16	So sehr hat Gott die Welt geliebt, daß er seinen eingebornen Sohn hingab, damit, wer immer an ihn glaubt, nicht verlorengehe, vielmehr ewiges Leben habe.
 Holy-Bible---German---German-Katholiche-Riessler	GEN-003-024	1 Mose 3:24	So verstieß er den Menschen und lagerte östlich von Edens Garten Cherube und die zuckende Schwertflamme, um den Weg zum Lebensbaum zu bewachen.
@@ -1758,7 +1785,7 @@ Holy-Bible---German---German-Katholiche-Riessler	REV-021-002	Offenbarung 21:2-3	
 Holy-Bible---German---German-Katholiche-Riessler	HEB-011-008	Hebraeer 11:8	Im Glauben gehorchte Abraham dem Ruf, in ein Land zu ziehen, das er als Erbe erhalten sollte, und so zog er aus und wußte nicht, wohin er käme.
 Holy-Bible---German---German-Katholiche-Riessler	EXO-013-017	2 Mose 13:17	Als Pharao das Volk entließ, führte es Gott nicht den Weg nach dem Philisterland, der doch der nächste war. Denn Gott sprach: "Daß es nicht das Volk gereue, wenn es Kämpfe sähe, und dann nach Ägypten wieder wollte!"
 Holy-Bible---German---German-Katholiche-Riessler	MAR-010-045	Markus 10:45	wie auch der Menschensohn nicht gekommen ist, bedient zu werden, vielmehr zu dienen, ja, sein Leben hinzuopfern als Lösegeld für viele."
-Holy-Bible---German---German-Katholiche-Riessler	ROM-001-001	Roemers 1:1	Paulus, Knecht Christi Jesu, berufen zum Apostel und auserkoren für das Evangelium Gottes,
+Holy-Bible---German---German-Katholiche-Riessler	ROM-001-001	Roemer 1:1	Paulus, Knecht Christi Jesu, berufen zum Apostel und auserkoren für das Evangelium Gottes,
 Holy-Bible---German---German-Katholiche-Riessler	MAT-028-019	Matthaeus 28:19	Darum gehet hin und lehret alle Völker: Tauft sie im Namen des Vaters und des Sohnes und des heiligen Geistes
 Holy-Bible---German---German-Kautzsch-Weizsacker	JOH-003-016	Johannes 3:16	Denn also hat Gott die Welt geliebt, dass er seinen einzigen Sohn gab, damit jeder, der an ihn glaubt, nicht verloren gehe, sondern ewiges Leben habe.
 Holy-Bible---German---German-Kautzsch-Weizsacker	GEN-003-024	1 Mose 3:24	Da trieb er den Menschen aus und ließ östlich vom Garten Eden die Kerube sich lagern und die Flamme des zuckenden Schwerts, um den Weg zum Baume des Lebens zu bewachen.
@@ -1767,7 +1794,7 @@ Holy-Bible---German---German-Kautzsch-Weizsacker	REV-021-002	Offenbarung 21:2-3	
 Holy-Bible---German---German-Kautzsch-Weizsacker	HEB-011-008	Hebraeer 11:8	Durch Glauben berufen gehorchte Abraham, auszuziehen an einen Ort, den er zum Erbe empfangen sollte, und zog hinaus, ohne zu wissen wohin.
 Holy-Bible---German---German-Kautzsch-Weizsacker	EXO-013-017	2 Mose 13:17	Als aber der Pharao das Volk hatte ziehen lassen, führte sie Gott nicht auf dem Wege nach dem Lande der Philister, obwohl dies der nächste gewesen wäre; denn Gott dachte: es könnte das Volk reuen, wenn es Kämpfe zu bestehen hätte, und sie könnten nach Ägypten zurückkehren wollen;
 Holy-Bible---German---German-Kautzsch-Weizsacker	MAR-010-045	Markus 10:45	Denn auch der Sohn des Menschen ist nicht gekommen sich dienen zu lassen, sondern zu dienen und zu geben sein Leben zum Lösegeld für Viele.
-Holy-Bible---German---German-Kautzsch-Weizsacker	ROM-001-001	Roemers 1:1	Paulus, Knecht Jesus Christus', berufener Apostel, auserkoren für die Verkündigung des Evangeliums Gottes,
+Holy-Bible---German---German-Kautzsch-Weizsacker	ROM-001-001	Roemer 1:1	Paulus, Knecht Jesus Christus', berufener Apostel, auserkoren für die Verkündigung des Evangeliums Gottes,
 Holy-Bible---German---German-Kautzsch-Weizsacker	MAT-028-019	Matthaeus 28:19	Gehet hin und werbet alle Völker, durch die Taufe auf den Namen des Vaters, und des Sohnes und des heiligen Geistes,
 Holy-Bible---German---German-Luther-Bible-1545	JOH-003-016	Johannes 3:16	Also hat Gott die Welt geliebet, daß er seinen eingeborenen Sohn gab, auf daß alle, die an ihn glauben, nicht verloren werden, sondern das ewige Leben haben.
 Holy-Bible---German---German-Luther-Bible-1545	GEN-003-024	1 Mose 3:24	und trieb Adam aus und lagerte vor den Garten Eden den Cherub mit einem bloßen hauenden Schwert, zu bewahren den Weg zu dem Baum des Lebens.
@@ -1776,7 +1803,7 @@ Holy-Bible---German---German-Luther-Bible-1545	REV-021-002	Offenbarung 21:2-3	Un
 Holy-Bible---German---German-Luther-Bible-1545	HEB-011-008	Hebraeer 11:8	Durch den Glauben ward gehorsam Abraham, da er berufen ward, auszugehen in das Land, das er ererben sollte; und ging aus und wußte nicht, wo er hinkäme.
 Holy-Bible---German---German-Luther-Bible-1545	EXO-013-017	2 Mose 13:17	Da nun Pharao das Volk gelassen hatte, führete sie Gott nicht auf die Straße durch der Philister Land, die am nächsten war; denn Gott gedachte, es möchte das Volk gereuen, wenn sie den Streit sahen, und wieder nach Ägypten umkehren.
 Holy-Bible---German---German-Luther-Bible-1545	MAR-010-045	Markus 10:45	Denn auch des Menschen Sohn ist nicht kommen, daß er sich dienen lasse, sondern daß er diene und gebe sein Leben zur Bezahlung für viele.
-Holy-Bible---German---German-Luther-Bible-1545	ROM-001-001	Roemers 1:1	Paulus, ein Knecht Jesu Christi, berufen zum Apostel, ausgesondert, zu predigen das Evangelium Gottes,
+Holy-Bible---German---German-Luther-Bible-1545	ROM-001-001	Roemer 1:1	Paulus, ein Knecht Jesu Christi, berufen zum Apostel, ausgesondert, zu predigen das Evangelium Gottes,
 Holy-Bible---German---German-Luther-Bible-1545	MAT-028-019	Matthaeus 28:19	Darum gehet hin und lehret alle Völker und taufet sie im Namen des Vaters und des Sohnes und des Heiligen Geistes!
 Holy-Bible---German---German-Luther-Bible-1912	JOH-003-016	Johannes 3:16	Also hat Gott die Welt geliebt, daß er seinen eingeborenen Sohn gab, auf daß alle, die an ihn glauben, nicht verloren werden, sondern das ewige Leben haben.
 Holy-Bible---German---German-Luther-Bible-1912	GEN-003-024	1 Mose 3:24	und trieb Adam aus und lagerte vor den Garten Eden die Cherubim mit dem bloßen, hauenden Schwert, zu bewahren den Weg zu dem Baum des Lebens.
@@ -1785,7 +1812,7 @@ Holy-Bible---German---German-Luther-Bible-1912	REV-021-002	Offenbarung 21:2-3	Un
 Holy-Bible---German---German-Luther-Bible-1912	HEB-011-008	Hebraeer 11:8	Durch den Glauben ward gehorsam Abraham, da er berufen ward, auszugehen in das Land, das er ererben sollte; und ging aus und wußte nicht wo er hinkäme.
 Holy-Bible---German---German-Luther-Bible-1912	EXO-013-017	2 Mose 13:17	Da nun Pharao das Volk gelassen hatte, führte sie Gott nicht auf der Straße durch der Philister Land, die am nächsten war; denn Gott gedachte es möchte das Volk gereuen, wenn sie den Streit sähen, und sie möchten wieder nach Ägypten umkehren.
 Holy-Bible---German---German-Luther-Bible-1912	MAR-010-045	Markus 10:45	Denn auch des Menschen Sohn ist nicht gekommen, daß er sich dienen lasse, sondern daß er diene und gebe sein Leben zur Bezahlung für viele.
-Holy-Bible---German---German-Luther-Bible-1912	ROM-001-001	Roemers 1:1	Paulus, ein Knecht Jesu Christi, berufen zum Apostel, ausgesondert, zu predigen das Evangelium Gottes,
+Holy-Bible---German---German-Luther-Bible-1912	ROM-001-001	Roemer 1:1	Paulus, ein Knecht Jesu Christi, berufen zum Apostel, ausgesondert, zu predigen das Evangelium Gottes,
 Holy-Bible---German---German-Luther-Bible-1912	MAT-028-019	Matthaeus 28:19	Darum gehet hin und lehret alle Völker und taufet sie im Namen des Vaters und des Sohnes und des heiligen Geistes,
 Holy-Bible---German---German-Menge	JOH-003-016	Johannes 3:16	Denn so sehr hat Gott die Welt geliebt, daß er seinen eingeborenen Sohn hingegeben hat, damit alle, die an ihn glauben, nicht verloren gehen, sondern ewiges Leben haben.
 Holy-Bible---German---German-Menge	GEN-003-024	1 Mose 3:24	und als er den Menschen hinausgetrieben hatte, ließ er östlich vom Garten Eden die Cherube sich lagern und die Flamme des kreisenden Schwertes, damit sie den Zugang zum Baume des Lebens bewachten.
@@ -1794,7 +1821,7 @@ Holy-Bible---German---German-Menge	REV-021-002	Offenbarung 21:2-3	Und ich sah di
 Holy-Bible---German---German-Menge	HEB-011-008	Hebraeer 11:8	Durch Glauben leistete Abraham dem Ruf Folge, der ihn in ein Land ziehen hieß, das er zum Erbbesitz empfangen sollte: er wanderte aus, ohne zu wissen wohin.
 Holy-Bible---German---German-Menge	EXO-013-017	2 Mose 13:17	Als nun der Pharao das Volk hatte ziehen lassen, führte Gott sie nicht in der Richtung nach dem Lande der Philister, obgleich dies der nächste Weg gewesen wäre; denn Gott dachte: Das Volk könnte es sich gereuen lassen, wenn es Krieg in Aussicht hätte, und möchte wieder nach Ägypten zurückkehren.
 Holy-Bible---German---German-Menge	MAR-010-045	Markus 10:45	denn auch der Menschensohn ist nicht (dazu) gekommen, um sich bedienen zu lassen, sondern um selbst zu dienen und sein Leben als Lösegeld für viele hinzugeben.«
-Holy-Bible---German---German-Menge	ROM-001-001	Roemers 1:1	Ich, Paulus, ein Knecht Christi Jesu, bin durch Berufung zum Apostel ausgesondert, die Heilsbotschaft Gottes zu verkündigen,
+Holy-Bible---German---German-Menge	ROM-001-001	Roemer 1:1	Ich, Paulus, ein Knecht Christi Jesu, bin durch Berufung zum Apostel ausgesondert, die Heilsbotschaft Gottes zu verkündigen,
 Holy-Bible---German---German-Menge	MAT-028-019	Matthaeus 28:19	Darum gehet hin und macht alle Völker zu (meinen) Jüngern: tauft sie auf den Namen des Vaters, des Sohnes und des heiligen Geistes
 Holy-Bible---German---German-Reinhardt-Bible	JOH-003-016	Johannes 3:16	Denn also hat Gott die Welt geliebt, daß er (ihr) seinen eingeborenen Sohn gab, auf daß jeder, der an ihn glaubt, nicht verloren werde, sondern ewiges Leben habe.
 Holy-Bible---German---German-Reinhardt-Bible	GEN-003-024		
@@ -1812,7 +1839,7 @@ Holy-Bible---German---German-Schlachter	REV-021-002	Offenbarung 21:2-3	Und ich s
 Holy-Bible---German---German-Schlachter	HEB-011-008	Hebraeer 11:8	Durch Glauben gehorchte Abraham, als er berufen wurde, nach einem Ort auszuziehen, den er zum Erbteil empfangen sollte; und er zog aus, ohne zu wissen, wohin er komme.
 Holy-Bible---German---German-Schlachter	EXO-013-017	2 Mose 13:17	Als nun der Pharao das Volk gehen ließ, führte sie Gott nicht auf die Straße durch der Philister Land, wiewohl sie die nächste war; denn Gott gedachte, es möchte das Volk gereuen, wenn es Krieg sähe, und möchte wieder nach Ägypten umkehren.
 Holy-Bible---German---German-Schlachter	MAR-010-045	Markus 10:45	Denn auch des Menschen Sohn ist nicht gekommen, um sich bedienen zu lassen, sondern um zu dienen und sein Leben zu geben als Lösegeld für viele.
-Holy-Bible---German---German-Schlachter	ROM-001-001	Roemers 1:1	Paulus, Knecht Jesu Christi, berufener Apostel, ausgesondert zum Evangelium Gottes,
+Holy-Bible---German---German-Schlachter	ROM-001-001	Roemer 1:1	Paulus, Knecht Jesu Christi, berufener Apostel, ausgesondert zum Evangelium Gottes,
 Holy-Bible---German---German-Schlachter	MAT-028-019	Matthaeus 28:19	Gehet hin und machet zu Jüngern alle Völker, indem ihr sie taufet auf den Namen des Vaters und des Sohnes und des heiligen Geistes
 Holy-Bible---German---German-Tafel-Bible	JOH-003-016	Johannes 3:16	Denn also hat Gott die Welt geliebt, daß Er Seinen eingeborenen Sohn gab, auf daß jeder, der an Ihn glaubt, nicht verloren werde, sondern das ewige Leben habe.
 Holy-Bible---German---German-Tafel-Bible	GEN-003-024	1 Mose 3:24	Und Er trieb den Menschen fort, und ließ vom Osten an dem Garten Eden die Cherube wohnen und die Flamme des sich wendenden Schwertes, um den Weg zum Baume des Lebens zu hüten.
@@ -1821,8 +1848,17 @@ Holy-Bible---German---German-Tafel-Bible	REV-021-002	Offenbarung 21:2-3	Und ich,
 Holy-Bible---German---German-Tafel-Bible	HEB-011-008	Hebraeer 11:8	Durch den Glauben gehorchte Abraham, da er berufen ward auszuziehen in das Land, das er als Erbe überkommen sollte, und er zog aus und wußte nicht, wohin er käme.
 Holy-Bible---German---German-Tafel-Bible	EXO-013-017	2 Mose 13:17	Und es geschah, als Pharao das Volk entließ, daß Gott sie nicht auf dem Weg zu der Philister Land, weil er nahe war, führte; denn Gott sprach: Das Volk möchte sich es gereuen lassen, wenn es Streit sieht, und wieder nach Ägypten zurückkehren.
 Holy-Bible---German---German-Tafel-Bible	MAR-010-045	Markus 10:45	Denn auch des Menschen Sohn ist nicht gekommen, Sich dienen zu lassen, sondern zu dienen und Seine Seele zu geben für viele zur Lösung.
-Holy-Bible---German---German-Tafel-Bible	ROM-001-001	Roemers 1:1	Paulus, ein Knecht Jesu Christi, zum Apostel berufen, ausgesondert zum Evangelium Gottes.
+Holy-Bible---German---German-Tafel-Bible	ROM-001-001	Roemer 1:1	Paulus, ein Knecht Jesu Christi, zum Apostel berufen, ausgesondert zum Evangelium Gottes.
 Holy-Bible---German---German-Tafel-Bible	MAT-028-019	Matthaeus 28:19	Darum gehet hin und macht zu Jüngern alle Völkerschaften und taufet sie im Namen des Vaters und des Sohnes und des Heiligen Geistes.
+Holy-Bible---German---Joseph-Franz-Allioli	JOH-003-016	Johannes 3:16	Denn also hat Gott die Welt geliebt, daß er seinen eingebornen Sohn hingab, damit Alle, die an ihn glauben, nicht verloren gehen, sondern das ewige Leben haben.
+Holy-Bible---German---Joseph-Franz-Allioli	GEN-003-024	1 Mose 3:24	Also trieb Gott Adam hinaus, und setzte vor den Lustgarten die Cherubim mit dem feurigen zuckenden Schwerte, zu bewahren den Weg zum Baume des Lebens.
+Holy-Bible---German---Joseph-Franz-Allioli	LUK-023-034	Lukas 23:34	Jesus aber sprach: Vater, vergib ihnen; denn sie wissen nicht, was sie thun. Und sie theilten seine Kleider unter sich, und warfen das Loos darüber.
+Holy-Bible---German---Joseph-Franz-Allioli	REV-021-002	Offenbarung 21:2-3	Und ich, Joannes, sah die heilige Stadt, das neue Jerusalem, herabsteigen von Gott aus dem Himmel, zubereitet, wie eine Braut für ihren Bräutigam geschmückt ist. Und ich hörte eine starke Stimme vom Throne, die sprach: Siehe die Hütte Gottes bei den Menschen: er wird bei ihnen wohnen, und sie werden sein Volk seyn, und er, Gott selbst mit ihnen wird ihr Gott seyn.
+Holy-Bible---German---Joseph-Franz-Allioli	HEB-011-008	Hebraeer 11:8	Durch den Glauben gehorchte jener, der Abraham genannt wird, auszuwandern nach dem Orte, welchen er zum Erbe erhalten sollte: und er wanderte aus, ohne zu wissen, wohin er käme.
+Holy-Bible---German---Joseph-Franz-Allioli	EXO-013-017	2 Mose 13:17	Und als Pharao das Volk ziehen ließ, führte Gott sie nicht auf dem Wege nach dem Lande der Philister, welches der nächste war: denn er gedachte, es möchte das Volk gereuen, wenn es Krieg gegen sich entstehen sähe, und möchte wieder zurückkehren nach Aegypten:
+Holy-Bible---German---Joseph-Franz-Allioli	MAR-010-045	Markus 10:45.0000	denn auch der Menschensohn ist nicht gekommen, sich bedienen zu lassen, sondern daß er diene, und sein Leben zur Erlösung hingebe für Viele.
+Holy-Bible---German---Joseph-Franz-Allioli	ROM-001-001	Roemer 1:1	Paulus, ein Diener Jesu Christi, berufener Apostel, auserwählt für das Evangelium Gottes,
+Holy-Bible---German---Joseph-Franz-Allioli	MAT-028-019	Matthaeus 28:19	Darum gehet hin, und lehret alle Völker, und taufet sie im Namen des Vaters, und des Sohnes, und des heiligen Geistes:
 Holy-Bible---German---Open-Bible	JOH-003-016	Johannes 3:16	So nämlich hat Gott die Welt geliebt, dass er seinen einzigen Sohn gab, damit jeder, der an ihn glaubt, nicht verloren geht, sondern ewiges Leben hat.
 Holy-Bible---German---Open-Bible	GEN-003-024	1 Mose 3:24	Und so trieb er den Menschen hinaus und stellte im Osten des Gartens Eden die Cherube auf und die flammende Klinge eines sich fortwährend drehenden Schwertes, um den Weg zum Baum des Lebens zu bewachen.
 Holy-Bible---German---Open-Bible	LUK-023-034	Lukas 23:34	Jesus aber sprach: Vater, vergib ihnen, denn sie wissen nicht, was sie tun! Um seine Kleider unter sich aufzuteilen, warfen sie Würfel.
@@ -1830,7 +1866,7 @@ Holy-Bible---German---Open-Bible	REV-021-002
 Holy-Bible---German---Open-Bible	HEB-011-008		
 Holy-Bible---German---Open-Bible	EXO-013-017		
 Holy-Bible---German---Open-Bible	MAR-010-045	Markus 10:45	Denn auch der Menschensohn (Sohn des Menschen; Mensch) ist nicht gekommen, um sich dienen zu lassen, sondern um zu dienen und sein Leben als Lösegeld anstelle (für) vieler zu geben.«
-Holy-Bible---German---Open-Bible	ROM-001-001	Roemers 1:1	[Absender:] Paulus, im Dienst Christi Jesu (Knecht des Gesalbten Jesus, ein Sklave von Christus Jesus), berufen zum Apostel (Abgesandten, Boten), eingesetzt (bestimmt, auserwählt), um (für) Gottes Evangelium (Froh-Botschaft) [zu verkünden] –
+Holy-Bible---German---Open-Bible	ROM-001-001	Roemer 1:1	[Absender:] Paulus, im Dienst Christi Jesu (Knecht des Gesalbten Jesus, ein Sklave von Christus Jesus), berufen zum Apostel (Abgesandten, Boten), eingesetzt (bestimmt, auserwählt), um (für) Gottes Evangelium (Froh-Botschaft) [zu verkünden] –
 Holy-Bible---German---Open-Bible	MAT-028-019	Matthaeus 28:19	Geht also: Macht zu Jüngern (unterrichtet) alle Völker, tauft sie im Namen (im Auftrag) des Vaters und des Sohnes und des heiligen Geistes,
 Holy-Bible---German---Zurich-Bible	JOH-003-016	Johannes 3:16	Denn so sehr hat Gott die Welt geliebt, dass er seinen einzigen Sohn gab, damit jeder, der an ihn glaubt, nicht verlorengehe, sondern ewiges Leben habe.
 Holy-Bible---German---Zurich-Bible	GEN-003-024	1 Mose 3:24	Und er vertrieb den Menschen und ließ östlich vom Garten Eden die Cherube sich lagern und die Flamme des zuckenden Schwertes, den Weg zum Baume des Lebens zu bewachen.
@@ -1839,7 +1875,7 @@ Holy-Bible---German---Zurich-Bible	REV-021-002	Offenbarung 21:2-3	Und ich sah di
 Holy-Bible---German---Zurich-Bible	HEB-011-008	Hebraeer 11:8	Aus Glauben erwies sich Abraham, als er berufen wurde, gehorsam, an einen Ort auszuziehen, den er zum Erbteil empfangen sollte; und er zog aus, ohne zu wissen, wohin er komme.
 Holy-Bible---German---Zurich-Bible	EXO-013-017	2 Mose 13:17	ALS nun der Pharao das Volk ziehen liess, führte sie Gott nicht den Weg nach dem Philisterland - der wäre ja der nächste gewesen -; denn Gott dachte: Vielleicht könnte es das Volk gereuen, wenn es Kämpfe vor sich sieht, und sie könnten nach Ägypten zurückkehren;
 Holy-Bible---German---Zurich-Bible	MAR-010-045	Markus 10:45	denn auch der Sohn des Menschen ist nicht gekommen, damit ihm gedient werde, sondern damit er diene und sein Leben gebe als Lösegeld für viele.
-Holy-Bible---German---Zurich-Bible	ROM-001-001	Roemers 1:1	PAULUS, Knecht Jesu Christi, berufen zum Apostel, ausgesondert zur Verkündigung des Evangeliums Gottes,
+Holy-Bible---German---Zurich-Bible	ROM-001-001	Roemer 1:1	PAULUS, Knecht Jesu Christi, berufen zum Apostel, ausgesondert zur Verkündigung des Evangeliums Gottes,
 Holy-Bible---German---Zurich-Bible	MAT-028-019	Matthaeus 28:19	Darum gehet hin und machet alle Völker zu Jüngern und taufet sie auf den Namen des Vaters und des Sohnes und des heiligen Geistes,
 Holy-Bible---Ghanongga---Kubokota-Adapt-Bible	JOH-003-016	Jone 3:16	Ura pa zona vei ani za roquroqua na Tamaza za na kasia guguzu: za valamea aza za na Tuna makai, ko ria doru mari rangea aza za marike uke manyao goto mari tekua na toa jola.
 Holy-Bible---Ghanongga---Kubokota-Adapt-Bible	GEN-003-024		
@@ -2390,6 +2426,15 @@ Holy-Bible---Hungarian---Magyar-Bible	EXO-013-017
 Holy-Bible---Hungarian---Magyar-Bible	MAR-010-045	Márk 10:45	Mert az Emberfia sem azért jött, hogy néki szolgáljanak, hanem hogy ő szolgáljon, és adja az ő életét váltságul sokakért.“
 Holy-Bible---Hungarian---Magyar-Bible	ROM-001-001	Rómaiakhoz 1:1	Pál, Jézus Krisztusnak szolgája, elhívott apostol, kiválasztva Isten evangéliumának hirdetésére,
 Holy-Bible---Hungarian---Magyar-Bible	MAT-028-019	Máté 28:19	Menjetek el azért, tegyetek tanítványokká minden népet, megkeresztelvén őket az Atyának, a Fiúnak és a Szentléleknek nevében,
+Holy-Bible---Icelandic---Icelandic-316	JOH-003-016		
+Holy-Bible---Icelandic---Icelandic-316	GEN-003-024		
+Holy-Bible---Icelandic---Icelandic-316	LUK-023-034		
+Holy-Bible---Icelandic---Icelandic-316	REV-021-002		 
+Holy-Bible---Icelandic---Icelandic-316	HEB-011-008		
+Holy-Bible---Icelandic---Icelandic-316	EXO-013-017		
+Holy-Bible---Icelandic---Icelandic-316	MAR-010-045	Markús 10:45.0000	Mannssonurinn kom ekki til að láta þjóna sér, heldur til að frelsa aðra með því að fórna lífi sínu.“
+Holy-Bible---Icelandic---Icelandic-316	ROM-001-001		
+Holy-Bible---Icelandic---Icelandic-316	MAT-028-019		
 Holy-Bible---Icelandic---Open-Living-Word	JOH-003-016	Jóhannes 3:16	Því að svo elskaði Guð heiminn að hann gaf einkason sinn til þess að hver sem trúir á hann glatist ekki, heldur eignist eilíft líf.
 Holy-Bible---Icelandic---Open-Living-Word	GEN-003-024		
 Holy-Bible---Icelandic---Open-Living-Word	LUK-023-034	Lúkas 23:34	Þá sagði Jesús: „Faðir, fyrirgef þeim, því þeir vita ekki hvað þeir gera.“ Hermennirnir köstuðu nú hlutkesti um föt Jesú, eina flík í senn.
@@ -2498,6 +2543,15 @@ Holy-Bible---Italian---Conferenza-Episcopale-Italiana	EXO-013-017	Esodo 13:17	Qu
 Holy-Bible---Italian---Conferenza-Episcopale-Italiana	MAR-010-045	Marco 10:45	Il Figlio dell'uomo infatti non è venuto per essere servito, ma per servire e dare la propria vita in riscatto per molti».
 Holy-Bible---Italian---Conferenza-Episcopale-Italiana	ROM-001-001	Romani 1:1	Paolo, servo di Cristo Gesù, apostolo per vocazione, prescelto per annunziare il vangelo di Dio,
 Holy-Bible---Italian---Conferenza-Episcopale-Italiana	MAT-028-019	Matteo 28:19	Andate dunque e ammaestrate tutte le nazioni, battezzandole nel nome del Padre e del Figlio e dello Spirito santo,
+Holy-Bible---Italian---Freedom-Bible	JOH-003-016	Giovanni 3:16	Dio ha amato il mondo tanto da dare il suo unico Figlio, perché chiunque crede in lui non vada perduto, ma abbia la vita eterna.
+Holy-Bible---Italian---Freedom-Bible	GEN-003-024	Genesi 3:24	Così scacciò l’uomo; e a oriente del giardino di Eden pose dei cherubini e una spada fiammeggiante che ruotava in ogni direzione, per sorvegliare l’accesso all’albero della vita.
+Holy-Bible---Italian---Freedom-Bible	LUK-023-034	Luca 23:34	Gesù disse: «Padre, perdonali, perché non sanno quello che fanno». Si divisero le sue vesti tirandole a sorte.
+Holy-Bible---Italian---Freedom-Bible	REV-021-002	Apocalisse 21:2-3	Vidi la città santa, la nuova Gerusalemme, scendere dal cielo, da Dio, preparata come una sposa che si è ornata per lo sposo. Sentii una voce forte dal cielo: «Ecco la dimora di Dio, in mezzo agli esseri umani. Abiterà con loro, e loro saranno il suo popolo. Dio stesso sarà con loro, sarà il loro Dio.
+Holy-Bible---Italian---Freedom-Bible	HEB-011-008	Ebrei 11:8	Per fede Abramo, quando fu chiamato, obbedì e partì per il luogo che avrebbe ricevuto in eredità. Partì senza sapere dove andava.
+Holy-Bible---Italian---Freedom-Bible	EXO-013-017	Esodo 13:17	Quando il faraone ebbe lasciato partire il popolo, Dio non lo guidò lungo la strada che attraversa la terra dei filistei, benché fosse la via più vicina; Dio infatti disse: «Il popolo potrebbe cambiare idea di fronte alla guerra e tornare in Egitto».
+Holy-Bible---Italian---Freedom-Bible	MAR-010-045	Marco 10:45.0000	Anche il Figlio dell’uomo, infatti, è venuto per servire, non per essere servito, e per dare la sua vita in riscatto per molti».
+Holy-Bible---Italian---Freedom-Bible	ROM-001-001	Romani 1:1	Scrive Paolo, servo di Gesù Cristo, chiamato a essere apostolo e scelto per annunciare il vangelo di Dio,
+Holy-Bible---Italian---Freedom-Bible	MAT-028-019	Matteo 28:19	Andate e fate dei discepoli fra tutti i popoli, battezzandoli nel nome del Padre, del Figlio e dello Spirito Santo,
 Holy-Bible---Italian---Italian-Giovanni-Diodati-Bible	JOH-003-016	Giovanni 3:16	Perciocchè Iddio ha tanto amato il mondo, ch'egli ha dato il suo unigenito Figliuolo, acciocchè chiunque crede in lui non perisca, ma abbia vita eterna.
 Holy-Bible---Italian---Italian-Giovanni-Diodati-Bible	GEN-003-024	Genesi 3:24	Così egli cacciò l'uomo, e pose dei Cherubini davanti al giardino di Eden, con una spada fiammeggiante che si vibrava in giro, per guardar la via dell'albero della vita.
 Holy-Bible---Italian---Italian-Giovanni-Diodati-Bible	LUK-023-034	Luca 23:34	E Gesù diceva: Padre, perdona loro, perciocchè non sanno quel che fanno. Poi, avendo fatte delle parti de' suoi vestimenti, trassero le sorti.
@@ -3227,6 +3281,15 @@ Holy-Bible---Naga-Tutsa---Tutsa-Naga-Bible	EXO-013-017
 Holy-Bible---Naga-Tutsa---Tutsa-Naga-Bible	MAR-010-045	Maak 10:45	Mina Sah ah botseh mih suh mootthuk suh tara taha; erah nang ih mih raangtaan ih moh suh ra taha nyia mina loong ah puipang suh heh roidong ah kota.”
 Holy-Bible---Naga-Tutsa---Tutsa-Naga-Bible	ROM-001-001	Roomte 1:1	Jisu Kristo laksuh Pool, Rangte ih heh Ruurang Ese ah tumbaat suh heh kaamwah ih danje ano poonta erah jiin nawa arah tiit ah.
 Holy-Bible---Naga-Tutsa---Tutsa-Naga-Bible	MAT-028-019	Mathiu 28:19	Erah ang abah, sen kah anno, noongrep nawa mina loong ah nga liphante ih hoon kah an: Heh Wah, Heh Sah, nyia Esa Chiiala mendoh, juungtem tem kah an,
+Holy-Bible---Nahali---Nahali-Bible	JOH-003-016	योहान 3:16	काहाकाय बोगवान दुनियाह ओहलो मोंग किऱ्यो काय तो तान एकुस मोंगाल्ला बेटाख आप दिनो, काहाकाय जो कुण ता पोर बुरहो केरी तो खेतेम नाय एय, पुण जेलेमक्यो जीवाय सापड़ावी।
+Holy-Bible---Nahali---Nahali-Bible	GEN-003-024		
+Holy-Bible---Nahali---Nahali-Bible	LUK-023-034	लुका 23:34	तेवी यीशु केयो, “एय आबा, न्याह माफ केर, काहाकाय ज्या जो केरने बाजरेनाह तो नाह जाणते।” ओवता ता चिटठ्यु टाकीन यीशुन फाड़का वाट लेदा।
+Holy-Bible---Nahali---Nahali-Bible	REV-021-002	प्रकाशितवाक्य 21:2-3	तेवी पुशो मी चोखालो हियोर नोवालो यरूशलेम, बोगवानान उगे रेन आमरा वोवड़ान केरता तियार वोवड़ीन गेत हेरगाम रेन नेचो उतेरतालो दिख्यो। पुशो मी राजगादि माय रेन कुणी तीबी मोठेस आयड़ीन ज्यो केतालो होमल्यो: “दिखो, एवी बोगवानान गेर माणहान विची माय हे! एने बोगवान ता हिऱ्यो रेय, एने ता तान माणहे एती। बोगवान खुद ता हिऱ्यो रेय, एने तान बोगवान एय।
+Holy-Bible---Nahali---Nahali-Bible	HEB-011-008	इब्रानियो 11:8	बोरहास केरीन अब्राहाम जेवी आयेल ईतो ते उकुम मानेन ओहली जागे निकेल गीयो जाह मिरास माय लिण्यो ईतो; एने ज्य नाह जाणतालो काय मी का जाथु, तीबी निकेल गीयो।
+Holy-Bible---Nahali---Nahali-Bible	EXO-013-017		
+Holy-Bible---Nahali---Nahali-Bible	MAR-010-045	मरकुस 10:45.0000	काहाकाय मी माणहान बिटोख ज्यानकेरता नाह आवो काय मारी सेवा चाकरी केरावु; पुण ज्यानकेरता आयेल हे काय मी दिहरान चाकरी केरू एने जुलूम जाणाह सोड़ेवणेन केरता मारो जीव आपु।”
+Holy-Bible---Nahali---Nahali-Bible	ROM-001-001	रोमीयो 1:1	पौलुसान उगे रेन जो मालीक यीशु मसीन पावोर हे, जाह बोगवान प्रेरित बोणनेन केरता हादाय जायेल हे, काहाकाय बोगवानान ती हाजाली खोबरीन पारचारान केरता आंगे केरायेल हे।
+Holy-Bible---Nahali---Nahali-Bible	MAT-028-019	मत्ती 28:19	तानकेरता तुमू जावो, आखी जातीन माणहाह चेला बाणावो, एने ताह आबाख, एने बेटाख ने, चोखाला जीवान नावा माय बपतीस्मा आपु,
 Holy-Bible---Ncane---Ncane-Bible	JOH-003-016	Joŋ 3:16	Nyo gɛ̀ bee wu koŋ woŋ kfunɛ baaŋ, wu tuŋ Mwa ye wù wu mumwaa, wu lɛ le yɛɛŋ wù leesɛ fitele ye ye le, mwɛdɛ gɛ lɛsɛ gɛ, wu kɛmɛ nyu kinche kì kage gɛ.
 Holy-Bible---Ncane---Ncane-Bible	GEN-003-024		
 Holy-Bible---Ncane---Ncane-Bible	LUK-023-034	Luka 23:34	Jiso ja wu jɛmɛ lɛ, “Chii, lɛ̂ɛshɛ bimbefɛ bi bamii banɛ, nje gɛ bo kee fiɛɛ fì bo gee gɛ.” Bamii bayu jo njú yi Jiso bo tuŋ kaŋ yu ki bo ga bikwɛɛ biboo le.
@@ -3497,6 +3560,15 @@ Holy-Bible---Polci---Polci-Bible	EXO-013-017
 Holy-Bible---Polci---Polci-Bible	MAR-010-045	Markus 10:45	Domici Nya Mbarǝm ma tǝ sur ni dǝ bote ti da'a, ama tǝ pi bota ni, tǝ pa bi ge mbatl gǝs domici ɗǝli mbarǝm na womti.”
 Holy-Bible---Polci---Polci-Bible	ROM-001-001		
 Holy-Bible---Polci---Polci-Bible	MAT-028-019	Matiyu 28:19	Ra'untuwo, rii pi ni mbarǝm kǝ atl kup wazu, kǝ pi wur ni batisma gip sun kǝ Bǝba, na kǝ Nya, na kǝ Ruhu kǝ Yami,
+Holy-Bible---Polish---Jakub-Wujek-Bible	JOH-003-016	Jana 3:16	Abowiem tak Bóg umiłował świat, że Syna swego jednorodzonego dał: aby wszelki kto wierzy weń, nie zginął, ale miał żywot wieczny.
+Holy-Bible---Polish---Jakub-Wujek-Bible	GEN-003-024	Rodzaju 3:24	I wygnał Adama: i postawił przed rajem rozkoszy Cherubim i miecz płomienisty i obrotny, ku strzeżeniu drogi drzewa żywota.
+Holy-Bible---Polish---Jakub-Wujek-Bible	LUK-023-034	Łukasza 23:34	A Jezus mówił: Ojcze, odpuść im: boć nie wiedzą co czynią. A rozdzieliwszy szaty jego, rzucili losy.
+Holy-Bible---Polish---Jakub-Wujek-Bible	REV-021-002	Objawienie 21:2-3	A ja Jan widziałem święte miasto Jeruzalem nowe zstępujące z nieba od Boga, zgotowane, jako oblubienicę ubraną mężowi swemu. I słyszałem głos wielki z stolice mówiący: Oto przybytek Boży z ludźmi, i będzie mieszkał z niemi. A oni będą ludem jego: a sam Bóg z niemi będzie Bogiem ich.
+Holy-Bible---Polish---Jakub-Wujek-Bible	HEB-011-008	Hebrajczyków 11:8	Wiarą, który, nazwany jest Abraham, usłuchał, aby wyszedł na miejsce, które w dziedzictwo wziąć miał: i wyszedł, niewiedząc dokąd szedł.
+Holy-Bible---Polish---Jakub-Wujek-Bible	EXO-013-017	Wyjścia 13:17	Gdy tedy Pharao wypuścił lud, nie wiódł ich Bóg drogą ziemie Philistyńskiej, która bliska jest, myśląc: by snadź nie żałował, gdyby ujrzał, ano przeciw jemu walki powstają, i niewrócił się do Egiptu.
+Holy-Bible---Polish---Jakub-Wujek-Bible	MAR-010-045	Marka 10:45.0000	Abowiem i syn człowieczy nie przyszedł, aby mu służono, ale aby służył, i dał duszę swą okupem za wielu.
+Holy-Bible---Polish---Jakub-Wujek-Bible	ROM-001-001	Rzymian 1:1	Paweł sługa Jezusa Chrystusa powołany Apostoł, odłączony na Ewanielią Bożą,
+Holy-Bible---Polish---Jakub-Wujek-Bible	MAT-028-019	Mateusza 28:19	Idąc tedy nauczajcie wszystkie narody: chrzcząc je w imię Ojca, i Syna, i Ducha świętego.
 Holy-Bible---Polish---Open-Access-Word-of-Life	JOH-003-016	Jana 3:16	Tak bowiem Bóg ukochał świat, że oddał swojego jedynego Syna, aby każdy, kto Mu uwierzy, nie zginął, ale miał życie wieczne.
 Holy-Bible---Polish---Open-Access-Word-of-Life	GEN-003-024		
 Holy-Bible---Polish---Open-Access-Word-of-Life	LUK-023-034	Łukasza 23:34	Jezus modlił się: —Ojcze, przebacz im, bo nie wiedzą, co robią. Ci zaś, którzy Go ukrzyżowali, rzucili losy o Jego ubranie, aby ustalić, co kto ma wziąć.
@@ -3740,15 +3812,15 @@ Holy-Bible---Romanian---Cyrillic	EXO-013-017	Екзодул 13:17	Дупэ че 
 Holy-Bible---Romanian---Cyrillic	MAR-010-045	Марку 10:45	Кэч Фиуломулуй н-а венит сэ И се служяскэ, чи Ел сэ служяскэ ши сэ-Шьдя вяца рэскумпэраре пентру мулць!”
 Holy-Bible---Romanian---Cyrillic	ROM-001-001	Романь 1:1	Павел, роб ал луй Исус Христос, кемат сэ фие апостол, пус деопарте ка сэ вестяскэ Евангелия луй Думнезеу,
 Holy-Bible---Romanian---Cyrillic	MAT-028-019	Матей 28:19	Дучеци-вэши фачець ученичьдин тоате нямуриле, ботезынду-й ын Нумеле Татэлуй ши ал Фиулуй ши ал Сфынтулуй Дух.
-Holy-Bible---Romanian---Free-Bible	JOH-003-016	Ioan 3:16	Fiindcă atât de mult a iubit Dumnezeu lumea, încât a dat pe singurul Său Fiu născut, pentru ca oricine crede în El să nu piară, ci să aibă viață veșnică.
+Holy-Bible---Romanian---Free-Bible	JOH-003-016	Ioan 3:16	Fiindcă atât de mult a iubit Dumnezeu lumea, încât L-a dat pe singurul Său Fiu născut, pentru ca oricine crede în El să nu piară, ci să aibă viață veșnică.
 Holy-Bible---Romanian---Free-Bible	GEN-003-024		
-Holy-Bible---Romanian---Free-Bible	LUK-023-034	Luca 23:34	Isus a zis: “Tată, iartă-i, căci nu știu ce fac.” Împărțind hainele lui între ei, au tras la sorți.
+Holy-Bible---Romanian---Free-Bible	LUK-023-034	Luca 23:34	Și Isus a zis: „Tată, iartă-i, căci nu știu ce fac!” Apoi au împărțit hainele Lui între ei, trăgând la sorți.
 Holy-Bible---Romanian---Free-Bible	REV-021-002	Apocalipsa 21:2-3	Am văzut cetatea sfântă, Noul Ierusalim, coborând din cer de la Dumnezeu, pregătită ca o mireasă împodobită pentru soțul ei. Am auzit un glas puternic din cer care zicea: “Iată, locuința lui Dumnezeu este cu oamenii; El va locui cu ei, iar ei vor fi poporul Lui și Dumnezeu însuși va fi cu ei ca Dumnezeul lor.
-Holy-Bible---Romanian---Free-Bible	HEB-011-008	Evrei 11:8	Prin credință, Avraam, când a fost chemat, a ascultat și a ieșit la locul pe care avea să-l primească de moștenire. A ieșit, fără să știe unde se duce.
+Holy-Bible---Romanian---Free-Bible	HEB-011-008	Evrei 11:8	Prin credință, Avraam, când a fost chemat să plece într-un loc pe care urma să-l primească drept moștenire, a ascultat și a plecat fără să știe încotro se duce.
 Holy-Bible---Romanian---Free-Bible	EXO-013-017		
-Holy-Bible---Romanian---Free-Bible	MAR-010-045	Marcu 10:45	Căci și Fiul Omului a venit nu ca să fie slujit, ci ca să slujească și să-și dea viața ca răscumpărare pentru mulți.”
-Holy-Bible---Romanian---Free-Bible	ROM-001-001	Romani 1:1	Pavel, slujitor al lui Isus Hristos, chemat ca apostol, pus deoparte pentru vestea cea bună a lui Dumnezeu,
-Holy-Bible---Romanian---Free-Bible	MAT-028-019	Matei 28:19	Mergeți și faceți discipoli din toate neamurile, botezându-i în numele Tatălui și al Fiului și al Sfântului Duh,
+Holy-Bible---Romanian---Free-Bible	MAR-010-045	Marcu 10:45	Căci nici Fiul Omului n-a venit ca să I se slujească, ci ca El să slujească și să-Și dea viața ca răscumpărare pentru mulți.”
+Holy-Bible---Romanian---Free-Bible	ROM-001-001	Romani 1:1	Pavel, slujitor al lui Isus Hristos, chemat să fie apostol, pus deoparte pentru Vestea Bună a lui Dumnezeu,
+Holy-Bible---Romanian---Free-Bible	MAT-028-019	Matei 28:19	Mergeți, faceți ucenici din toate neamurile, botezându-i în Numele Tatălui și al Fiului și al Duhului Sfânt,
 Holy-Bible---Romanian---Ludari-Luke	JOH-003-016		
 Holy-Bible---Romanian---Ludari-Luke	GEN-003-024		
 Holy-Bible---Romanian---Ludari-Luke	LUK-023-034	Luka 23:34	Isusu sa rugat: “Tato, oprostjaštălje k nu štije če fače!” Vuastja atunča arunkat kockă š aša podjeljaštje cualjilje alu Isusuluj ăntră jej.
@@ -3767,6 +3839,15 @@ Holy-Bible---Rote-Dela---Rote-Dela-Bible	EXO-013-017
 Holy-Bible---Rote-Dela---Rote-Dela-Bible	MAR-010-045	Markus 10:45	Te Au ia, tebꞌe-tebꞌe Atahori Matetuꞌ a. Au nda uma fo atahori tao mataꞌ neu Au sa. Te Au uma fo tao mataꞌ neu atahori naeꞌ. Au uma fee masodꞌa ngga teme-teme fo mboꞌi hendi atahori naeꞌ mia sira sala nara.”
 Holy-Bible---Rote-Dela---Rote-Dela-Bible	ROM-001-001	Roma 1:1	Susura ia mia au, Paulus. Lamatualain noꞌe nala au fo dadꞌi Yesus Kristus dedꞌenun. Ana soꞌu au dadꞌi Yesus Kristus atahori dedꞌenun fo uu dui-bꞌengga Eni Hara-lii Malolen sudꞌiꞌ sia bee-bꞌee.
 Holy-Bible---Rote-Dela---Rote-Dela-Bible	MAT-028-019	Mateos 28:19	Dadꞌi hei mii sia bee-bꞌee, na, hei musi dui-bꞌengga Au Dudꞌui Malole ngga neu basa nusaꞌ ra. Hei musi minori se malolole, naa fo ara dadꞌi Au ana dedꞌenu ngga. Ma musi sarani se fo dadꞌi tatandaꞌ oi, ara raꞌabꞌue reu esa ro Amaꞌ, ma Anan, boe ma Dula-dale Meumaren
+Holy-Bible---Russian---Freedom-Bible	JOH-003-016	От Иоанна 3:16	Ведь Бог так полюбил мир, что отдал Своего единородного Сына, чтобы каждый, кто верит в Него, не погиб, а имел вечную жизнь.
+Holy-Bible---Russian---Freedom-Bible	GEN-003-024	Бытие 3:24	Он изгнал человека и к востоку от Эдемского сада поставил херувимов и огненный меч, вращавшийся во все стороны, чтобы охранять путь к дереву жизни.
+Holy-Bible---Russian---Freedom-Bible	LUK-023-034	От Луки 23:34	Иисус сказал: «Отец, прости их: они не знают, что делают». Его одежду разделили между собой, бросая жребий.
+Holy-Bible---Russian---Freedom-Bible	REV-021-002	Откровение 21:2-3	Я увидел святой город, новый Иерусалим, сходящий с неба от Бога, — город, приготовленный словно невеста, украшенная для мужа. С неба раздался громкий голос: «Вот жилище Бога с людьми! Он будет жить с ними, они станут Его народом, и Сам Бог будет с ними и будет их Богом.
+Holy-Bible---Russian---Freedom-Bible	HEB-011-008	К Евреям 11:8	Благодаря вере Авраам послушался призыва уйти в место, которое должен был получить в наследство. Он отправился, не зная, куда идёт.
+Holy-Bible---Russian---Freedom-Bible	EXO-013-017	Исход 13:17	Когда фараон отпустил народ, Бог не повёл его дорогой через землю филистимлян, хотя так было ближе. Бог сказал: «Как бы народ, увидев войну, не передумал и не вернулся в Египет».
+Holy-Bible---Russian---Freedom-Bible	MAR-010-045	От Марка 10:45.0000	Ведь и Сын Человеческий пришёл не для того, чтобы Ему служили, а чтобы Самому служить и отдать Свою жизнь как выкуп за многих».
+Holy-Bible---Russian---Freedom-Bible	ROM-001-001	К Римлянам 1:1	Павел, слуга Иисуса Христа, призванный быть апостолом и отделённый для возвещения Божьей благой вести,
+Holy-Bible---Russian---Freedom-Bible	MAT-028-019	От Матфея 28:19	Идите и делайте учениками людей из всех народов, крестя их во имя Отца, Сына и Святого Духа
 Holy-Bible---Russian---Russian-Synodal-Translation	JOH-003-016	От Иоанна 3:16	Ибо так возлюбил Бог мир, что отдал Сына Своего Единородного, дабы всякий, верующий в Него, не погиб, но имел жизнь вечную.
 Holy-Bible---Russian---Russian-Synodal-Translation	GEN-003-024	Бытие 3:24	И изгнал Адама, и поставил на востоке у сада Едемского Херувима и пламенный меч обращающийся, чтобы охранять путь к дереву жизни.
 Holy-Bible---Russian---Russian-Synodal-Translation	LUK-023-034	От Луки 23:34	Иисус же говорил: Отче! прости им, ибо не знают, что делают. И делили одежды Его, бросая жребий.
@@ -4084,7 +4165,7 @@ Holy-Bible---Serbian---Serbian-ONST-Latin	ROM-001-001	Rimljanima 1:1	Od Pavla, s
 Holy-Bible---Serbian---Serbian-ONST-Latin	MAT-028-019	Matej 28:19	Zato idite i načinite sve narode mojim učenicima, krsteći ih u ime Oca, Sina i Svetoga Duha.
 Holy-Bible---Setswana---Open-Tswana-Living	JOH-003-016	Johane 3:16	Gonne Modimo o ratile lefatshe mo go kalokalo mo o neng wa ntsha Morwa One a le esi gore le fa e le mang yo o dumelang mo go ene a seka a nyelela mme a bone botshelo jo bo sa khutleng.
 Holy-Bible---Setswana---Open-Tswana-Living	GEN-003-024		
-Holy-Bible---Setswana---Open-Tswana-Living	LUK-023-034	Luke 23:34	Mme Jesu a re, “Rara, itshwarele batho ba, gonne ga ba itse se ba se dirang.” Mme masole a kgaogana diaparo tsa gagwe ba di laola ka bola.
+Holy-Bible---Setswana---Open-Tswana-Living	LUK-023-034	Luka 23:34	Mme Jesu a re, “Rara, itshwarele batho ba, gonne ga ba itse se ba se dirang.” Mme masole a kgaogana diaparo tsa gagwe ba di laola ka bola.
 Holy-Bible---Setswana---Open-Tswana-Living	REV-021-002	Tshenolo 21:2-3	Mme nna, Johane ka bona motse o o Boitshepo, Jerusalema yo mosha, a fologa kwa legodimong a tswa kwa Modimong. E ne e le pono e e galalelang a le montle jaaka monyadiwa kwa lonyalong lwa gagwe. Mme ka utlwa lentswe le tlhaeletsa le tswa kwa setilong sa Bogosi le re, “Bonang bonno jwa Modimo jaanong bo mo bathong, mme o tlaa nna le bone mme ba tlaa nna batho ba One; ee, Modimo ka bo one o tlaa nna mo go bone.
 Holy-Bible---Setswana---Open-Tswana-Living	HEB-011-008	Bahebera 11:8	Aberahame o ne a ikanya Modimo, mme erile Modimo o mo raya o re a huduge mo ga gabo a ye kgakala kwa lefatsheng le lengwe le o le mo solofeditseng, Aberahame a dumela. A tsamaya, a sa itse tota le kwa a neng a ya teng.
 Holy-Bible---Setswana---Open-Tswana-Living	EXO-013-017		
@@ -4307,6 +4388,15 @@ Holy-Bible---Spanish---Spanish-New-Open-Bible	EXO-013-017	Éxodo 13:17	Cuando po
 Holy-Bible---Spanish---Spanish-New-Open-Bible	MAR-010-045	Marcos 10:45	Así debe ser, porque el Hijo del hombre no vino para que le sirvan, sino para servir a los demás y entregar su vida en rescate por muchos.
 Holy-Bible---Spanish---Spanish-New-Open-Bible	ROM-001-001	Romanos 1:1	Les escribe Pablo, sirviente de Jesucristo, llamado y enviado para predicar las buenas noticias de Dios.
 Holy-Bible---Spanish---Spanish-New-Open-Bible	MAT-028-019	San Mateo 28:19	Por lo tanto, vayan y hagan discípulos en todas las naciones. Bautícenlos en el nombre del Padre, del Hijo y del Espíritu Santo,
+Holy-Bible---Spanish---Torres-Amat-Bible	JOH-003-016	Juan 3:16	Que amó tanto Dios al mundo, que no paró hasta dar á su Hijo unigénito: á fin de que todos los que creen en él, no perezcan, sino que vivan vida eterna.
+Holy-Bible---Spanish---Torres-Amat-Bible	GEN-003-024	Génesis 3:24	Y desterrado Adam, colocó Dios delante del paraíso de delicias un Querubin con espada de fuego, el cual andaba al rededor para guardar el camino que conducia al árbol de la vida.
+Holy-Bible---Spanish---Torres-Amat-Bible	LUK-023-034	San Lucas 23:34	Entre tanto Jesus decia: Padre mio, perdónales, porque no saben lo que hacen. Y ellos poniéndose á repartir entre sí sus vestidos, los sortearon.
+Holy-Bible---Spanish---Torres-Amat-Bible	REV-021-002	Apocalipsis 21:2-3	Ahora pues yo Juan ví la ciudad santa, la nueva Jerusalem, descender del cielo por la mano de Dios, compuesta, como una novia engalanada para su esposo. Y oí una voz grande que venia del trono, y decia: Ved aquí el tabernáculo de Dios entre los hombres, y el Señor morará con ellos. Y ellos serán su pueblo, y el mismo Dios habitando en medio de ellos será su Dios:
+Holy-Bible---Spanish---Torres-Amat-Bible	HEB-011-008	Hebreos 11:8	Por la fe aquel que recibió del Señor el nombre de Abraham ó Padre de las Naciones obedeció á Dios, partiendo hácia el país que debia recibir en herencia: y se puso en camino, no sabiendo á dónde iba.
+Holy-Bible---Spanish---Torres-Amat-Bible	EXO-013-017	Éxodo 13:17	Habiendo pues Pharaon despedido al pueblo de Israel, no guió Dios á este por el camino del país de los Philisthéos, aunque era el mas corto; considerando que tal vez se arrepentiria al ver que le movian guerras, y se volveria á Egypto.
+Holy-Bible---Spanish---Torres-Amat-Bible	MAR-010-045	Marcos 10:45.0000	Porque aun el Hijo del hombre no vino á que le sirviesen, sino á servir, y á dar su vida por la redencion de muchos.
+Holy-Bible---Spanish---Torres-Amat-Bible	ROM-001-001	Romanos 1:1	Pablo, siervo de Jesu-Christo, Apóstol por vocacion divina, escogido para predicar el Evangelio de Dios,
+Holy-Bible---Spanish---Torres-Amat-Bible	MAT-028-019	San Mateo 28:19	Id pues, é instruid á todas las naciones en el camino de la salud, bautizándolas en el nombre del Padre, y del Hijo, y del Espíritu Santo:
 Holy-Bible---Swahili---Contemporary	JOH-003-016	Yohana 3:16	“Kwa maana jinsi hii Mungu aliupenda ulimwengu hata akamtoa Mwanawe wa pekee, ili kila mtu amwaminiye asipotee, bali awe na uzima wa milele.
 Holy-Bible---Swahili---Contemporary	GEN-003-024	Mwanzo 3:24	Baada ya kumfukuzia mbali Adamu, Mungu akaweka makerubi mashariki ya Bustani ya Edeni, pamoja na upanga wa moto ukimulika huku na huko kulinda njia ya kuuendea mti wa uzima.
 Holy-Bible---Swahili---Contemporary	LUK-023-034	Luka 23:34	Yesu akasema, “Baba, wasamehe, kwa maana hawajui walitendalo!” Wakagawana nguo zake kwa kupiga kura.
@@ -4424,6 +4514,15 @@ Holy-Bible---Tagin---Tagin-First-Bible	EXO-013-017
 Holy-Bible---Tagin---Tagin-First-Bible	MAR-010-045	Mark 10:45	Nyia kuunyilo jesing ngv rijikodubv aama; Nw rijitebv aato okv ninyigv singtung nga mvngnga yala achialv nyi go ringlin dukubv.”
 Holy-Bible---Tagin---Tagin-First-Bible	ROM-001-001	Roman 1:1	Paul lokv, apostol akobv gaknam Kristo Jisu gv pakbu akobv rinv okv alvnv yunying minggo kardubv Pwknvyarnv gv goklin kunamv.
 Holy-Bible---Tagin---Tagin-First-Bible	MAT-028-019	Metiu 28:19	Vbvrikunamv, nyi vdw mvnwng gvlo vngnyika okv bunua ngoogv lvbwlaksubv mvteritekuka: bunua Abu gvla, Kuunyilo gvla, okv Darwknv Dow gv amin bv baptisma jilaka,
+Holy-Bible---Tai---Tay-Bible	JOH-003-016	Jon 3:16	God binɨb lum awl mɨdupsek kɨlop mapen lak anɨb ak tek, Ñɨne nokom ak kɨlop nen agɨl ñak agak. Ak nɨm, binɨb mɨdupsek nop gos lɨnɨgɨnɨgabal okok, pɨsnep ma kul gɨnɨgel, pel pelnep yenɨgel agak.
+Holy-Bible---Tai---Tay-Bible	GEN-003-024		
+Holy-Bible---Tai---Tay-Bible	LUK-023-034	Luk 23:34	Jisas nop anɨgɨl pak tɨbɨk lel, ne God nop agɨl agak, Bapi. Yɨp tap anɨb gebal ak nɨgtep gɨl ma gebal agak. Anɨb ak tap si tap tɨmel gebal ak tɨg walɨg gɨyokɨnɨmɨn agak. Pen kɨli Jisas nop mab bak alaŋ pak tɨbɨk lɨl, chech nop tɨg asɨk dɨl, sadu tek gɨl keke dɨlak.
+Holy-Bible---Tai---Tay-Bible	REV-021-002	Lepelesin 21:2-3	Pen God taun suŋtep ne Jelusalem kɨdeyɨl ak yokek, God man ne alaŋ nɨb owak. Taun kɨl tep anɨb ak, bin okok bɨ dɨnɨg, chech teplep lɨl kod mɨdebal tek ak yek. Pen takaw olap bɨnonɨm besɨg mɨdep sɨŋak nɨb suk agɨl agak, Nɨgɨm agak. Mɨñɨl tɨkɨl, God ne ke binɨb okok ayɨp jɨmñɨl gɨl yenɨgab agak. Kɨlop nab okok yenɨgab, binɨb ne yenɨgabal agak. Ne kɨli ayɨp mɨdɨl, God kɨli nep yenɨgab agak.
+Holy-Bible---Tai---Tay-Bible	HEB-011-008	Hiblu 11:8	Bɨ Eblaham ne God nop gos lɨnɨgak ak nɨm, God Eblaham nop suk agɨl, man olap ke amnɨmɨn agak ak, agak tek kɨdek gak. Nap man ak kelɨgɨl, man olap God agak, Man awl olap nep aglɨnɨgebin ak nɨm, am anɨb okok yenɨmɨn agak ak amnak. Man anɨb ak mɨdeb okok agɨl ma nɨgak, yɨp kod yenɨgab agɨl, monmon amnak.
+Holy-Bible---Tai---Tay-Bible	EXO-013-017		
+Holy-Bible---Tai---Tay-Bible	MAR-010-045	Mak 10:45.0000	Bɨ Olap Ñɨne abe anɨb ak nep tek agak. Yad bɨawl mɨden yɨp wog gɨñɨnɨgel agɨl lum awl ma owak agak. Ne kɨlop gɨñɨnɨg owak agak. Kɨlop kuŋay tawnɨm agɨl gos nɨŋɨd kumak agak.
+Holy-Bible---Tai---Tay-Bible	ROM-001-001	Lom 1:1	Yad Pol, Klays Jisas bɨ wog gɨñeb ne mɨdebin. God nɨŋɨd yɨp aglek, bɨ Jisas takaw nop dad ameb ak mɨdebin. Pen yɨp nɨŋɨd takaw teplep ak agñɨnɨmuŋ agɨl yɨp aglak.
+Holy-Bible---Tai---Tay-Bible	MAT-028-019	Matyu 28:19	Anɨb ak, nɨbi man okok mɨdupsek amɨl, binɨb okok kɨlop gem binɨb yad okok yenɨgel agak. Bapi yɨl mɨdebal, Ñɨne yɨl mɨdebal, Kawnan ne ak yɨl mɨdebal agɨl, kɨlop ñɨg pakñɨnɨmɨb agak.
 Holy-Bible---Tamil---Open-Contemporary	JOH-003-016	யோவான் 3:16	இறைவன் தமது ஒரே மகனை ஒப்புக்கொடுத்து அவரில் விசுவாசிக்கிற ஒருவரும் அழிந்து போகாமல் நித்திய ஜீவனைப் பெறும்படி இவ்வளவாய் உலகத்தினரை அன்புகூர்ந்தார்.
 Holy-Bible---Tamil---Open-Contemporary	GEN-003-024	ஆதியாகமம் 3:24	அவர் மனிதனை வெளியே துரத்திவிட்டபின், ஏதேன் தோட்டத்தின் கிழக்குப் பக்கமாக கேருபீன்களையும், சுற்றிச் சுழலும் சுடரொளி வாளையும் வாழ்வளிக்கும் மரத்திற்குப் போகும் வழியைக் காவல் காக்கும்படி வைத்தார்.
 Holy-Bible---Tamil---Open-Contemporary	LUK-023-034	லூக்கா 23:34	அப்பொழுது இயேசு, “பிதாவே, இவர்களை மன்னியும், தாங்கள் செய்வது இன்னதென்று அறியாதிருக்கிறார்களே” என்றார். படைவீரர்கள் சீட்டுப்போட்டு அவருடைய உடைகளைப் பங்கிட்டுக்கொண்டார்கள்.
@@ -4559,6 +4658,24 @@ Holy-Bible---Tsishingini---Tsishingini-Bible	EXO-013-017
 Holy-Bible---Tsishingini---Tsishingini-Bible	MAR-010-045		
 Holy-Bible---Tsishingini---Tsishingini-Bible	ROM-001-001		
 Holy-Bible---Tsishingini---Tsishingini-Bible	MAT-028-019		
+Holy-Bible---Tswana---Setswana-Bible	JOH-003-016		
+Holy-Bible---Tswana---Setswana-Bible	GEN-003-024		
+Holy-Bible---Tswana---Setswana-Bible	LUK-023-034		
+Holy-Bible---Tswana---Setswana-Bible	REV-021-002		 
+Holy-Bible---Tswana---Setswana-Bible	HEB-011-008		
+Holy-Bible---Tswana---Setswana-Bible	EXO-013-017		
+Holy-Bible---Tswana---Setswana-Bible	MAR-010-045	Mareko 10:45.0000	Gonne le Morwa Motho ga a tla go direlwa, mme o tlile go direla, le go ntsha botshelo jwa gagwe go duela gore ba le bantsi ba gololwe.”
+Holy-Bible---Tswana---Setswana-Bible	ROM-001-001		
+Holy-Bible---Tswana---Setswana-Bible	MAT-028-019		
+Holy-Bible---Tswana---Setswana-Freedom-Bible	JOH-003-016	Johane 3:16	Gonne Modimo o ratile lefatshe mo a bileng a ntsha Morwawe yo o tsetsweng a le esi, gore mongwe le mongwe yo o dumelang mo go ene a se ka a nyelela, mme a nne le botshelo jo bo sa khutleng.
+Holy-Bible---Tswana---Setswana-Freedom-Bible	GEN-003-024		
+Holy-Bible---Tswana---Setswana-Freedom-Bible	LUK-023-034	Luka 23:34	Jesu a re, “Rara, ba itshwarele, gonne ga ba itse se ba se dirang.” Ba latlhela bola go ikgaoganyetsa diaparo tsa gagwe.
+Holy-Bible---Tswana---Setswana-Freedom-Bible	REV-021-002		 
+Holy-Bible---Tswana---Setswana-Freedom-Bible	HEB-011-008		
+Holy-Bible---Tswana---Setswana-Freedom-Bible	EXO-013-017		
+Holy-Bible---Tswana---Setswana-Freedom-Bible	MAR-010-045	Mareko 10:45.0000	Gonne le Morwa Motho o tlile go direla batho le go ntsha botshelo jwa gagwe e le tlhwatlhwa ya go golola ba le bantsi. Ga a tla gore a direlwe.”
+Holy-Bible---Tswana---Setswana-Freedom-Bible	ROM-001-001		
+Holy-Bible---Tswana---Setswana-Freedom-Bible	MAT-028-019	Mathaio 28:19	Tsamayang lo dire batho ba ditšhaba tsotlhe barutwa, lo ba kolobetse ka leina la Rara le la Morwa le la Mowa o o Boitshepo,
 Holy-Bible---Turkish---Open-Basic-Turkish	JOH-003-016	Yuhanna 3:16	Allah dünyayı o kadar sevdi ki, biricik Oğluʼnu verdi. Öyle ki, her kim Oʼna iman ederse mahvolmasın ama sonsuz yaşama kavuşsun.
 Holy-Bible---Turkish---Open-Basic-Turkish	GEN-003-024		
 Holy-Bible---Turkish---Open-Basic-Turkish	LUK-023-034	Luka 23:34	O zaman İsa şöyle dedi: “Baba, onları bağışla. Çünkü ne yaptıklarını bilmiyorlar.” Askerler İsaʼnın elbiselerini aralarında paylaşmak için kura çektiler.
@@ -4802,6 +4919,15 @@ Holy-Bible---Yaka---Yaka-Bible	EXO-013-017
 Holy-Bible---Yaka---Yaka-Bible	MAR-010-045	Malaku 10:45	Mukuma keti yandi meni Mwana wa mutu kísaku ndangu bamusadila, kaasi kikuma kya kusadila yi kulambula luzingu lwandi mu phila ya kukatula batu balawu mu kihika.»
 Holy-Bible---Yaka---Yaka-Bible	ROM-001-001	Loma 1:1	Meni Pholu, muhika wa Kidisitu Yesu, wuna bátela amana básya mu kingenga mu kukala thumwa, kikuma kya kusamuna Musamu wandi wa Bukheti wa Nzambi.
 Holy-Bible---Yaka---Yaka-Bible	MAT-028-019	Mathayi 28:19	Disongidila alwendenu, kitulenu batu ba makanda moosu balonguki bama; babotikenu mu khumbu ya Tata yi ya Mwana yi Kitembu Kyatoma;
+Holy-Bible---Yale---Yale-Bible	JOH-003-016		
+Holy-Bible---Yale---Yale-Bible	GEN-003-024		
+Holy-Bible---Yale---Yale-Bible	LUK-023-034	Luk 23:34	Na Jisas ti magowa gali tëtëkeke, “Aya, ju ebë enënebë tëbo lowene, bome mogo nalë kë tëke moglonabë lowene, aholokwana ti eletëme. Bome melë kë mëgëtanabë wesibi, lowene sle jwa mëgletlame nëgeme.” Na wame home boblo mogotomabë enëne bubë ato mago ëho blalo melëna sa mëtëtaya. Bu satu salë mëtla na ho mana aniji motloma jowa jowa wesibi glo namëglabëme.
+Holy-Bible---Yale---Yale-Bible	REV-021-002		 
+Holy-Bible---Yale---Yale-Bible	HEB-011-008		
+Holy-Bible---Yale---Yale-Bible	EXO-013-017		
+Holy-Bible---Yale---Yale-Bible	MAR-010-045	Mak 10:45.0000	Na bo, Gotobë life mago ho, bo melëme nane tisi, oneho bome mëgaitana namëglame. Weye. Bo melëme tisi, onehome nëgaitamë nanëgelëme. Na bobë gli lebutako onehome laitame nalëgleme. Bubë tëbo lowene bobë glina hihijika nanogotometemëme.”
+Holy-Bible---Yale---Yale-Bible	ROM-001-001		
+Holy-Bible---Yale---Yale-Bible	MAT-028-019		
 Holy-Bible---Yalunka---Yalunka-Bible	JOH-003-016	Yoni 3:16	Amasɔtɔ Ala bata dunuɲa xanu han a bata a Dii Xɛmɛ keden peen fi en ma, alogo muxu yo na dɛnkɛlɛya a ma, na nama halagi fɔ a habadan nii rakisin sɔtɔ.
 Holy-Bible---Yalunka---Yalunka-Bible	GEN-003-024	Dunuɲa Fɔlɔna 3:24	A to Adama kedi, Ala yi maleka gubugubu kanne ti Eden sogeteden binna ra. A mɔn yi silanfanna tɛɛ daxin lu mɛnni naxan a firifirima na longonni kiraan kantan xinla ma siga siimaya wudin yireni.
 Holy-Bible---Yalunka---Yalunka-Bible	LUK-023-034	Luka 23:34	Yesu naxa, “N Fafe, e mafelu, amasɔtɔ e naxan ligama e mi na kolon.” Awa, e yi masɛnsɛnna ti lan a dugine yitaxun feen ma.

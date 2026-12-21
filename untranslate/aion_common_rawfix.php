@@ -1167,7 +1167,7 @@ goto RAWHIDE;
 
 // RAWFIX BIBLE ********************
 case "Holy-Bible---Chin-Thado---Chongthu-Bible" :
-if (!($bfile = preg_replace('/_+/ui'," ",$bfile,-1,$rnum)) || $rnum!=11) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+if (!($bfile = preg_replace('/_+/ui'," ",$bfile,-1,$rnum)) || $rnum!=10) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
 $bfile_saved = $bfile;
 goto RAWHIDE;
 
@@ -2562,11 +2562,274 @@ goto RAWHIDE;
 
 
 
+
+
+// RAWFIX BIBLE ********************
+case "Holy-Bible---Dutch---Contemporary-Statenvertaling" :
+$blockfix = <<<EOF
+Exodus 5:23 Want van toen af, dat ik tot Farao ben ingegaan, om in Uw naam te spreken, heeft hij dit volk kwaad gedaan; en U hebt Uw volk in geen geval verlost.
+Exodus 5:24 Toen zei de HEERE tot Mozes: Nu zult u zien, wat Ik aan Farao doen zal; want door een machtige hand zal hij hen laten trekken, ja, door een machtige hand zal hij hen uit zijn land drijven. 
+Exodus 6:1 
+EOF;
+if (!($bfile = preg_replace("/Exodus 5:23 (.+?)Exodus 6:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+
+I Samuel 24:22 Zo zweer mij dan nu bij de HEERE, zo u mijn zaad na mij zult uitroeien, en mijn naam zult uitdelgen uit het huis van mijn vader!
+I Samuel 24:23 Toen zwoer David aan Saul; en Saul ging in zijn huis, maar David en zijn mannen gingen op in de vesting. 
+I Samuel 25:1 
+EOF;
+if (!($bfile = preg_replace("/\nI Samuel 24:22 (.+?)\nI Samuel 25:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Nehemiah 8:18 En de hele gemeente van degenen, die uit de gevangenis waren teruggekomen, maakten loofhutten, en woonden in die loofhutten; want de Israëlieten hadden zo niet gedaan sinds de dagen van Jesua, de zoon van Nun, tot op deze dag toe; en er was zeer grote blijdschap.
+Nehemiah 8:19 En men las in het wetboek van God dag bij dag, van de eerste dag tot de laatste dag. En zij hielden het feest zeven dagen, en op de achtste dag de verbodsdag, naar het recht. 
+Nehemiah 9:1 
+EOF;
+if (!($bfile = preg_replace("/Nehemiah 8:18 (.+?)Nehemiah 9:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Job 39:30 Is het naar uw bevel, dat de adelaar zich omhoog verheft, en dat hij zijn nest in de hoogte maakt?
+Job 39:31 Hij woont en overnacht in de steenrots, op de scherpte van de steenrots en van de vaste plaats.
+Job 39:32 Van daar speurt hij het voedsel op; zijn ogen zien van verre af.
+Job 39:33 Ook zuipen zijn jongen bloed; en waar verslagenen zijn, daar is hij.
+Job 39:34 En de HEERE antwoordde Job, en zei:
+Job 39:35 Is het twisten met de Almachtige onderrichten? Wie God bestraft, die antwoorde daarop.
+Job 39:36 Toen antwoordde Job de HEERE, en zei:
+Job 39:37 Zie, ik ben te gering; wat zou ik U antwoorden? Ik leg mijn hand op mijn mond.
+Job 39:38 Eenmaal heb ik gesproken, maar zal niet antwoorden; of tweemaal, maar zal niet voortgaan. 
+Job 40:1 
+EOF;
+if (!($bfile = preg_replace("/Job 39:30 (.+?)Job 40:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Job 40:24 Zult u met hem spelen zoals met een vogeltje, of zult u hem binden voor uw meisjes?
+Job 40:25 Zullen de metgezellen over hem een maaltijd bereiden? Zullen zij hem delen onder de kooplieden?
+Job 40:26 Zult u zijn huid met haken vullen, of met een vissershaak zijn hoofd?
+Job 40:27 Leg uw hand op hem, gedenk aan de strijd, doe het niet meer.
+Job 40:28 Zie, zijn hoop zal falen; zal hij ook voor zijn gezicht neergeslagen worden? 
+Job 41:1 
+EOF;
+if (!($bfile = preg_replace("/Job 40:24 (.+?)Job 41:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Ecclesiastes 4:16 Er is geen einde van al het volk, van allen, die voor hen geweest zijn; de nakomelingen zullen zich ook over hem niet verblijden; zeker, dat is ook zinloosheid en kwelling van de geest.
+Ecclesiastes 4:17 Bewaar uw voet, als u tot het huis van God ingaat, en wees liever nabij om te horen, dan om het slachtoffer van de zotten te geven; want zij weten niet, dat zij kwaad doen. 
+Ecclesiastes 5:1 
+EOF;
+if (!($bfile = preg_replace("/Ecclesiastes 4:16 (.+?)Ecclesiastes 5:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Isaiah 8:22 Als hij de aarde aanschouwen zal, zie, er zal benauwdheid en duisternis zijn; hij zal verduisterd zijn door angst, en voortgedreven door donkerheid.
+Isaiah 8:23 Maar het land, dat benauwd was, zal niet geheel verduisterd worden; zoals Hij het in de eerste tijd verachtelijk gemaakt heeft, naar het land van Zebulon aan, en naar het land van Nafthali aan, zo heeft Hij het in het laatste heerlijk gemaakt, naar de weg zeewaarts aan gelegen over de Jordaan, aan Galilea van de heidenen.
+Isaiah 9:1 
+EOF;
+if (!($bfile = preg_replace("/Isaiah 8:22 (.+?)Isaiah 9:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Daniel 6:28 Hij verlost en redt, en Hij doet tekenen en wonderen in de hemel en op de aarde; Die heeft Daniël uit het geweld van de leeuwen verlost.
+Daniel 6:29 Deze Daniël nu had voorspoed in het koninkrijk van Darius, en in het koninkrijk van Kores, de Perziaan. 
+Daniel 7:1 
+EOF;
+if (!($bfile = preg_replace("/Daniel 6:28 (.+?)Daniel 7:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Hosea 1:11 En de kinderen van Juda, en de Israëlieten zullen samenvergaderd worden, en zich één hoofd stellen, en uit het land optrekken; want de dag van Jizreël zal groot zijn.
+Hosea 1:12 Zeg tot uw broers: Ammi, en tot uw zussen: Ruchama. 
+Hosea 2:1 
+EOF;
+if (!($bfile = preg_replace("/Hosea 1:11 (.+?)Hosea 2:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Hosea 12:14 Maar de HEERE voerde Israël op uit Egypte door een profeet, en door een profeet werd hij gehoed.
+Hosea 12:15 Efraïm daarentegen heeft Hem zeer bitter vertoornd; daarom zal Hij zijn bloed op hem laten, en zijn Heere zal hem zijn smaad vergelden. 
+Hosea 13:1 
+EOF;
+if (!($bfile = preg_replace("/Hosea 12:14 (.+?)Hosea 13:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Hosea 14:9 Efraïm! wat heb Ik meer met de afgoden te doen? Ik heb hem verhoord, en zal op hem zien; Ik zal hem zijn als een groenende dennenboom; uw vrucht is uit Mij gevonden.
+Hosea 14:10 Wie is wijs? die versta deze dingen; wie is verstandig? die bekenne ze; want de wegen van de HEERE zijn recht, en de rechtvaardigen zullen daarin wandelen, maar de overtreders zullen daarin vallen. 
+Joel 1:1 
+EOF;
+if (!($bfile = preg_replace("/Hosea 14:9 (.+?)Joel 1:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Micah 4:13 Maak u op en dors, o dochter van Sion! Want Ik zal uw hoorn ijzer maken, en uw klauwen koper maken, en u zult vele volken verpletteren; en Ik zal hun winst voor de HEERE verbannen, en hun vermogen voor de Heere van de hele aarde.
+Micah 4:14 Nu, rot u met benden, u dochter van de bende, hij zal een belegering tegen ons stellen; zij zullen de rechter van Israël met de roede op de wang slaan. 
+Micah 5:1 
+EOF;
+if (!($bfile = preg_replace("/Micah 4:13 (.+?)Micah 5:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Haggai 2:23 En Ik zal de troon van de koninkrijken omkeren, en vernietigen de vastheid van de koninkrijken van de heidenen; en Ik zal de wagen omkeren, en die daarop rijden; en de paarden, en die daarop rijden, zullen neerstorten, ieder in het zwaard van de ander.
+Haggai 2:24 Op die dag, spreekt de HEERE der heirscharen, zal Ik u nemen, o Zerubbabel, u zoon van Sealthiël, Mijn knecht! spreekt de HEERE, en Ik zal u stellen, als een zegelring; want u heb Ik gekozen, spreekt de HEERE der heirscharen. 
+Zechariah 1:1 
+EOF;
+if (!($bfile = preg_replace("/Haggai 2:23 (.+?)Zechariah 1:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Acts 19:40 Want wij staan in gevaar, dat wij van oproer zullen aangeklaagd worden om de dag van vandaag, zo er geen oorzaak is, waardoor wij reden zullen kunnen geven van deze oploop.
+Acts 19:41 En toen hij dit gezegd had, liet hij de vergadering gaan. 
+Acts 20:1 
+EOF;
+if (!($bfile = preg_replace("/Acts 19:40 (.+?)Acts 20:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+II Corinthians 13:12 Groet elkaar met een heilige kus.
+II Corinthians 13:13 U groeten al de heiligen.
+II Corinthians 13:14 De genade van de Heere Jezus Christus, en de liefde van God, en de gemeenschap van de Heilige Geest, zij met u allen. Amen. 
+Galatians 1:1 
+EOF;
+if (!($bfile = preg_replace("/II Corinthians 13:12 (.+?)Galatians 1:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+goto RAWHIDE;
+
+
+
+
+
+// RAWFIX BIBLE ********************
+case "Holy-Bible---Dutch---Simple-Statenvertaling" :
+$blockfix = <<<EOF
+Exodus 5:23 Sinds ik naar Farao ging om in Uw naam te spreken, heeft hij dit volk kwaad aangedaan. En U hebt Uw volk helemaal niet bevrijd.
+Exodus 5:24 Toen zei de HEERE tegen Mozes: Nu zul je zien wat ik met Farao ga doen. Door een machtige hand gedwongen zal hij hen laten gaan. Ja, door een machtige hand gedwongen zal hij hen uit zijn land wegjagen. 
+Exodus 6:1 
+EOF;
+if (!($bfile = preg_replace("/Exodus 5:23 (.+?)Exodus 6:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+
+I Samuel 24:22 Zweer mij dus nu bij de HEERE dat je mijn nakomelingen na mij niet zult uitroeien. Zweer dat je mijn naam niet zult uitwissen uit de familie van mijn vader.
+I Samuel 24:23 David zwoer het Saul. Saul ging naar huis, maar David en zijn mannen gingen terug naar de vesting. 
+I Samuel 25:1 
+EOF;
+if (!($bfile = preg_replace("/\nI Samuel 24:22 (.+?)\nI Samuel 25:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Nehemiah 8:18 De hele vergadering van teruggekeerde ballingen maakte loofhutten en woonde daarin. Zo hadden de Israëlieten het niet gedaan sinds de dagen van Jesua, de zoon van Nun, tot op die dag. Er was heel grote blijdschap.
+Nehemiah 8:19 Elke dag las men voor uit het wetboek van God, van de eerste dag tot de laatste. Zij vierden zeven dagen feest, en op de achtste dag een feestelijke slotdag, zoals het hoort. 
+Nehemiah 9:1 
+EOF;
+if (!($bfile = preg_replace("/Nehemiah 8:18 (.+?)Nehemiah 9:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Job 39:30 Stijgt de adelaar op jouw bevel omhoog en bouwt hij zijn nest in de hoogte?
+Job 39:31 Hij woont en overnacht op de rots, op de punt van de rots en op een vaste plaats.
+Job 39:32 Van daar speurt hij naar voedsel. Zijn ogen kijken tot in de verte.
+Job 39:33 Zijn jongen slurpen bloed. Waar gevallenen liggen, daar is hij.
+Job 39:34 De HEERE antwoordde Job en zei:
+Job 39:35 Is twisten met de Almachtige soms onderwijzen? Laat wie God terechtwijst daarop maar antwoorden.
+Job 39:36 Toen antwoordde Job de HEERE:
+Job 39:37 Kijk, ik ben te gering. Wat zou ik U antwoorden? Ik leg mijn hand op mijn mond.
+Job 39:38 Eén keer heb ik gesproken, maar ik antwoord niet meer. Twee keer, maar ik ga niet verder. 
+Job 40:1 
+EOF;
+if (!($bfile = preg_replace("/Job 39:30 (.+?)Job 40:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Job 40:24 Speel jij met hem als met een vogeltje? Bind jij hem vast voor je meisjes?
+Job 40:25 Verhandelen vissers hem samen? Verdelen zij hem onder de kooplui?
+Job 40:26 Vul jij zijn huid met harpoenen, of zijn kop met een vissersspeer?
+Job 40:27 Leg je hand maar eens op hem. Denk aan de strijd, en doe het niet meer.
+Job 40:28 Kijk, wie op hem hoopt, komt bedrogen uit. Zal de Leviathan soms voor zijn ogen neergeslagen worden? 
+Job 41:1 
+EOF;
+if (!($bfile = preg_replace("/Job 40:24 (.+?)Job 41:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Ecclesiastes 4:16 Er kwam geen einde aan al het volk dat voor hen uit ging. Toch zullen wie na hem komen niet blij met hem zijn. Ook dat is leegte en kwelling van de geest.
+Ecclesiastes 4:17 Let op je voeten als je naar het huis van God gaat. Kom liever dichtbij om te luisteren dan om als dwazen een offer te brengen. Zij weten niet eens dat zij kwaad doen. 
+Ecclesiastes 5:1 
+EOF;
+if (!($bfile = preg_replace("/Ecclesiastes 4:16 (.+?)Ecclesiastes 5:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Isaiah 8:22 Kijkt hij naar de aarde, dan ziet hij benauwdheid en duisternis. Hij is verduisterd door angst en wordt voortgedreven in het donker.
+Isaiah 8:23 Maar het land dat in het nauw zat, zal niet in het donker blijven. Eerst maakte Hij het land van Zebulon en het land van Nafthali gering. Later bracht Hij eer aan de weg langs de zee, aan de overkant van de Jordaan, in Galilea van de volken. 
+Isaiah 9:1 
+EOF;
+if (!($bfile = preg_replace("/Isaiah 8:22 (.+?)Isaiah 9:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Daniel 6:28 Hij redt en Hij bevrijdt. Hij doet tekenen en wonderen in de hemel en op de aarde. Hij heeft Daniël gered uit de macht van de leeuwen.
+Daniel 6:29 Het ging deze Daniël goed in het koninkrijk van Darius en in het koninkrijk van Kores de Pers. 
+Daniel 7:1 
+EOF;
+if (!($bfile = preg_replace("/Daniel 6:28 (.+?)Daniel 7:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Hosea 1:11 De Judeeërs en de Israëlieten zullen samen bijeenkomen. Zij zullen één hoofd over zich aanstellen en uit het land optrekken. Want de dag van Jizreël zal groot zijn.
+Hosea 1:12 Zeg tegen je broers: Ammi. En zeg tegen je zussen: Ruchama. 
+Hosea 2:1 
+EOF;
+if (!($bfile = preg_replace("/Hosea 1:11 (.+?)Hosea 2:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Hosea 12:14 Maar de HEERE bracht Israël uit Egypte door een profeet. Door een profeet werd hij gehoed.
+Hosea 12:15 Efraïm heeft Hem bitter getergd. Daarom zal zijn bloedschuld op hem blijven. Zijn Heere zal hem zijn smaad vergelden. 
+Hosea 13:1 
+EOF;
+if (!($bfile = preg_replace("/Hosea 12:14 (.+?)Hosea 13:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Hosea 14:9 Efraïm, wat heb ik nog met afgoden te maken? Ik antwoord hem en ik zie naar hem om. Ik ben voor hem als een groene den. Van mij komt jouw vrucht.
+Hosea 14:10 Wie is wijs? Laat die dit begrijpen. Wie is verstandig? Laat die dit erkennen. Want de wegen van de HEERE zijn recht. De rechtvaardigen zullen daarop lopen, maar de overtreders zullen erop struikelen. 
+Joel 1:1 
+EOF;
+if (!($bfile = preg_replace("/Hosea 14:9 (.+?)Joel 1:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Micah 4:13 Sta op en dors, dochter van Sion. Want ik zal je hoorn van ijzer maken en je hoeven van brons. Je zult veel volken verpletteren. Ik zal hun winst aan de HEERE wijden en hun bezit aan de Heere van heel de aarde.
+Micah 4:14 Verzamel je nu in benden, stad van benden. Hij slaat het beleg om ons heen. Met een stok slaan zij de rechter van Israël op de wang. 
+Micah 5:1 
+EOF;
+if (!($bfile = preg_replace("/Micah 4:13 (.+?)Micah 5:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Haggai 2:23 Ik zal de troon van de koninkrijken omkeren. Ik zal de kracht van de koninkrijken van de volken vernietigen. Ik zal de wagens omkeren en wie erop rijden. De paarden en hun ruiters zullen vallen, ieder door het zwaard van de ander.
+Haggai 2:24 Op die dag, zegt de HEERE van de legermachten, zal ik je nemen, Zerubbabel, zoon van Sealthiël, mijn knecht, zegt de HEERE. Ik zal je maken tot een zegelring, want ik heb je uitgekozen, zegt de HEERE van de legermachten. 
+Zechariah 1:1 
+EOF;
+if (!($bfile = preg_replace("/Haggai 2:23 (.+?)Zechariah 1:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Acts 19:40 Wij lopen namelijk gevaar dat wij aangeklaagd worden voor oproer om wat er vandaag gebeurd is. Er is geen enkele reden die wij voor deze oploop kunnen geven.
+Acts 19:41 Toen hij dit gezegd had, stuurde hij de vergadering weg. 
+Acts 20:1 
+EOF;
+if (!($bfile = preg_replace("/Acts 19:40 (.+?)Acts 20:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+II Corinthians 13:12 Groet elkaar met een heilige kus.
+II Corinthians 13:13 Alle heiligen groeten jullie.
+II Corinthians 13:14 De genade van de Heere Jezus Christus, de liefde van God en de gemeenschap van de Heilige Geest zij met jullie allemaal. Amen. 
+Galatians 1:1 
+EOF;
+if (!($bfile = preg_replace("/II Corinthians 13:12 (.+?)Galatians 1:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+goto RAWHIDE;
+
+
+
+
 // RAWFIX BIBLE ********************
 case "Holy-Bible---Dutch---Statenvertaling":
 case "Holy-Bible---Hebrew---Hebrew-Aleppo-Codex":
 // RAWFIX BIBLE ********************
 if ("Holy-Bible---Dutch---Statenvertaling"==$bible) {
+	$textfix = <<<EOF
+37O	1	1	In het tweede jaar van koning Darius, in de zesde maand en op de eerste dag van de maand, werd het woord van Jahweh door den profeet Aggeus gericht tot Zorobabel, den zoon van Salatiël en landvoogd van Juda, en tot den hogepriester Jehosjóea, den zoon van Jehosadak:
+37O	1	2	Zo spreekt Jahweh der heirscharen! Dit volk zegt: De tijd is nog niet gekomen, om de tempel van Jahweh te bouwen.
+37O	1	3	Maar het woord van Jahweh werd door den profeet Aggeus verkondigd:
+37O	1	4	Is het dan wel de tijd voor u, om in betimmerde huizen te wonen, terwijl dit huis nog in puin ligt?
+37O	1	5	Welnu, zo spreekt Jahweh der heirscharen: Let dan eens op, wat er met u is gebeurd!
+37O	1	6	Ge hebt veel gezaaid, maar weinig geoogst; ge hebt gegeten, maar werdt niet verzadigd; ge hebt gedronken, maar uw dorst niet gelest; ge hebt u gekleed, maar niet verwarmd; en de werkman kreeg zijn loon in een buidel zonder bodem.
+37O	1	7	Zo spreekt Jahweh der heirscharen: Let eens op, wat er met u is gebeurd!
+37O	1	8	Gaat dus de bergen in, om hout te halen, en bouwt het huis; Ik zal er mijn vreugde en glorie in vinden, spreekt Jahweh!
+37O	1	9	Ge hebt veel verwacht, maar weinig gekregen; ge hebt het binnen gesleept, maar Ik blies het weg. Waarom? is de godsspraak van Jahweh. Omdat mijn huis in puin ligt, terwijl gij allen u rept voor uw eigen huis.
+37O	1	10	Daarom weigerde de hemel u dauw;
+37O	1	11	daarom heb Ik een droogte ontboden over het land en de bergen, over koren en most, over olie en veldvrucht, over mensen en dieren, over al het werk uwer handen!
+37O	1	12	Zorobabel, de zoon van Salatiël, en Jehosjóea de hogepriester, de zoon van Jehosadak, luisterden met al het overige volk naar de stem van Jahweh, hun God, en naar de woorden van den profeet Aggeus, welke Jahweh hem had gelast, tot hen te spreken. En het volk werd met vrees voor Jahweh vervuld.
+37O	1	13	Toen sprak Aggeüs, de gezant van Jahweh, in opdracht van Jahweh tot het volk: Ik ben met u, is de godsspraak van Jahweh!
+37O	1	14	Zo prikkelde Jahweh de ijver van Zorobabel, den zoon van Salatiël en landvoogd van Juda, de ijver van Jehosjóea, den hogepriester en zoon van Jehosadak, de ijver ook van al het overige volk, zodat zij begonnen te werken aan het huis van Jahweh der heirscharen, hun God.
+37O	1	15	Men begon op de vier en twintigste dag van de zesde maand, in het tweede jaar van koning Darius.
+37O	2	1	In de zevende maand, de een en twintigste dag van de maand, werd het woord van Jahweh door den profeet Aggeüs verkondigd!
+37O	2	2	Spreek tot Zorobabel, den zoon van Salatiël en landvoogd van Juda, tot Jehosjóea, den hogepriester en zoon van Jehosadak, en tot al het overige volk:
+37O	2	3	Wie is er nog onder u, die dit huis in zijn vroegere glorie heeft aanschouwd; en hoe ziet ge het nu? Is het niet in vergelijking daarmee als niets in uw ogen?
+37O	2	4	En toch, houd moed, Zorobabel, is de godsspraak van Jahweh; houd moed, Jehosjóea, hogepriester en zoon van Jehosadak; houdt moed, gij allen, volk van het land, is de godsspraak van Jahweh! Werkt voort, want Ik blijf met u, is de godsspraak van Jahweh der heirscharen!
+37O	2	5	Ik heb u beloofd bij uw uittocht uit Egypte: Mijn geest blijft in uw midden; ge behoeft niet te vrezen!
+37O	2	6	Want zo spreekt Jahweh der heirscharen: Nog eenmaal, binnen korte tijd, Zal Ik de hemel en aarde beroeren, De zee en het droge;
+37O	2	7	Ik zal alle volken beroeren, En de schatten van alle volken komen hierheen. Ik zal dit huis met glorie vervullen, Is de godsspraak van Jahweh der heirscharen.
+37O	2	8	Van Mij is het zilver, Van Mij is het goud: Is de godsspraak van Jahweh der heirscharen!
+37O	2	9	De glorie van dit tweede huis Zal groter zijn dan die van het eerste, Spreekt Jahweh der heirscharen: In deze plaats zal Ik vrede geven, Is de godsspraak van Jahweh der heirscharen!
+37O	2	10	Op de vier en twintigste dag van de negende maand, in het tweede jaar van Darius, werd het woord van Jahweh door den profeet Aggeus verkondigd:
+37O	2	11	Zo spreekt Jahweh der heirscharen! Vraag aan de priesters een uitspraak:
+37O	2	12	Wanneer iemand heilig vlees in de slip van zijn mantel draagt, en met die slip brood, moes, wijn, olie of een andere spijs aanraakt: zal dit dan worden geheiligd? De priesters gaven ten antwoord: Neen!
+37O	2	13	Aggeus vervolgde: Maar zo hij zich aan een lijk heeft verontreinigd, en een van die dingen aanraakt: is het dan onrein? De priesters antwoordden: Dan is het onrein!
+37O	2	14	Toen hernam Aggeus: Zo is het ook met dit volk, zo is het ook met deze natie in hun verhouding tot Mij, is de godsspraak van Jahweh; al wat zij doen, zelfs wat zij offeren, is onrein!
+37O	2	15	Welnu, let dan eens op, wat er vóór deze dag is gebeurd, eer de ene steen op de andere gelegd werd in de tempel van Jahweh!
+37O	2	16	Hoe ging het u toen? Dan kwam men bij een korenhoop van twintig maten, en men vond er slechts tien; en men ging naar de perskuip om er vijftig vaten uit te scheppen, en er waren er twintig.
+37O	2	17	Ik heb u met brand en meeldauw geslagen, en al uw produkten met hagel; maar ge hebt u niet tot Mij bekeerd, is de godsspraak van Jahweh!
+37O	2	18	Let toch eens op, wat er vóór deze dag is geschied: vóór de vier en twintigste dag van de negende maand, sinds de dag, waarop de grondslag van de tempel van Jahweh gelegd is!
+37O	2	19	En ziet nu eens toe: Is er nu nog zaad in de schuur? Beginnen de wijnstok en vijg, de granaat en olijf niet te dragen? Van deze dag af zegen Ik u!
+37O	2	20	Het woord van Jahweh werd op de vier en twintigste dag van de maand een tweede maal tot Aggeus gericht:
+37O	2	21	Spreek tot Zorobabel, den landvoogd van Juda! Ik zal de hemel en aarde beroeren:
+37O	2	22	Koningstronen werp Ik omver, En verniel de kracht der heidense rijken. Ik werp de wagens omver, met die erop rijden; Paarden en ruiters storten neer, De een door het zwaard van den ander!
+37O	2	23	Op die dag, is de godsspraak van Jahweh der heirscharen, Neem Ik u, Zorobabel, zoon van Salatiël, Mijn dienaar, is de godsspraak van Jahweh, En draag u als een zegelring: Want u heb Ik uitverkoren, Is de godsspraak van Jahweh der heirscharen!
+38O	1	1	
+EOF;
+	if (!($bfile = preg_replace("/37O	1	1	(.+?)38O	1	1	/us",$textfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
 	$textfix = <<<EOF
 40N	28	19	Gaat dan henen, onderwijst al de volken, dezelve dopende in de Naam des Vaders, en des Zoons, en des Heiligen Geestes;
 40N	28	20	lerende hen onderhouden alles, wat Ik u geboden heb.  En ziet, Ik ben met ulieden al de dagen tot de voleinding der wereld. Amen.
@@ -10235,6 +10498,48 @@ REV 14:12
 EOF;
 if (!($bfile = preg_replace("/REV 14:8 (.+?)REV 14:12 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
 goto RAWHIDE;
+
+
+
+
+// RAWFIX BIBLE ********************
+case "Holy-Bible---German---Joseph-Franz-Allioli" :
+$blockfix = <<<EOF
+II Corinthians 13:12 Grüßet einander mit heiligem Kusse.
+II Corinthians 13:13 Es grüßen euch alle Heiligen.
+II Corinthians 13:14 Die Gnade unsers Herrn Jesu Christi, und die Liebe Gottes und die Gemeinschaft des heiligen Geistes sey mit euch Allen! Amen!
+Galatians 1:1 
+EOF;
+if (!($bfile = preg_replace("/II Corinthians 13:12 (.+?)Galatians 1:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+II Thessalonians 2:10 und mit allerlei Verführung zur Bosheit für die, welche verloren gehen, darum, weil sie die Liebe der Wahrheit nicht angenommen haben, um selig zu werden.
+II Thessalonians 2:11 Darum wird Gott den Irrthum auf sie wirksam seyn lassen, so daß sie der Lüge glauben:
+II Thessalonians 2:12 damit Alle gerichtet werden, welche der Wahrheit nicht geglaubt, sondern der Ungerechtigkeit beigestimmt haben.
+II Thessalonians 2:13 Wir aber müssen Gott allezeit danken um euretwillen, von Gott geliebte Brüder, daß Gott euch als Erstlinge zur Seligkeit erwählt hat in Heiligung des Geistes und im Glauben der Wahrheit:
+II Thessalonians 2:14 wozu er euch berufen hat durch unser Evangelium zur Erlangung der Herrlichkeit unsers Herrn Jesu Christi.
+II Thessalonians 2:15 So stehet denn fest, Brüder, und haltet an den Ueberlieferungen, die ihr erlernet habt, es sey durch Wort oder durch einen Brief von uns.
+II Thessalonians 2:16 Er selbst aber, unser Herr Jesus Christus und Gott und unser Vater der uns geliebt, und ewigen Trost und gute Hoffnung in Gnade gegeben hat,
+II Thessalonians 2:17 ermahne eure Herzen, und stärke sie in jedem guten Werke und Worte. 
+II Thessalonians 3:1 
+EOF;
+if (!($bfile = preg_replace("/II Thessalonians 2:10 (.+?)II Thessalonians 3:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+II Timothy 4:8 im übrigen ist mir die Krone der Gerechtigkeit hinterlegt, welche mir an jenem Tage geben wird der Herr, der gerechte Richter: nicht allein aber mir, sondern auch Allen, die seine Ankunft lieb haben.
+II Timothy 4:9 Beeile dich, bald zu mir zu kommen;
+II Timothy 4:10 denn Demas hat mich verlassen aus Liebe zu dieser Welt, und ist nach Thessalonica gezogen; Crescens nach Galatien, Titus nach Dalmatien.
+II Timothy 4:11 
+EOF;
+if (!($bfile = preg_replace("/II Timothy 4:8 (.+?)II Timothy 4:11 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Revelation of John 20:7 Und wenn die tausend Jahre vollendet sind, wird der Satan losgelassen werden aus seinem Gefängnisse,
+Revelation of John 20:8 und er wird ausgehen und verführen die Völker in den vier Ecken der Erde, den Gog und den Magog, und er wird sie versammeln zum Streite, deren Zahl ist wie der Sand des Meeres.
+Revelation of John 20:9 Und sie zogen herauf über die Breite der Erde, und umringten das Heerlager der Heiligen und die geliebte Stadt. Da fiel Feuer von Gott aus dem Himmel, und verzehrte sie:
+Revelation of John 20:10 und der Teufel, der sie verführt hatte, ward geworfen in den Feuer- und Schwefelpfuhl, wo auch das Thier, und der falsche Prophet gequält werden Tag und Nacht in alle Ewigkeit.
+Revelation of John 20:11 
+EOF;
+if (!($bfile = preg_replace("/Revelation of John 20:7 (.+?)Revelation of John 20:11 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+goto RAWHIDE;
+
 
 
 
@@ -18598,6 +18903,47 @@ goto RAWHIDE;
 
 
 // RAWFIX BIBLE ********************
+case "Holy-Bible---Polish---Jakub-Wujek-Bible" :
+$blockfix = <<<EOF
+II Corinthians 13:12 Pozdrówcie się spółecznie w świętem pocałowaniu.
+II Corinthians 13:13 Pozdrawiają was święci wszyscy.
+II Corinthians 13:14 Łaska Pana naszego Jezusa Chrystusa, i miłość Boża, i społeczność Ducha świętego niech będzie z wami wszystkiemi. Amen.
+Galatians 1:1 
+EOF;
+if (!($bfile = preg_replace("/II Corinthians 13:12 (.+?)Galatians 1:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+John 6:66 Odtąd wiele uczniów jego poszli na wstecz: i już z nim nie chodzili.
+John 6:67 Rzekł tedy Jezus do dwunaściu: Zali i wy odejść chcecie?
+John 6:68 Odpowiedział mu tedy Symon Piotr: Panie, do kogoż pójdziemy? słowa żywota wiecznego masz.
+John 6:69 A my wierzymy i poznaliśmy, żeś ty jest Chrystus Syn Boży. Odpowiedział im Jezus:
+John 6:70 Izalim ja nie dwunaście was obrał: a jeden z was jest djabeł?
+John 6:71 A mówił o Judaszu Symonowym Iskaryocie. Bo go ten wydać miał, będąc jednym ze dwunaście. 
+John 7:1 
+EOF;
+if (!($bfile = preg_replace("/John 6:66 (.+?)John 7:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Revelation of John 4:6 A przed stolicą jako morze szklane podobne kryształowi: w pośrodku stolice i około stolice czworo zwierząt pełne oczu z przodku i z tyłu.
+Revelation of John 4:7 A zwierzę pierwsze, podobne lwowi: a wtóre zwierzę, podobne cielcowi: a trzecie zwierzę, mające oblicze jako człowieka: a czwarte zwierzę podobne orłowi latającemu.
+Revelation of John 4:8 A czworo zwierząt, każde z nich miały po sześci skrzydeł, a w koło wewnątrz pełne są oczu: odpoczynku nie miały we dnie a w nocy, mówiąc: Święty, Święty, Święty Pan Bóg wszechmogący, który był, i który jest, i który ma przyść.
+Revelation of John 4:9 A gdy one zwierzęta dawały chwałę, i cześć i dziękowanie siedzącemu na stolicy: żywiącemu na wieki wieków:
+Revelation of John 4:10 Upadali dwadzieścia i czterzej starszych przed siedzącym na stolicy, i kłaniali się żywiącemu na wieki wieków, i porzucali korony swe przed stolicą, mówiąc:
+Revelation of John 4:11 Godzieneś jest Panie Boże nasz, wziąć chwałę i cześć i moc: Boś ty stworzył wszystkie rzeczy, i dla woli twojej były i stworzone są. 
+Revelation of John 5:1 
+EOF;
+if (!($bfile = preg_replace("/Revelation of John 4:6 (.+?)Revelation of John 5:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$blockfix = <<<EOF
+Revelation of John 20:14 A śmierć i piekło wrzucono w jezioro ogniste. Ta jest śmierć wtóra.
+Revelation of John 20:15 I który się nie nalazł napisany w księgach żywota, wrzucon jest w jezioro ogniste. 
+Revelation of John 21:1 
+EOF;
+if (!($bfile = preg_replace("/Revelation of John 20:14 (.+?)Revelation of John 21:1 /us",$blockfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+goto RAWHIDE;
+
+
+
+
+
+// RAWFIX BIBLE ********************
 case "Holy-Bible---Polish---Open-Access-Word-of-Life" :
 $bigfix = <<<EOF
 2CO 13:12 Wszyscy święci, którzy są ze mną, proszą o przekazanie wam ich pozdrowień.
@@ -19354,72 +19700,6 @@ $bfile_saved = $bfile;
 goto RAWHIDE;
 
 
-
-
-// RAWFIX BIBLE ********************
-case "Holy-Bible---Romanian---Cyrillic" :
-$bigfix = <<<EOF
-JOH 11:1 (Chapter 11 from Romanian Free Bible) Un om bolnav, Lazăr, din Betania, din satul Mariei și al Martei, sora ei, era bolnav.
-JOH 11:2 Maria, care unsese pe Domnul cu mir și Îi ștergea picioarele cu părul ei, era aceea al cărei frate, Lazăr, era bolnav.
-JOH 11:3 De aceea surorile au trimis la el, spunând: “Doamne, iată că cel pentru care ai mare afecțiune este bolnav.”
-JOH 11:4 Dar Isus, auzind, a zis: “Boala aceasta nu este pentru moarte, ci pentru slava lui Dumnezeu, ca Fiul lui Dumnezeu să fie proslăvit prin ea.”
-JOH 11:5 Isus iubea pe Marta, pe sora ei și pe Lazăr.
-JOH 11:6 De aceea, când a auzit că acesta era bolnav, a stat două zile în locul unde se afla.
-JOH 11:7 După aceea, a zis ucenicilor: “Să mergem din nou în Iudeea.”
-JOH 11:8 Ucenicii L-au întrebat: “Rabi, iudeii tocmai voiau să Te ucidă cu pietre. Te duci din nou acolo?”
-JOH 11:9 Isus a răspuns: “Nu sunt oare douăsprezece ore de lumină? Dacă un om umblă ziua, nu se poticnește, pentru că vede lumina acestei lumi.
-JOH 11:10 Dar dacă un om umblă noaptea, se împiedică, pentru că lumina nu este în el.”
-JOH 11:11 El a spus aceste lucruri și, după aceea, le-a zis: “Prietenul nostru Lazăr a adormit, dar eu mă duc ca să-l trezesc din somn.”
-JOH 11:12 Și ucenicii au zis: “Doamne, dacă a adormit, își va reveni.”
-JOH 11:13 Isus vorbise despre moartea Sa, dar ei credeau că vorbea despre odihna în somn.
-JOH 11:14 Atunci Isus le-a spus clar și răspicat: “Lazăr a murit.
-JOH 11:15 Mă bucur, pentru voi, că nu am fost acolo, ca să credeți. Totuși, să mergem la el”.
-JOH 11:16 Toma, zis Didim, a zis tovarășilor săi ucenici: “Să mergem și noi, ca să murim împreună cu El”.
-JOH 11:17 Când a venit Isus, a aflat că era deja de patru zile în mormânt.
-JOH 11:18 Betania era aproape de Ierusalim, la o distanță de vreo cincisprezece stadii.
-JOH 11:19 Mulți dintre iudei se alăturaseră femeilor din jurul Martei și al Mariei, ca să le consoleze cu privire la fratele lor.
-JOH 11:20 Când a auzit Marta că vine Isus, s-a dus să-l întâmpine, dar Maria a rămas în casă.
-JOH 11:21 Atunci Marta i-a zis lui Isus: “Doamne, dacă ai fi fost aici, fratele meu nu ar fi murit.
-JOH 11:22 Chiar și acum știu că tot ce ceri de la Dumnezeu, Dumnezeu îți va da”.
-JOH 11:23 Isus i-a zis: “Fratele tău va învia.”
-JOH 11:24 Marta i-a zis: “Știu că va învia la înviere, în ziua de apoi.”
-JOH 11:25 Isus i-a zis: “Eu sunt învierea și viața. Cel ce crede în Mine va trăi, chiar dacă va muri.
-JOH 11:26 Oricine trăiește și crede în Mine nu va muri niciodată. Crezi tu asta?”
-JOH 11:27 Ea i-a zis: “Da, Doamne. Am ajuns să cred că Tu ești Hristosul, Fiul lui Dumnezeu, Cel care vine în lume.”
-JOH 11:28 După ce a zis acestea, s-a dus și a chemat pe ascuns pe Maria, sora ei, zicând: “Învățătorul este aici și te cheamă.”
-JOH 11:29 Când a auzit aceasta, s-a sculat repede și s-a dus la el.
-JOH 11:30 Isus nu intrase încă în sat, ci era în locul unde L-a întâlnit Marta.
-JOH 11:31 Iudeii care erau cu ea în casă și o consolau, când au văzut-o pe Maria că s-a sculat repede și a ieșit, au urmărit-o și au zis: “Se duce la mormânt ca să plângă acolo.”
-JOH 11:32 Maria, când a ajuns unde era Isus și L-a văzut, a căzut la picioarele Lui și I-a zis: “Doamne, dacă ai fi fost aici, fratele meu n-ar fi murit.”
-JOH 11:33 Isus, văzând-o pe ea plângând și pe iudeii care plângeau împreună cu ea, a gemut în duh și s-a tulburat
-JOH 11:34 și a zis: “Unde L-ați pus?” I-au spus: “Doamne, vino și vezi”.
-JOH 11:35 Isus a plâns.
-JOH 11:36 Iudeii ziceau deci: “Vedeți câtă dragoste avea pentru el!”
-JOH 11:37 Unii dintre ei spuneau: “Nu putea oare acest om, care a deschis ochii orbului, să împiedice și pe acesta să moară?”
-JOH 11:38 Isus a venit la mormânt, gemând iarăși în sine. Era o peșteră, și o piatră era așezată împotriva ei.
-JOH 11:39 Isus a zis: “Scoateți piatra”. Marta, sora celui mort, I-a zis: “Doamne, la ora aceasta este o putoare, căci este mort de patru zile.”
-JOH 11:40 Isus i-a zis: “Nu ți-am spus Eu că, dacă vei crede, vei vedea slava lui Dumnezeu?”
-JOH 11:41 Și au îndepărtat piatra din locul unde zăcea mortul. Isus și-a ridicat ochii și a zis: “Tată, îți mulțumesc că m-ai ascultat.
-JOH 11:42 Știu că întotdeauna mă asculți, dar, din cauza mulțimii care stătea în jur, am spus aceasta, ca să creadă că tu m-ai trimis.”
-JOH 11:43 După ce a spus aceasta, a strigat cu glas tare: “Lazăr, ieși afară!”
-JOH 11:44 Cel mort a ieșit, legat de mâini și de picioare, și avea fața înfășurată cu o pânză. Isus le-a zis: “Eliberați-l și lăsați-l să plece”.
-JOH 11:45 De aceea mulți dintre iudeii care au venit la Maria și au văzut ce făcea Isus au crezut în El.
-JOH 11:46 Dar unii dintre ei s-au dus la farisei și le-au spus ce făcuse Isus.
-JOH 11:47 Preoții cei mai de seamă și fariseii au adunat deci un consiliu și au zis: “Ce facem? Căci omul acesta face multe semne.
-JOH 11:48 Dacă îl lăsăm așa, toată lumea va crede în el, iar romanii vor veni și ne vor lua atât locul nostru, cât și națiunea noastră.”
-JOH 11:49 Dar unul dintre ei, Caiafa, care era mare preot în anul acela, le-a zis: “Voi nu știți nimic,
-JOH 11:50 și nici nu vă gândiți că ne este de folos ca un singur om să moară pentru popor și să nu piară tot neamul.”
-JOH 11:51 Or, el nu a spus acest lucru de la sine, ci, fiind mare preot în acel an, a profețit că Isus va muri pentru națiune,
-JOH 11:52 și nu numai pentru națiune, ci și pentru a-i aduna la un loc pe copiii lui Dumnezeu care sunt împrăștiați.
-JOH 11:53 Astfel, din ziua aceea s-au sfătuit ca să îl omoare.
-JOH 11:54 De aceea, Isus nu a mai umblat în mod deschis printre iudei, ci a plecat de acolo în ținutul de lângă pustiu, într-o cetate numită Efraim. Acolo a rămas cu discipolii Săi.
-JOH 11:55 Și se apropia Paștele iudeilor. Mulți se urcau din țară la Ierusalim înainte de Paște, ca să se purifice.
-JOH 11:56 Apoi căutau pe Isus și vorbeau între ei, în timp ce stăteau în templu: “Ce credeți voi — că nu vine deloc la sărbătoare?”
-JOH 11:57 Preoții cei mai de seamă și fariseii porunciseră ca, dacă cineva știa unde se află, să anunțe, ca să îl prindă.
-JOH 12:1 
-EOF;
-if (!($bfile = preg_replace("/JOH 12:1 /us",$bigfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
-goto RAWHIDE;
 
 
 
@@ -20675,6 +20955,54 @@ case "Holy-Bible---Spanish---Spanish-New-Open-Bible" :
 if (!($bfile = preg_replace("/»/us","» ",$bfile,-1,$rnum)) || $rnum!=4113) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); } // https://unicodelookup.com/#0x200d/1
 $bfile_saved = $bfile;
 goto RAWHIDE;
+
+
+
+
+
+// RAWFIX BIBLE ********************
+case "Holy-Bible---Spanish---Torres-Amat-Bible" :
+$textfix = <<<EOF
+II Thessalonians 2:10 Y con todas las ilusiones que pueden conducir á la iniquidad á aquellos que se perderán: por no haber recibido y amado la verdad á fin de salvarse.
+II Thessalonians 2:11 Por eso Dios les enviará ó permitirá que obre en ellos el artificio del error, con que crean á la mentira,
+II Thessalonians 2:12 Para que sean condenados todos los que no creyeron á la verdad, sino que se complacieron en la maldad ó injusticia.
+II Thessalonians 2:13 Mas nosotros debemos siempre dar gracias á Dios por vosotros, ¡oh hermanos amados de Dios! por haberos Dios escogido por primicias de salvacion en toda la Macedonia, mediante la santificacion del espíritu, y la verdadera fe que os ha dado:
+II Thessalonians 2:14 A la cual os llamó asimismo por medio de nuestro Evangelio, para haceros conseguir la gloria de nuestro Señor Jesu-Christo.
+II Thessalonians 2:15 Así que, hermanos mios, estad firmes en la fe: y mantened las tradiciones ó doctrina que habeis aprendido, ora por medio de la predicacion, ora por carta nuestra.
+II Thessalonians 2:16 Y nuestro Señor Jesu-Christo, y Dios y Padre nuestro, que nos amó, y dió eterno consuelo, y buena esperanza por la gracia,
+II Thessalonians 2:17 Aliente y consuele vuestros corazones, y los confirme en toda obra, y palabra buena. 
+II Thessalonians 3:1 
+EOF;
+if (!($bfile = preg_replace("/II Thessalonians 2:10 (.+?)II Thessalonians 3:1 /us",$textfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$textfix = <<<EOF
+II Timothy 4:8 Nada me resta sino aguardar la corona de justicia que me está reservada, y que me dará el Señor en aquel dia como justo juez: y no solo á mí, sino tambien á los que llenos de fe desean su venida.
+II Timothy 4:9 Date priesa en venir presto á mí.
+II Timothy 4:10 Porque Demas me ha desamparado, por el amor de este siglo, y se ha ido á Thessalónica: Crescente partió para Galacia: Tito para Dalmacia.
+II Timothy 4:11 Solo Lucas está conmigo. Toma á Marcos, y tráele contigo: porque me es del caso para el ministerio evangélico.
+II Timothy 4:12 Á Tychico le he enviado á Épheso.
+II Timothy 4:13 Cuando vengas, tráete contigo la capa ó capote que dejé en Troade en casa de Carpo, y los libros, mayormente los pergaminos ó papeles.
+II Timothy 4:14 Alejandro el calderero me ha hecho mucho mal: el Señor le dará el pago conforme á sus obras:
+II Timothy 4:15 Guárdate tú tambien de él: porque se ha opuesto sobremanera á nuestra doctrina.
+II Timothy 4:16 En mi primera defensa nadie me asistió, antes todos me desampararon: ruego á Dios que se lo perdone.
+II Timothy 4:17 Mas el Señor me asistió, y alentó, para que yo acabase de predicar, y me oyesen todas las naciones: y fuí librado de la boca ó garras del Leon.
+II Timothy 4:18 El Señor me librará de todo pecado: y me conducirá á su reino celestial: á él sea dada gloria por los siglos de los siglos. Amen.
+II Timothy 4:19 Saluda á Prisca, y á Aquilas, y á la familia de Onesíphoro.
+II Timothy 4:20 Erasto se quedó en Corintho. Y á Tróphimo le dejé enfermo en Mileto.
+II Timothy 4:21 Apresúrate á venir antes del invierno. Te saludan Eubulo, y Pudente, y Lino, y Claudia, y los hermanos todos de esta ciudad.
+II Timothy 4:22 El Señor Jesu-Christo sea con tu espíritu. La gracia permanezca con vosotros. Amen.
+Titus 1:1 
+EOF;
+if (!($bfile = preg_replace("/II Timothy 4:8 (.+?)Titus 1:1 /us",$textfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$textfix = <<<EOF
+Revelation of John 20:7 Mas al cabo de los mil años, será suelto Satanás de su prision, y saldrá,
+Revelation of John 20:8 y engañará á las naciones, que hay sobre los cuatro ángulos del mundo, á Gog, y á Magog, y los juntará para dar batalla, cuyo número es como la arena del mar.
+Revelation of John 20:9 Y extendiéronse sobre la redondez de la tierra, y cercaron los reales ó acampamento de los santos, y la ciudad amada. Mas Dios llovió fuego del cielo, que los consumió:
+Revelation of John 20:10 y el diablo, que los traia engañados, fué precipitado en el estanque de fuego, y azufre, donde tambien la bestia, Y el falso profeta serán atormentados dia y noche por los siglos de los siglos.
+Revelation of John 20:11 
+EOF;
+if (!($bfile = preg_replace("/Revelation of John 20:7 (.+?)Revelation of John 20:11 /us",$textfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+goto RAWHIDE;
+
 
 
 
@@ -23022,6 +23350,34 @@ $textfix = <<<EOF
 GAL 1:1 
 EOF;
 if (!($bfile = preg_replace("/2CO 13:12 (.+?)GAL 1:1 /us",$textfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+goto RAWHIDE;
+
+
+
+
+
+// RAWFIX BIBLE ********************
+case "Holy-Bible---Yale---Yale-Bible" :
+$jobfix = <<<EOF
+MAR 6:6 Na bume kë lowene sle jwa mëgletlabë onehome tako tutune latletëmemu. Na kwe Jisas bu kë lifate mëta gali të tëbetokwakle.
+MAR 6:7 
+EOF;
+if (!($bfile = preg_replace("/MAR 6:6a (.+?)MAR 6:7 /us",$jobfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$jobfix = <<<EOF
+LUK 9:43 Na iniwa oneho klelego memëtla, Gotobë tako afutuku hwi motlolame nëgeme. Jisas kë togotlebë wesibime, oneho mana lowene mëtlekefëya, na Jisas bubë lowene esogo mëglelëtlabë home gali tlome,
+LUK 9:44 
+EOF;
+if (!($bfile = preg_replace("/LUK 9:43a (.+?)LUK 9:44 /us",$jobfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$jobfix = <<<EOF
+ACT 8:1 Na Sol, bu Stivenme kë tëkle mototlabë lowenebëme, helawawa latletëme. Stivenme kë tëkle mototlabë olëna, Jisasme lowene sle mëtletlabë onehome, Jerusalem lifate mëta kë tafa mëtlabë, kë oneho mëta afina oto mëtla tëbo namëtagumane. Këme nëgeme, Jisasme lowene sle mëtletlabë oneho iniwa Jerusalem lifate kile mëtla na Judia provins na Samaria provins li mago life elëme mëtlënëbouja. Kwe Aposel ho buwa, Jerusalem lifate mëta mëtëtabëya.
+ACT 8:2 
+EOF;
+if (!($bfile = preg_replace("/ACT 8:1a (.+?)ACT 8:2 /us",$jobfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$jobfix = <<<EOF
+ACT 9:19 Na tokwafe Sol hi wesibi hi tle na afutuku bume ita tisi tle. Sol Damaskus lifate mëta, Jisasme lowene sle mëtletlabë onehona fli olëwa tafa mëtla.
+ACT 19:20 
+EOF;
+if (!($bfile = preg_replace("/ACT 9:19a (.+?)ACT 19:20 /us",$jobfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
 goto RAWHIDE;
 
 

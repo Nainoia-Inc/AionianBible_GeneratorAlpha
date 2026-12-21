@@ -1,6 +1,6 @@
 # File Name: SKIPPED.txt
-# File Size: 1879917     
-# File Date: 12/12/2026 22:01:39
+# File Size: 2069697     
+# File Date: 12/19/2026 01:58:37
 # File Purpose: Supporting resource for the Aionian Bible project
 # File Location: https://resources.AionianBible.org
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
@@ -1406,6 +1406,9 @@ Holy-Bible---Dutch---Canisiusvertaling	040	MAT	018	011
 Holy-Bible---Dutch---Canisiusvertaling	041	MAR	011	026	
 Holy-Bible---Dutch---Canisiusvertaling	042	LUK	017	036	
 Holy-Bible---Dutch---Canisiusvertaling	066	REV	012	018	Hij ging staan aan het strand van de zee.
+Holy-Bible---Dutch---Contemporary-Statenvertaling	016	NEH	007	073	En de  priesters , en de  Levieten , en de  poortwachters , en de  zangers , en  sommigen  van het  volk , en de  tempelknechten , en  geheel   Israël ,  woonden  in hun  steden .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	064	3JO	001	014	Maar  ik  hoop   u   spoedig   te zien ,  en  wij zullen  mond   tot   mond   spreken .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	066	REV	012	018	En   ik   stond   op   het zand   van de zee .
 Holy-Bible---Dutch---Leuvense-Bible	004	NUM	020	028	Ende als hi Aaron berooft hadde van sijnen cleederen, soo heeft hi daer mede ghecleet Eleazarus sijnen sone,
 Holy-Bible---Dutch---Leuvense-Bible	006	JOS	004	023	als die Heere onse God die wateren van die verdroochde voor ons aensicht tot dat ghy door waert gegaen,
 Holy-Bible---Dutch---Leuvense-Bible	006	JOS	005	014	Ende hi antwoorde, Gheensins, maer ic ben een prince van des Heeren heyr, ende ic coem nv.
@@ -1702,6 +1705,9 @@ Holy-Bible---Dutch---Leuvense-Bible	030	AMO	006	010	Ende zijn naeste sal hem nem
 Holy-Bible---Dutch---Leuvense-Bible	043	JOH	006	051	Ick ben dleuende broot, die vanden hemel comen ben.
 Holy-Bible---Dutch---Leuvense-Bible	064	3JO	001	014	Ick hope cortelijck v te sien ende dan sullen wij mont aen mont spreken,
 Holy-Bible---Dutch---Leuvense-Bible	066	REV	012	018	Ende hy heeft ghestaen op dat sandt der zee.
+Holy-Bible---Dutch---Simple-Statenvertaling	016	NEH	007	073	De priesters, de Levieten, de poortwachters, de zangers, een deel van het volk, de tempelknechten en heel Israël woonden in hun steden.
+Holy-Bible---Dutch---Simple-Statenvertaling	064	3JO	001	014	Ik hoop je snel te zien, dan zullen wij persoonlijk spreken.
+Holy-Bible---Dutch---Simple-Statenvertaling	066	REV	012	018	En ik stond op het zand bij de zee.
 Holy-Bible---Dutch---Statenvertaling	009	1SA	020	042	Toen zeide Jonathan tot David: Ga in vrede; hetgeen wij beiden in den Naam des HEEREN gezworen Hebben, zeggende: De HEERE zij tussen mij en tussen u, en tussen mijn zaad en tussen uw zaad, zij tot in eeuwigheid!
 Holy-Bible---Dutch---Statenvertaling	011	1KI	022	043	En hij wandelde in al den weg van zijn vader Asa; hij week niet daarvan, doende dat recht was in de ogen des HEEREN.
 Holy-Bible---Dutch---Statenvertaling	016	NEH	007	073	En de priesters, en de Levieten, en de poortiers, en de zangers, en sommigen van het volk, en de Nethinim, en gans Israel, woonden in hun steden.
@@ -5025,6 +5031,7 @@ Holy-Bible---French---Vulgate-Glaire	028	HOS	002	023	Je la sèmerai sur la terre
 Holy-Bible---French---Vulgate-Glaire	030	AMO	006	010	Et le parent de l’un l’enlèvera et le brûlera, afin d’emporter ses os de la maison, et il dira à celui qui est au fond de la maison : Est-ce qu’il y a encore quelqu’un chez toi ?
 Holy-Bible---French---Vulgate-Glaire	043	JOH	006	051	Je suis le pain vivant, moi qui suis descendu du ciel.
 Holy-Bible---French---Vulgate-Glaire	066	REV	012	018	Et il s’arrêta sur le sable de la mer.
+Holy-Bible---Gaanda---Gaanda-Bible	064	3JO	001	014	Ɗǝfinchǝ kǝfatsi nii ɓat kǝmɗiyo ngga tǝ ndǝrǝmnda wa, kǝ ndikmǝn mee tǝ mee.
 Holy-Bible---Gamit---Gamit-Bible	064	3JO	001	014	માન આશા હેય કા તોઆરે જલદીજ મીળહી, તોવે આપા હામ્મે-હામ્મે વાત કોઅહુ.
 Holy-Bible---Gamit---Gamit-Bible	066	REV	012	018	તોવે તો અજગર જાતો રિયો એને દોરિયા મેરાવોય ઉબો રોય ગીયો.
 Holy-Bible---Gamo---Gamo-Bible	064	3JO	001	014	ታ ኔና ማታ ዎዴ ቤያናስ ሂዶታ ኦꬃይስ፤ ሄ ዎዴ ኑ ኢሲፌ ኡቲ ሃሳያና።
@@ -5393,6 +5400,366 @@ Holy-Bible---German---German-Tafel-Bible	019	PSA	102	001	Gebet eines Elenden, de
 Holy-Bible---German---German-Tafel-Bible	019	PSA	108	001	Ein Lied, ein Psalm Davids.
 Holy-Bible---German---German-Tafel-Bible	019	PSA	140	001	Dem Sangmeister. Ein Psalm Davids.
 Holy-Bible---German---German-Tafel-Bible	019	PSA	142	001	Eine Unterweisung von David, da er in der Höhle war; ein Gebet.
+Holy-Bible---German---Joseph-Franz-Allioli	004	NUM	020	028	Und als er dem Aaron seine Kleider ausgezogen, that er sie Eleazar, seinem Sohne, an.
+Holy-Bible---German---Joseph-Franz-Allioli	006	JOS	004	023	indem der Herr, euer Gott, das Wasser desselben vor euch austrocknete, bis ihr hinübergezogen waret:
+Holy-Bible---German---Joseph-Franz-Allioli	006	JOS	005	014	Und er antwortete: Nein, sondern ich bin der Fürst vom Heere des Herrn, und komme nun ...
+Holy-Bible---German---Joseph-Franz-Allioli	007	JDG	005	031	Also müssen umkommen, Herr! alle deine Feinde: aber die dich lieben, müssen glänzen, wie die Sonne glänzet in ihrem Aufgang.
+Holy-Bible---German---Joseph-Franz-Allioli	009	1SA	020	042	Jonathas aber sprach zu David: Geh hin in Frieden! Was wir Beide geschworen im Namen des Herrn, da wir sprachen: Der Herr sey zwischen mir und dir, und zwischen meinem Samen und deinem Samen bis in Ewigkeit —
+Holy-Bible---German---Joseph-Franz-Allioli	011	1KI	022	043	Und er wandelte auf allen Wegen Asas, seines Vaters, und wich nicht davon: und er that, was recht war vor dem Herrn:
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	010	004	Und Mardochäus sprach: Diese Dinge hat Gott gethan.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	010	005	Ich gedachte eines Traumes, den ich hatte, der dasselbe bedeutete: und es ist nichts davon unerfüllt geblieben.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	010	006	Der kleine Quell, der zum Strome wuchs, und in ein Licht, in die Sonne, sich wandelte, und in viel Wasser floß, ist Esther, die der König zum Weibe nahm, und zur Königin machte.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	010	007	Aber die zween Drachen, das bin ich und Aman.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	010	008	Die Völker, die zusammenkamen, sind die, welche den Namen der Juden zu vertilgen trachteten.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	010	009	Aber mein Volk ist Israel, das zu dem Herrn rief: und der Herr hat seinem Volke geholfen, und uns erlöset von allem Uebel, und große Zeichen und Wunder gethan unter den Heiden.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	010	010	Und er befahl, daß zwei Loose wären, eines für das Volk Gottes und das andere für alle Völker.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	010	011	Und beide Loose trafen auf den schon ehedem bestimmten Tag vor Gott für alle Völker ein.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	010	012	Und der Herr gedachte seines Volkes, und erbarmte sich seines Erbes.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	010	013	Und diese Tage im Monate Adar, am vierzehnten und fünfzehnten dieses Monats, soll man in einer Gemeine des versammelten Volkes mit aller Sorge und Freude feiern, bei allen Geschlechtern des Volkes Israel hinfüro.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	011	001	Im vierten Jahre, da Ptolomäus und Cleopatra regierten, brachten Dositheus, der sich für einen Priester aus dem Stamme Levi ausgab, und Ptolomäus, sein Sohn, den Brief von den Phurim, und sagten, daß Lysimachus, des Ptolomäus Sohn, zu Jerusalem ihn übersetzt habe.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	011	002	Im zweiten Jahre der Regierung Artaxerxes, des Größesten, am ersten Tage des Monats Nisan, hatte Mardochäus, der Sohn Jairis, des Sohnes Semeis, des Sohnes Cis, vom Stamme Benjamin,
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	011	003	ein Jude, der in der Stadt Susan wohnte, ein großer Mann, und einer der ersten am königlichen Hofe, einen Traum.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	011	004	Er war aber aus der Zahl der Gefangenen, welche Nabuchodonosor, der König von Babylon, weggeführet hatte von Jerusalem mit Jechonias, dem Könige von Juda.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	011	005	Und das war sein Traum: Es ließen sich Stimmen hören, und Getöse, und Donnerschläge, und Erdbeben, und Verwirrung auf Erden:
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	011	006	und siehe da waren zwei große Drachen, und bereit, wider einander zu streiten.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	011	007	Auf ihr Geheule kamen alle Völker in Bewegung, um zu streiten wider das Volk der Gerechten.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	011	008	Und der Tag war ein Tag der Finsterniß und der Gefahr, der Trübsal und Angst, und es war eine übergroße Furcht auf Erden,
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	011	009	Und das Volk der Gerechten, die ihren Untergang fürchteten, kam in Verwirrung, und war geweiht dem Tode.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	011	010	Und sie riefen zu Gott, und während sie riefen, wuchs ein kleiner Quell zu einem sehr großen Strome, woraus viele Wasser flossen.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	011	011	Da gingen Licht und Sonne auf, und die Demüthigen wurden erhöht, und verschlangen die Herrlichen.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	011	012	Da das Mardochäus gesehen hatte, und vom Lager aufstand, dachte er nach, was Gott thun wolle: und er hielt es fest im Gemüthe, begierig, zu wissen, was der Traum bedeute.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	012	001	Er hielt sich aber zu der Zeit am Hofe des Königs auf mit Bagatha und Thara, den Kämmerern des Königs, welche Thorhüter am Pallaste waren.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	012	002	Und da er ihre Gesinnungen kannte, und ihre Anschläge genauer durchforschte, merkte er, daß sie Hand an den König Artaxerxes legen wollten; und er brachte darüber Kunde dem Könige,
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	012	003	der Beide, nachdem sie zu Rede gestellt worden, und bekannt hatten, zum Tode führen ließ.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	012	004	Der König aber ließ, was geschehen war, in die Geschichtbücher schreiben, und auch Mardochäus hinterlegte die Sache schriftlich zur Erinnerung.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	012	005	Und der König befahl ihm, am Hofe des Palastes zu bleiben, und gab ihm Geschenke für die Anzeige.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	012	006	Aman aber, der Sohn Amadathis, der Bugiter, war sehr herrlich vor dem Könige, und wollte Mardochäus sammt seinem Volke schaden, um der zween Kämmerer des Königs willen, die getödtet worden waren.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	013	001	Artaxerxes, der Größeste, König von Indien bis Aethiopien, entbietet den Fürsten der hundert und sieben und zwanzig Länder, und den Landpflegern, die seiner Herrschaft unterworfen sind, Heil.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	013	002	Obschon ich über sehr viele Völker herrsche, und die ganze Welt meiner Gewalt unterjocht habe, so wollte ich doch die Größe meiner Macht nicht mißbrauchen, sondern mit Milde und Sanftmuth meine Unterthanen regieren, damit sie das Leben ohne alle Furcht in Stille hinbrächten, und den, allen Sterblichen erwünschlichen, Frieden genössen.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	013	003	Da ich aber meine Räthe fragte, wie das vollzogen werden könne, so hat Einer, der an Weisheit und Treue die Uebrigen übertrifft, und der nächste nach dem Könige ist, Aman mit Namen,
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	013	004	mir angezeigt, daß in der Landschaften ganzem Umkreise ein Volk zerstreuet sey, das sich neuer Gesetze bedienet, und wider aller Völker Gewohnheit thut, der Könige Befehle verachtet, und aller Völker Eintracht durch seine Zwietracht verletzet.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	013	005	Als wir das vernahmen, und sahen, daß ein einziges Volk wider das ganze menschliche Geschlecht sich empöre, verkehrter Gesetze sich bediene, und unsern Befehlen widerstrebe, auch den Frieden und die Eintracht der uns unterworfenen Länder störe,
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	013	006	haben wir geboten, daß Alle, welche Aman anzeigen wird, der allen Landschaften vorgesetzt, und der nächste nach dem Könige ist, und den wir an Vaters Statt ehren, mit ihren Weibern und Kindern von ihren Feinden vertilgt werden, ohne daß Jemand ihrer schone, am vierzehnten Tage des zwölften Monats Adar des jetzigen Jahres:
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	013	007	damit die bösen Leute an Einem Tage zur Hölle hinabfahren, und unserm Reiche den Frieden wieder geben, den sie gestört haben.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	013	008	Mardochäus aber flehte zu dem Herrn, eingedenk aller seiner Werke,
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	013	009	und sprach: Herr, Herr, allmächtiger König; denn in deine Gewalt ist Alles gelegt, und es ist Niemand, der deinem Willen widerstehen kann, wenn du Israel zu erlösen beschlossen.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	013	010	Du hast Himmel und Erde gemacht, und was in des Himmels Umkreis enthalten.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	013	011	Du bist der Herr von Allem, und es ist Keiner, der deiner Herrlichkeit widerstehet.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	013	012	Dir ist Alles bekannt, und du weißt, daß ich nicht aus Hoffarth und zur Schmach oder aus irgend einem Ehrgeize Solches gethan, daß ich nicht angebetet vor Aman, dem Hochmüthigen;
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	013	013	(denn gerne wäre ich bereit, für Israels Heil auch die Fußstapfen seiner Füße zu küssen)
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	013	014	aber ich fürchtete, die Ehre meines Gottes auf einen Menschen zu bringen, und Jemanden anzubeten außer meinem Gott.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	013	015	Und nun, Herr, König, Gott Abrahams, erbarme dich deines Volkes, weil unsere Feinde uns verderben wollen, und dein Erbe vertilgen.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	013	016	Verschmähe nicht deinen Erbtheil, den du dir errettet aus Aegypten.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	013	017	Erhöre mein Gebeth, und sey gnädig dem Loose deiner Schnur, und wandle unsere Traurigkeit in Freude, daß wir leben, und deinen Namen preisen, Herr; und verschließ' den Mund derer nicht, die dir singen.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	013	018	Auch rief ganz Israel gleichen Sinnes und Flehens zu dem Herrn, darum daß ihnen der gewisse Tod bevorstehen sollte.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	001	Und auch Esther, die Königin, nahm ihre Zuflucht zu dem Herrn; denn sie fürchtete die Gefahr, die so nahe war.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	002	Und als sie abgelegt ihre königlichen Gewande, zog sie Kleider an, die sich zum Weinen und Trauern schickten, und überschüttete das Haupt statt mit allerlei Salben mit Asche und Staub, und demüthigte ihren Leib mit Fasten: und an allen Orten, worin sie vorher sich zu freuen gewohnt war, raufte sie sich die Haare aus.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	003	Und sie flehte zu dem Herrn, dem Gott Israels, und sprach: Mein Herr, der du allein unser König bist, hilf mir Einsamen, die außer dir keinen andern Helfer hat.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	004	Meine Gefahr ist vor meinen Händen.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	005	Ich hörte vom meinem Vater, daß du, Herr, Israel aus allen Völkern, und unsere Väter aus allen ihren Ahnen zurück auserwählet hast, sie zu besitzen als ewiges Erbe. Du hast auch an ihnen gethan, wie du geredet hast.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	006	Nun haben wir gesündigt vor deinen Augen, und darum gabest du uns in die Hand unserer Feinde:
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	007	denn wir haben ihre Götter verehrt. Herr, du bist gerecht!
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	008	Nun aber ist ihnen nicht genug, mit der härtesten Dienstbarkeit uns zu drücken, sie schreiben auch die Stärke ihrer Hände der Macht ihrer Götzen zu,
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	009	wollen deine Verheißungen ändern, dein Erbe vertilgen, den Mund derer, die dich loben, verschließen, und die Herrlichkeit deines Tempels und Altares vernichten,
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	010	um den Mund der Heiden zu öffnen, die Stärke der Götzen zu loben, und einen sterblichen König immerwährend zu preisen.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	011	Gib nicht, Herr, deinen Scepter denen, die nicht sind, daß sie nicht lachen zu unserm Untergange: sondern kehre ihren Rath gegen sie selbst, und vertilge den, der angefangen, wider uns zu wüthen.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	012	Gedenke, Herr, unser, und zeige dich in der Zeit unserer Trübsal, und gib mir Vertrauen, Herr, König der Götter und aller Herrschaft,
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	013	gib ein schickliches Wort in meinen Mund vor dem Angesichte des Löwen, und wandle sein Herz zu Haß gegen unsern Feind, daß er umkomme, er und die Uebrigen, die ihm beistimmen.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	014	Uns aber rette durch deine Hand, und hilf mir, die keine andere Hilfe hat, als dich, Herr, der du Wissenschaft von Allem hast,
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	015	und weißt, daß ich die Herrlichkeit der Gottlosen hasse, und das Beilager der Unbeschnittenen und jedes Fremden verabscheue.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	016	Du kennst meine Noth, daß mir ein Greuel ist das Zeichen des Stolzes und meiner Herrlichkeit, das auf meinem Haupte ist in den Tagen, da ich mich zeige, daß ich es verabscheue wie das Blut einer Blutgängigen, und in den Tagen meines Stillschweigens nicht trage,
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	017	und daß ich nicht gegessen am Tische Amans, noch Gefallen gehabt beim Mahle des Königs, auch den Wein der Trankopfer nicht getrunken,
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	018	daß deine Magd sich niemals gefreuet, seit sie hieher gebracht worden, bis auf den heutigen Tag, ausser in dir Herr, Gott Abrahams.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	014	019	Gott, der du stark bist über Alle, erhöre die Stimme derer, die keine undere Hoffnung haben, und rette ans aus der Hand der Ungerechten, und befreie mich von meiner Furcht.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	001	Und er befahl ihr (ohne Zweifel Mardochäus der Esther) zu dem Könige zu gehen, und für ihr Volk und für ihr Vaterland zu bitten.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	002	Gedenke (sprach er) der Tage deiner Niedrigkeit, wie du aufgezogen worden unter meiner Hand: denn Aman, der Nächste nach dem Könige, hat wider uns geredet zum Tode:
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	003	rufe nun auch du den Herrn an, und sprich bei dem Könige für uns, und errette uns von dem Tode.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	004	Aber am dritten Tage legte sie ihre Trauerkleider ab, und umkleidete sich mit ihrer Herrlichkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	005	Und da sie im Glanze der königlichen Gewande stand, und Gott, den Lenker und Retter Aller, angerufen hatte, nahm sie zu sich zwei Mägdlein:
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	006	und sie lehnte sich auf eines, als könnte sie vor Weichlichkeit und übergroßer Zärtlichkeit ihren Körper nicht mehr tragen:
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	007	und das andere Mägdlein folgte der Herrin, und trug die auf den Boden herniedersinkenden Gewande.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	008	Aber unter dem Antlitze, das rosige Farbe überfloß, und den lieblichen glänzenden Augen barg sie ihr trauernd Gemüth, das von übergroßer Furcht beklemmt war.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	009	Also trat sie durch alle Thüren nach der Reihe, und stellte sich dem Könige gegenüber, wo er auf dem Throne seines Reiches saß, mit königlichen Kleidern angethan, von Gold und kostbaren Steinen glänzend, und schrecklich anzusehen.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	010	Und als er sein Angesicht aufhob, und den Grimm des Herzens mit den funkelnden Augen zu erkennen gab, sank die Königin um, wandelte die Farbe in Blässe, und ließ das matte Haupt auf ihr Mägdlein sinken.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	011	Da verwandelte Gott das Herz des Königs in Sanftmuth: und er sprang eilend und fürchtend vom Throne, und hielt sie in seinen Armen, bis sie wieder zu sich kam, und liebkosete ihr mit diesen Worten:
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	012	Was hast du Esther? Ich bin dein Bruder, fürchte dich nicht!
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	013	Du sollst nicht sterben: denn dieß Gesetz ist gemacht worden für Alle, aber nicht für dich.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	014	Darum tritt herzu, und rühre den Scepter an!
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	015	Und da sie schwieg, nahm er den goldenen Scepter, und legte ihn auf ihren Hals, küßte sie, und sprach: Warum redest du nicht mit mir?
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	016	Und sie antwortete: Ich habe dich angesehen, Herr, wie einen Engel Gottes, und mein Herz ward verwirret aus Furcht vor deiner Herrlichkeit:
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	017	denn du bist sehr wundersam, Herr, und dein Angesicht ist voll der Gnaden.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	018	Und da sie redete, sank sie wieder zusammen, und kam fast von Sinnen.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	015	019	Der König aber erschrack, und alle seine Diener trösteten sie.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	001	Artaxerxes, der große König von Indien bis Aethiopien, entbietet den hundert sieben und zwanzig Statthaltern und den Fürsten, die unsern Befehlen gehorchen, Heil.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	002	Viele haben die Güte der Fürsten und die Ehre, die ihnen verliehen worden, zur Hoffart mißbraucht:
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	003	sie suchen nicht nur die Unterthanen der Könige zu unterdrücken, sondern können auch die ihnen gegebene Herrlichkeit nicht ertragen, und sinnen auf Nachstellungen selbst gegen die, welche ihnen selbe gegeben haben.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	004	Auch sind sie nicht zufrieden, für Wohlthaten nicht zu danken, und an sich selbst die Rechte der Menschheit zu verletzen, sondern meinen auch, sie könnten dem Urtheile des allsehenden Gottes entkommen.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	005	Und in solchen Unsinn gerathen sie, daß sie jene, so die ihnen anvertrauten Aemter fleißig versehen, und Alles so thun, daß sie Jedermanns Lob verdienen, durch die Fallgruben der Lügen zu verderben suchen,
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	006	indem sie die arglosen Ohren der Fürsten, die Andere nach sich selbst beurtheilen, mit listigem Betruge hintergehen.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	007	Solches läßt sich sowohl aus den alten Geschichten erweisen, als aus dem, was sich täglich begibt, wie nämlich die Anschläge der Könige durch die bösen Einflüsterungen Etlicher verkehrt werden.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	008	Darum muß man für den Frieden aller Landschaften sorgen.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	009	Ihr sollt auch nicht meinen, daß es aus einer Leichtfertigkeit unseres Gemüthes komme, wenn wir Verschiedenes befehlen, sondern daß wir Beschluß fassen nach der Beschaffenheit und dem Drange der Zeiten, wie es die Wohlfahrt des gemeinen Wesens erheischet.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	010	Und damit ihr klärlicher verstehet, was wir sagen: Aman, der Sohn Amadathis, von Geschlecht und Gesinnung ein Macedonier, persischem Blute fremd, der unsere Güte mit seiner Grausamkeit befleckte, ist von uns als Fremdling aufgenommen worden,
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	011	und hat solche Freundlichkeit an sich erfahren, daß er unser Vater genannt und von Allen als der nächste nach dem Könige angebetet worden.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	012	Dieser ward so aufgeblasen und hoffärtig, daß er uns Reich und Leben zu rauben suchte.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	013	Denn er strebte mit neuen und unerhörten Ränken den Mardochäus, durch dessen Treue und Wohlthat wir leben, und Esther, die Mitgenossin unsers Reiches, sammt ihrem ganzen Volke zu tödten.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	014	Also gedachte er, wenn sie ermordet wären, unserer Person nachzustellen, die ohne Stütze wäre, und das Reich der Perser auf die Macedonier zu bringen.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	015	Wir haben aber die Juden, die von dem Bösesten der Sterblichen zum Tode bestimmt waren, ganz und gar unschuldig erfunden, ja auch daß sie sich gerechter Gesetze bedienen,
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	016	und Söhne des höchsten und größten Gottes seyen, der immerdar lebet, durch dessen Wohlthat uns und unsern Vätern die Herrschaft ist gegeben und bis auf diesen Tag erhalten worden.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	017	Darum wisset, daß die Briefe, die er unter unserm Namen ausgesandt, ungültig sind:
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	018	um welcher Lasterthat willen er, welcher der Anstifter ist, und sein ganzes Geschlecht vor den Thoren dieser Stadt, das ist zu Susan, am Galgen hängt: und es ist ihm nicht von uns, sondern von Gott vergolten worden, was er verdient hat.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	019	Dieser Befehl aber, denn wir jetzo senden, soll in allen Städten bekannt gemacht werden, daß den Juden erlaubt sey, nach ihren Gesetzen zu leben.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	020	Und ihr sollet ihnen behilflich seyn, daß sie diejenigen, die zu ihrer Vertilgung sich gerüstet hatten, tödten können, am dreizehnten Tage des zwölften Monats, welcher Adar heißt:
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	021	denn diesen Tag der Trauer und Betrübniß hat Gott, der Allmächtige, ihnen in Freude verwandelt.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	022	Darum haltet auch ihr diesen Tag unter den übrigen Festtagen, und feiert ihn mit aller Freude, damit man auch fürderhin erkenne,
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	023	daß Alle, die den Persern treu gehorsamen, verdienten Lohn für ihre Treue erhalten; jene aber, die ihrer Herrschaft nachstellen, für ihre Lasterthat zu Grunde gehen.
+Holy-Bible---German---Joseph-Franz-Allioli	017	EST	016	024	Aber jegliche Landschaft und Stadt, die nicht Theil nehmen will an dieser Feier, soll umkommen durch Feuer und Schwert, und also verwüstet werden, daß sie nicht nur für Menschen, sondern auch Thiere unwegsam wird ewiglich, zur Warnung vor Verachtung und Ungehorsam.
+Holy-Bible---German---Joseph-Franz-Allioli	018	JOB	016	004	Auch ich könnte dergleichen reden wie ihr: und o daß eure Seele an meiner Seele Statt wäre!
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	002	012	Ergreifet die Zucht, daß nicht etwa zürne der Herr, und ihr zum Untergange gehet vom rechten Wege;
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	003	001	Ein Psalm Davids, da er floh vor dem Angesichte Absaloms, seines Sohnes.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	004	001	Zum Ende unter den Liedern. Ein Psalm Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	005	001	Zum Ende, für die, so das Erbe erhält: ein Psalm Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	006	001	Zum Ende unter den Liedern, ein Psalm Davids für die Octav.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	007	001	Ein Psalm Davids, welchen er dem Herrn sang wegen der Worte Chusis, eines Sohnes Jeminis.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	008	001	Zum Ende, für die Kelter. Ein Psalm Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	009	001	Zum Ende, für die Geheimnisse des Sohnes, ein Psalm Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	011	001	Zum Ende, ein Psalm Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	012	001	Zum Ende für die Octav, ein Psalm Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	018	001	Zum Ende. Von dem Knechte Gottes David, der zu dem Herrn redete die Worte dieses Gesanges an dem Tage, da ihn der Herr gerettet aus der Hand aller seiner Feinde und aus der Hand Sauls; und er sprach:
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	019	001	Zum Ende, ein Psalm Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	020	001	Zum Ende, ein Psalm Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	021	001	Zum Ende, ein Psalm Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	022	001	Zum Ende, für Hilfe am Morgen, ein Psalm Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	030	001	Ein Lobpsalm. Bei der Einweihung des Hauses Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	031	001	Zum Ende ein Psalm Davids, für die Verzückung.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	034	001	Von David, als er sich verstellte vor Abimelech, und er ihn von sich ließ, und er fortzog.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	036	001	Zum Ende; von dem Knechte des Herrn, von David selbst.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	038	001	Ein Psalm Davids, zur Erinnerung, vom Sabbate.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	039	001	Zum Ende, für Idithun selbst, ein Gesang Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	040	001	Zum Ende, ein Psalm Davids selbst.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	041	001	Zum Ende, ein Psalm Davids selbst.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	042	001	Zum Ende, eine Unterweisung für die Söhne Cores.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	045	001	Zum Ende, für die, so verwandelt werden sollen, den Söhnen Cores zur Unterweisung, ein Lobgesang auf den Geliebten.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	046	001	Zum Ende, für die Söhne Cores, ein Psalm für die Geheimnisse.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	047	001	Zum Ende, ein Psalm für die Söhne Cores.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	048	001	Ein Psalmlied, für die Söhne Cores, am zweiten Tage der Woche.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	049	001	Zum Ende ein Psalm für die Söhne Cores.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	051	001	Zum Ende, ein Psalm Davids,
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	051	002	da der Prophet Nathan zu ihm gekommen war, nachdem er zu der Bethsabee eingegangen.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	052	001	Zum Ende, eine Unterweisung Davids,
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	052	002	als Doeg, der Idumäer, kam, und dem Saul berichtete: David ist in's Haus Achimelechs gekommen.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	053	001	Zum Ende, für Maeleth, eine Unterweisung Davids. Es spricht der Thor in seinem Herzen: „Es ist kein Gott!“
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	054	001	Zum Ende. Unter den Gesängen eine Unterweisung Davids:
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	054	002	als die Ziphiter kamen, und zu Saul sprachen: Ist David nicht bei uns verborgen?
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	055	001	Zum Ende, unter den Gesängen eine Unterweisung Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	057	001	Zum Ende. Vertilge nicht! eine Denkschrift Davids, als er vor Saul in die Höhle floh.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	058	001	Zum Ende. Vertilge nicht! eine Denkschrift Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	059	001	Zum Ende. Vertilge nicht! Eine Denkschrift Davids, als Saul hinsandte, und sein Haus bewachen ließ, um ihn zu tödten.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	060	001	Zum Ende, für die, so verwandelt werden, eine Denkschrift Davids zur Lehre:
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	060	002	als er Mesopotamien und Sobal in Syrien verheerte, und Joab umkehrte, und im Salzthore zwölf tausend Edomiter erschlug.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	061	001	Zum Ende. Ein Lobgesang Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	062	001	Zum Ende, für Idithun, ein Psalm Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	063	001	Ein Psalm Davids, als er in der Wüste von Edom war.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	064	001	Zum Ende, ein Psalm Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	065	001	Zum Ende, ein Psalm Davids; das Lied des Jeremias und Ezechiel für das Volk der Gefangenschaft, da sie anfingen auszuziehen.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	067	001	Zum Ende, unter den Lobliedern ein Psalmlied Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	068	001	Zum Ende, ein Psalmlied Davids selbst.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	069	001	Zum Ende, für die, so verwandelt werden sollen, von David.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	070	001	Zum Ende, ein Psalm Davids, zum Andenken, daß ihm der Herr geholfen hat.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	075	001	Zum Ende. Vertilg' nicht! Ein Psalmlied Asaphs.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	076	001	Zum Ende, unter den Lobliedern ein Psalm Asaphs. Ein Lied über die Assyrier.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	077	001	Zum Ende, für Idithun, ein Psalm Asaphs.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	080	001	Zum Ende, für die, so verwandelt werden sollen, ein Zeugniß Asaphs, ein Psalm.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	081	001	Zum Ende, für die Kelter, ein Psalm Asaphs selbst.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	083	001	Ein Psalmlied Asaphs.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	084	001	Zum Ende, für die Kelter, ein Psalm für die Söhne Cores.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	085	001	Zum Ende, für die Söhne Cores, ein Psalm.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	088	001	Ein Psalmlied, für die Söhne Cores, zum Ende, für Maheleth als Wechselgesang, eine Unterweisung Emans, des Ezrahiters.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	089	001	Eine Unterweisung Ethans, des Ezrahiters.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	092	001	Ein Psalmlied, am Sabbattage.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	102	001	Gebeth eines Armen, da er in Aengsten war, und vor dem Angesichte des Herrn sein Gebeth ausschüttete.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	108	001	Ein Psalmlied Davids selbst.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	140	001	Zum Ende, ein Psalm Davids.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	142	001	Eine Unterweisung Davids. Ein Gebeth, da er in der Hölle war.
+Holy-Bible---German---Joseph-Franz-Allioli	023	ISA	045	023	Ich habe bei mir selbst geschworen, ein richtiges Wort geht aus meinem Munde, und kehrt nicht zurück,
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	024	Und sie wandelten mitten in den Flammen, und lobten Gott, und priesen den Herrn.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	025	Aber Azarias stand und betete also, that auf seinen Mund mitten im Feuer, und sprach:
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	026	Gepriesen seyst du Herr, Gott unserer Väter: lobwürdig und herrlich ist dein Name in Ewigkeit:
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	027	denn du bist gerecht in Allem, was du uns gethan: alle deine Werke sind Wahrheit, deine Wege gerade, und alle deine Urtheile wahrhaftig.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	028	Denn deine Gerichte, die du geübet, sind wahrhaftig nach Allem, was du über uns und über Jerusalem, die heilige Stadt unserer Väter, gebracht hast: denn alles dieß hast du nach wahrhaftigem Urtheil um unserer Sünden willen verhängt.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	029	Wir haben ja gesündigt und übel gethan, da wir abwichen von dir: wir haben uns in Allem verfehlt:
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	030	auf deine Gebote nicht gehört, sie nicht in Acht gehabt, nicht gethan, wie du uns geboten hattest, damit es uns wohl ginge.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	031	Darum hast du Alles, was du über uns gebracht, und Alles, was du uns gethan, nach wahrhaftigem Urtheile gethan.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	032	Du gabest uns in die Hände unserer ungerechten und überbösen Feinde, der Sünder, und eines ungerechten Königs, des Aergsten auf der ganzen Erde.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	033	Wir dürfen unsern Mund nicht aufthun: zur Schmach und Schande sind wir deinen Knechten und denen, die dich verehren.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	034	Wir bitten, laß uns nicht auf immer in ihren Händen, um deines Namens willen, mach' nicht zu nichte deinen Bund.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	035	Nimm von uns nicht weg deine Barmherzigkeit um Abrahams, deines Geliebten, Isaacs, deines Knechtes, und Israels, deines Heiligen willen,
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	036	zu denen du gesprochen und denen du verheißen, daß du ihren Samen mehrest wie die Sterne des Himmels und wie den Sand, der am Ufer des Meeres ist:
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	037	denn, Herr, wir sind geringer geworden als alle Völker: wir sind nun gedemüthigt vor der ganzen Erde um unserer Sünden willen.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	038	Wir haben zur Zeit weder Fürsten, noch Feldherrn, noch Propheten, noch Brandopfer, noch Schlachtopfer, noch Speisopfer, noch Räucherwerk, noch einen Ort, wohin wir die Erstlinge dir brächten,
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	039	daß wir bei dir Gnade fänden. Aber nimm uns an, da wir zerknirschten Herzens und gebeugten Geistes sind.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	040	Wie wenn wir Widder und Farren und Tausend von fetten Schafen zum Brandopfer brächten: also laß dir heute vor deinem Angesicht unser Opfer gefallen: denn die auf dich vertrauen, werden nicht zu Schanden.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	041	Wir folgen dir nun nach von ganzem Herzen, und fürchten dich, und suchen dein Angesicht.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	042	Laß uns nicht zu Schanden werden, sondern thu' mit uns nach deiner Sanftmuth und nach der Menge deiner Barmherzigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	043	Erlöse uns durch deine Wunder, und gib die Ehre deinem Namen, o Herr.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	044	Laß Alle zu Schanden werden, die deinen Knechten Böses erzeigen: laß sie zu Schanden werden durch deine ganze Macht, und zerbrich ihre Stärke.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	045	Sie sollen erfahren, daß du der Herr bist, der einzige Gott, der da herrlich ist auf der ganzen Erde.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	046	Und die Diener des Königs, welche sie hineingeworfen hatten, hörten nicht auf, den Ofen mit Erdharz, Stoppeln, Pech und dürren Reisern zu hitzen:
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	047	und die Flammen schlugen zum Ofen heraus neun und vierzig Ellen hoch:
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	048	und brachen aus, und ergriffen die Chaldäer, die sie bei dem Ofen antrafen.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	049	Denn der Engel des Herrn senkte sich mit Azarias und seinen Gesellen hinab in den Ofen, und schlug die Feuerflammen zum Ofen hinaus,
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	050	und machte es mitten im Ofen, wie wenn der Wind wehet zur Thauzeit: und das Feuer berührte sie nicht im Mindesten, und war ihnen weder zu Leid noch zur Last.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	051	Da lobten die Drei Gott wie aus Einem Munde, und verherrlichten, und priesen ihn im Ofen, und sprachen:
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	052	Gepriesen seyest du Herr, du Gott unserer Väter: du bist lobwürdig und herrlich und überaus erhaben in Ewigkeit: dein heiliger herrlicher Name sey gepriesen, preiswürdig und überaus erhaben in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	053	Gepriesen seyest du in dem heiligen Tempel deiner Herrlichkeit: der du hoch preiswürdig und hochherrlich bist in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	054	Gepriesen seyest du auf dem Throne deines Reiches: der du hochpreiswürdig und hochherrlich bist in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	055	Gepriesen seyest du, der du durchschauest die Abgründe und sitzest über den Cherubim: hochpreiswürdig und hochherrlich bist du in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	056	Gepriesen seyest du am Firmamente des Himmels: der du lobwürdig und herrlich bist in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	057	Preiset den Herrn, ihr alle Werke des Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	058	Preiset den Herrn, ihr Engel des Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	059	Preiset, ihr Himmel, den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	060	Preiset, ihr alle Wasser über dem Himmel, den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	061	Preiset den Herrn, ihr alle Kräfte des Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	062	Sonne und Mond, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	063	Sterne des Himmels, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	064	Regen und Thau, preiset Alle den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	065	Alle Winde Gottes, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	066	Feuer und Hitze, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	067	Kälte und Hitze, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	068	Thau und Reif, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	069	Frost und Kälte, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	070	Eis und Schnee, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	071	Nacht und Tag, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	072	Licht und Finsterniß, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	073	Blitz und Wolken, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	074	Die Erde lobe den Herrn: sie lobe und erhebe ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	075	Berge und Hügel, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	076	Alles, was grünet auf Erden, preise den Herrn: es lobe und erhebe ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	077	Ihr Brunnen preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	078	Meere und Flüsse, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	079	Ihr Wallfische, und Alles, was sich in den Wassern regt, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	080	All ihr Vögel des Himmels, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	081	All ihr wilde und zahme Thiere preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	082	Ihr Menschenkinder, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	083	Israel preise den Herrn: es lobe und erhebe ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	084	Ihr Priester des Herrn, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	085	Ihr Diener des Herrn, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	086	Ihr Geister und Seelen der Gerechten, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	087	Ihr Heilige und von Herzen Demüthige, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	088	Ananias, Azarias, Misael, preiset den Herrn: lobet und erhebet ihn über Alles in Ewigkeit: denn er errettete uns aus der Hölle, und erlöste uns aus der Hand des Todes, und befreite uns mitten aus der brennenden Flamme, und riß uns aus der Mitte des Feuers.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	089	Danket dem Herrn; denn er ist gut: denn in Ewigkeit währet seine Barmherzigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	003	090	Preiset, alle Frommen, den Herrn, den Gott der Götter: lobet und danket ihm; denn in alle Ewigkeit währt seine Barmherzigkeit.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	001	Ein Mann wohnte zu Babylon, der Joakim hieß.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	002	Dieser nahm ein Weib, Susanna genannt, eine Tochter Helcias, die sehr schön war, und Gott fürchtete.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	003	Denn weil ihre Aeltern gerecht waren, unterwiesen sie ihre Tochter nach dem Gesetze Moses.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	004	Joakim aber war sehr reich, und hatte einen Baumgarten, der nahe bei seinem Hause war: und die Juden kamen bei ihm zusammen, weil er unter Allen der Ansehnlichste war.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	005	Und man bestellte in diesem Jahre aus dem Volke zwei Richter wie jene, von denen der Herr geredet hatte: denn die Ungerechtigkeit zu Babylon ist von den Aeltesten ausgegangen, von den Richtern, die da schienen, das Volk zu regieren.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	006	Diese kamen oft in das Haus Joakims, und Alle, die etwas vor Gericht suchten, kamen (dahin) zu ihnen.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	007	Wenn aber das Volk um die Mittagszeit wieder weggegangen war, begab sich Susanna in den Baumgarten ihres Mannes, zu lustwandeln.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	008	Und die Aeltesten sahen sie täglich hineingehen und herumwandeln: und sie entbrannten von böser Lust nach ihr:
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	009	und im verkehrten Sinne wandten sie ihre Augen ab, den Himmel nicht mehr zu sehen, und der gerechten Gerichte nicht mehr zu gedenken.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	010	Beide waren von Liebe zu ihr verwundet, aber Keiner entdeckte dem Andern seinen Schmerz:
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	011	denn sie schämten sich, einander die böse Lust zu gestehen, weil sie Susanna entehren wollten.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	012	Und sie lauerten täglich mit größerer Sorgfalt, sie zu sehen: und Einer sprach zu dem Andern:
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	013	Wir wollen nach Hause gehen; denn es ist Zeit zum Mittagessen. So gingen sie aus dem Hause, und schieden von einander.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	014	Aber sie kehrten wieder um, und trafen zusammen. Da fragte Einer den Andern um die Ursache, und sie gestanden sich die böse Lust: dann setzten sie zusammen die Zeit fest, wann sie selbe allein finden könnten.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	015	Es begab sich aber, da sie auf einen gelegenen Tag warteten, daß Susanna, von zwei Mägdlein nur begleitet, nach ihrer Gewohnheit in den Baumgarten ging, sich zu baden: denn es war heiß.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	016	Es war Niemand darin außer den zwei Aeltesten, die sich verborgen hatten, und nach ihr schauten.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	017	Und sie sprach zu den Mägdlein: Bringet mir Oel und Seife, und schließet die Thüre des Baumgartens, daß ich mich bade.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	018	Und sie thaten, was sie befohlen hatte: sie schlossen die Thüre des Baumgartens, gingen zur hintern Thüre hinaus, das zu holen, was sie verlangt hatte, und wußten nichts von den Aeltesten, die sich darin versteckt hatten.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	019	Nachdem aber die Mägdlein hinausgegangen waren, machten sich die zwei Aeltesten auf, liefen zu ihr hin, und sprachen:
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	020	Siehe, die Thüre des Baumgartens ist geschlossen, und Niemand siehet uns, und wir brennen von Liebe zu dir: darum thu unsern Willen, und sey uns zu Gefallen.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	021	Willst du das nicht, so bezeugen wir wider dich, daß ein junger Mensch bei dir gewesen, und daß du deßhalb die Mägdlein weggeschickt habest.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	022	Da seufzte Susanna, und sprach: Ich bin bedrängt von allen Seiten: denn wenn ich das thue, so bin ich des Todes: thue ich's aber nicht, so entkomm ich nicht euern Händen.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	023	Aber ich will lieber ohne die That in eure Hände fallen, als sündigen vor dem Angesichte des Herrn.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	024	Und Susanna schrie mit lauter Stimme: und auch die Aeltesten schrieen wider sie.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	025	Und der Eine lief zu der Thüre des Baumgartens, und öffnete sie.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	026	Als aber die Diener des Hauses das Geschrei im Baumgarten hörten, eilten sie aus der Hinterthüre herbei, um zu sehen, was es gebe.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	027	Da führten die Aeltesten ihre Rede, und die Diener schämten sich gar sehr; denn niemals ward solche Rede geführt über Susanna. Am andern Tage,
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	028	da das Volk bei Joakim, ihrem Manne, sich versammelt hatte, kamen auch die zwei Aeltesten, voll böser Anschläge wider Susanna, um sie zu tödten.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	029	Und sie sprachen vor dem Volke: Sendet nach Susanna, der Tochter Helcias, dem Weibe Joakims. Und sie sandten alsbald nach ihr.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	030	Und sie kam mit ihren Aeltern und Kindern, und allen ihren Verwandten.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	031	Susanna aber war voll der Anmuth, und schön von Gestalt.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	032	Aber jene Bösewichter befahlen, sie zu entschleiern (denn sie war verschleiert); um sich so mindestens an ihrer Schönheit zu sättigen.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	033	Da weinten die Ihrigen, und Alle, die sie kannten.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	034	Die zwei Aeltesten aber standen mitten im Volke auf, und legten ihre Hände auf ihr Haupt,
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	035	während sie weinend zum Himmel blickte: denn ihr Herz hatte Vertrauen auf den Herrn.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	036	Und die Aeltesten sprachen: Da wir im Baumgarten allein herumgingen, kam diese mit zwei Mägdlein hinein, schloß die Thüre des Baumgartens, und schickte die Mäglein weg.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	037	Da kam zu ihr ein junger Mensch, der sich versteckt hatte, und sündigte mit ihr.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	038	Wir waren in einem Winkel des Baumgartens, und sahen die Missethat: wir liefen hinzu, und sahen sie in Unzucht beisammen.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	039	Ihn konnten wir nicht festhalten, weil er stärker war, als wir, die Thüre öffnete, und davon lief:
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	040	diese aber ergriffen wir, und fragten sie, welch ein Junge es gewesen, aber sie wollte es uns nicht sagen. Deß sind wir Zeugen!
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	041	Da glaubte ihnen, als Aeltesten und Richtern des Volkes, die Versammlung, und verurtheilte sie zum Tode.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	042	Susanna aber schrie mit lauter Stimme, und sprach: Ewiger Gott, der du das Verborgene kennest, und Alles weißt, ehedenn es geschieht:
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	043	du weißt, daß sie ein falsches Zeugniß wider mich abgelegt haben. Siehe, ich sterbe, obwohl ich nichts von dem gethan habe, was diese boshafter Weise wider mich erdichtet haben!
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	044	Und der Herr erhörte ihre Stimme.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	045	Denn als man sie zum Tode führte, erweckte der Herr den heiligen Geist eines jungen Mannes, Namens Daniel.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	046	Dieser rief mit lauter Stimme: Ich bin unschuldig an ihrem Blute!
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	047	Und es wandte sich alles Volk zu ihm, und sprach: Was ist das für ein Wort, das du gesprochen hast?
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	048	Und Daniel, in ihrer Mitte stehend, sprach: Seyd ihr so thöricht, Söhne Israels, um ohne Urtheil, ohne Erkenntniß des Wahren, eine Tochter Israels zu verdammen?
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	049	Richtet noch ein Mal; denn sie haben falsches Zeugniß wider sie gesprochen.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	050	Da kehrte das Volk eilends zurück, und die Aeltesten sprachen zu ihm: Komm, und setze dich unter uns, und laß uns hören: denn Gott machte dich würdig der Greise.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	051	Und Daniel sprach zu ihnen: Sondert sie weit von einander, so will ich sie verhören!
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	052	Als nun Einer von dem Andern getrennt war, rief er Einen von ihnen zu sich, und sprach zu ihm: Alter Bösewicht, nun kommen über dich deine Sünden, die du ehedem begangen:
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	053	denn du sprachest ungerechte Urtheile, unterdrücktest die Unschuldigen, und sprachest los die Schuldigen, da doch der Herr gesprochen: Einen Unschuldigen und Gerechten sollst du nicht tödten!
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	054	Und nun hast du sie gesehen, so sag, unter welchem Baume du sie miteinander reden gesehen? Er sprach: Unter einem Mastixbaume.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	055	Daniel antwortete: Da hast du recht auf dein Haupt gelogen! Denn siehe, ein Engel Gottes, der den Urtheilsspruch von ihm empfangen hat, wird dich mitten durchhauen!
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	056	Dann schaffte er ihn weg, ließ den Andern kommen, und sprach zu ihm: Abkömmling Chanaans und nicht Judas! Die Schönheit hat dich getäuscht, und die böse Lust dein Herz verkehrt.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	057	So seyd ihr mit den Töchtern Israels verfahren, und sie ließen sich aus Furcht mit euch ein: aber eine Tochter Judas willigte nicht in eure Missethat.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	058	Nun also sag mir: Unter welchem Baume hast du sie zusammen redend gefunden? Er sprach: Unter einem Pflaumenbaume.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	059	Daniel antwortete ihm: Auch du hast recht auf dein Haupt gelogen: denn der Engel des Herrn wartet mit seinem Schwerte, um dich mitten auseinander zu hauen, und euch zu tödten.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	060	Da rief das ganze Volk mit lauter Stimme, und pries Gott, der die rettet, so auf ihn hoffen.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	061	Und sie machten sich auf wider die zwei Aeltesten (denn Daniel hatte sie aus ihrem eignen Munde des falschen Zeugnisses überwiesen), und thaten an ihnen, was sie verschuldet hatten an ihrem Nächsten,
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	062	um nach dem Gesetze Moses zu handeln: und sie tödteten sie: und also ward unschuldig Blut gerettet an diesem Tage.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	063	Aber Helcias und sein Weib lobten Gott wegen ihrer Tochter Susanna, so auch Joakim, ihr Mann, und alle ihre Verwandte, weil keine schändliche That an ihr erfunden worden war.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	064	Und Daniel ward groß von dem Tage an und fürder vor den Augen des Volkes.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	013	065	Und der König Astyages ward beigesetzt zu seinen Vätern, und Cyrus, der Perser, übernahm sein Reich.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	001	Es war aber Daniel des Königs Tischgenoß, und ward höher in Ehren gehalten, denn alle Freunde des Königs.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	002	Und es war ein Götze bei den Babyloniern, Namens Bel: auf denselben wurden täglich zwölf Malter Waitzenmehl, vierzig Schafe und sechs Krüge Wein verwendet.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	003	Auch der König ehrte ihn, und ging täglich dahin, ihn anzubeten: aber Daniel betete seinen Gott an. Und der König sprach zu ihm: Warum betest du den Bel nicht an?
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	004	Er antwortete, und sprach zu ihm: Weil ich keine Götzen verehre, die von Händen gemacht wurden, sondern den lebendigen Gott, der Himmel und Erde erschaffen hat, und Macht hat über Alles, was lebt.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	005	Und der König sprach zu ihm: Scheint dir denn nicht, daß Bel ein lebendiger Gott sey? Siehst du denn nicht, wie viel er täglich ißt und trinkt?
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	006	Daniel antwortete lächelnd: Täusche dich nicht, o König! Denn dieser ist inwendig von Leimen, auswendig von Erz, und isset niemals.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	007	Da ward der König zornig, und ließ seine Priester rufen, und sprach zu ihnen: Sofern ihr mir nicht saget, wer diesen Aufwand verzehret, müsset ihr sterben!
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	008	Zeiget ihr aber, daß Bel dieses esse, so soll Daniel sterben, weil er den Bel gelästert hat. Und Daniel sprach zum Könige: Es geschehe nach deinem Worte!
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	009	Es waren aber der Priester des Bel siebenzig, ohne Weiber, und große und kleine Kinder. Und der König kam mit Daniel in den Tempel Bels.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	010	Und die Priester Bels sprachen: Siehe, wir wollen hinausgehen, und du, o König, setze die Speisen hin, und mische den Wein; schließe dann die Thüre, und versiegle sie mit deinem Ringe.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	011	Wenn du nun Morgens früh hineinkommest, und nicht Alles von Bel verzehrt findest, so wollen wir sterben, oder Daniel, der wider uns gelogen hat.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	012	Und sie nahmens leicht: denn sie hatten unter dem Tische einen heimlichen Eingang gemacht, durch den sie immer hinein gingen, und Alles aufassen.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	013	Als sie nun hinausgegangen waren, setzte der König dem Bel die Speisen vor; Daniel aber befahl seinen Dienern Asche zu bringen. Diese siebete er durch den ganzen Tempel vor dem Könige: dann gingen sie hinaus, schlossen die Thüre, versiegelten sie mit dem Ringe des Königs, und gingen fort.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	014	Aber die Priester kamen des Nachts nach ihrer Gewohnheit sammt ihren Weibern und Kindern, und aßen, und tranken Alles.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	015	Und der König stand am frühesten Morgen auf, und Daniel ging mit ihm.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	016	Und der König sprach: Sind die Siegel unverletzt, Daniel? Er antwortete: Unverletzt, o König!
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	017	Sobald er nun die Thüre geöffnet hatte, blickte der König auf den Tisch, und rief mit lauter Stimme: Groß bist du Bel, und kein Betrug ist an dir!
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	018	Da lächelte Daniel, und hielt den König zurück, daß er nicht hineinginge, und sprach: Sieh auf das Pflaster, und betrachte, was dieß für Fußstapfen sind!
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	019	Und der König sprach: Ich sehe Fußstapfen von Männern, und Weibern und Kindern. Und der König ward zornig.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	020	Dann ließ er die Priester sammt ihren Weibern und Kindern ergreifen, und man zeigte ihm die verborgene Thüre, durch die sie hereinkamen, um, was auf dem Tische war, zu verzehren.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	021	Hierauf ließ sie der König tödten, und gab den Bel in Daniels Gewalt, der ihn sammt seinem Tempel zerstörte.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	022	Und es war auch ein großer Drache an demselben Orte, den die Babylonier verehrten.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	023	Und der König sprach zu Daniel: Siehe, jetzo kannst du nicht sagen, daß dieß kein lebendiger Gott sey: also bete ihn an!
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	024	Und Daniel sprach: Den Herrn, meinen Gott, bete ich an; denn Er ist der lebendige Gott; dieser aber ist kein lebendiger Gott.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	025	Gib mir, o König, nur Gewalt, so will ich ohne Schwert und Stab den Drachen tödten. Und der König sprach: Ich gebe dir sie!
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	026	Da nahm Daniel Pech, Fett und Haare, kochte sie zusammen, machte Klumpen daraus, und gab sie dem Drachen in's Maul: und der Drache zerborst. Dann sprach er: Seht da, welchen Gott ihr verehrtet!
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	027	Als das die Babylonier hörten, wurden sie sehr erzürnt, und rotteten sich zusammen wider den König, und sprachen: Der König ist ein Jude geworden: den Bel hat er zerstört, den Drachen gemordet, die Priester getödtet!
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	028	Und sie gingen zum Könige, und sprachen: Liefere uns Daniel aus, oder wir tödten dich und deine Familie.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	029	Da nun der König sah, daß sie ihn sehr bestürmten, gab er der Gewalt nach, und überließ ihnen den Daniel.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	030	Und sie warfen ihn in die Löwengrube, und er war daselbst sechs Tage lang.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	031	Es waren aber sieben Löwen in der Grube, denen man täglich zwei Körper und zwei Schafe gab: nur damals wurden sie ihnen nicht gegeben, damit sie den Daniel fressen sollten.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	032	Und in Judäa war ein Prophet, Namens Habacuc. Derselbe hatte ein Muß gekocht, Brod in die tiefe Schüssel eingebrockt, und ging auf das Feld, um es den Schnittern zu bringen.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	033	Da sprach der Engel des Herrn zu Habacuc: Bring das Mittagessen, das du hast, dem Daniel nach Babylon, der in der Löwengrube ist.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	034	Und Habacuc sprach: Herr, ich habe Babylon nicht gesehen, und weiß die Grube nicht.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	035	Da ergriff ihn der Engel des Herrn bei seinem Schopfe, und trug ihn an den Haaren seines Hauptes, und setzte ihn mit seines Geistes Schnelligkeit zu Babylon über die Grube hin.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	036	Und Habacuc rief, und sprach: Daniel, du Diener Gottes, nimm das Mittagessen, das dir Gott geschickt hat.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	037	Und Daniel sprach: So hast du, o Gott, meiner gedacht, und nicht verlassen, die dich lieben!
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	038	Und Daniel stand auf, und aß. Der Engel Gottes aber brachte den Habacuc eilig wieder an seinen Ort zurück.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	039	Und der König kam am siebenten Tage, über Daniel zu trauern: er kam zur Löwengrube, und sah hinein, und siehe, da saß Daniel mitten unter den Löwen.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	040	Und der König rief mit lauter Stimme, und sprach: Groß bist du, Herr, Gott Daniels! Und er ließ ihn herausziehen aus der Löwengrube,
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	041	aber diejenigen die ihn verderben wollten, in die Grube werfen: und sie wurden alsbald gefressen vor seinen Augen.
+Holy-Bible---German---Joseph-Franz-Allioli	027	DAN	014	042	Dann sprach der König: Alle, die auf der ganzen Erde wohnen, sollen den Gott Daniels fürchten; denn er ist der Retter, der Zeichen und Wunder thut auf Erden, der Daniel aus der Löwengrube erlöset hat.
+Holy-Bible---German---Joseph-Franz-Allioli	028	HOS	002	023	Und ich will sie mir aussäen auf Erden, und mich über die erbarmen, die Ohn-Barmherzigkeit hieß,
+Holy-Bible---German---Joseph-Franz-Allioli	030	AMO	006	010	Einen holt sein Verwandter, um ihn zu verbrennen, und die Gebeine aus dem Hause zu schaffen, und spricht zu dem im Innern des Hauses: Ist noch Jemand bei dir?
+Holy-Bible---German---Joseph-Franz-Allioli	043	JOH	006	051	Ich bin das lebendige Brod, das vom Himmel herabgekommen ist.
+Holy-Bible---German---Joseph-Franz-Allioli	066	REV	012	018	Und er stellte sich auf den Sand des Meeres.
 Holy-Bible---German---Open-Bible	001	GEN	025	034	
 Holy-Bible---German---Open-Bible	001	GEN	026	034	
 Holy-Bible---German---Open-Bible	001	GEN	029	035	
@@ -9305,6 +9672,11 @@ Holy-Bible---Italian---Conferenza-Episcopale-Italiana	044	ACT	028	029
 Holy-Bible---Italian---Conferenza-Episcopale-Italiana	045	ROM	016	024	
 Holy-Bible---Italian---Conferenza-Episcopale-Italiana	064	3JO	001	014	Spero però di vederti presto e parleremo a viva voce.
 Holy-Bible---Italian---Conferenza-Episcopale-Italiana	066	REV	012	018	E si fermò sulla spiaggia del mare.
+Holy-Bible---Italian---Freedom-Bible	042	LUK	017	036	
+Holy-Bible---Italian---Freedom-Bible	044	ACT	008	037	
+Holy-Bible---Italian---Freedom-Bible	044	ACT	015	034	
+Holy-Bible---Italian---Freedom-Bible	044	ACT	024	007	
+Holy-Bible---Italian---Freedom-Bible	045	ROM	016	025	
 Holy-Bible---Italian---Italian-Giovanni-Diodati-Bible	001	GEN	035	022	Ed avvenne, mentre Israele abitava in quel paese, che Ruben andò, e si giacque con Bilha, concubina di suo padre; e Israele lo intese.
 Holy-Bible---Italian---Italian-Giovanni-Diodati-Bible	007	JDG	005	031	Così periscano, o Signore, tutti i tuoi nemici; E quelli che amano il Signore [Sieno] come quando il sole esce fuori nella sua forza.
 Holy-Bible---Italian---Italian-Giovanni-Diodati-Bible	009	1SA	020	042	Poi Gionatan disse a Davide: Vattene in pace; conciossiachè abbiamo giurato amendue l'uno all'altro, nel Nome del Signore, dicendo: Il Signore sia [testimonio] fra me e te, e fra la mia progenie e la tua, in perpetuo.
@@ -11985,6 +12357,8 @@ Holy-Bible---Naga-Pidgin---Nagamese-Bible	064	3JO	001	014	Kintu moi tumikhan ke 
 Holy-Bible---Naga-Pidgin---Nagamese-Bible	066	REV	012	018	Titia etu ajgar samundar usorte khara korise.
 Holy-Bible---Naga-Tutsa---Tutsa-Naga-Bible	064	3JO	001	014	Nga tuungmaang eje ang lang sen damdoh elaang ih chomui suh ah, eno erah doh seng pupuh damdoh chomui ino ma roongwaan ih.
 Holy-Bible---Naga-Tutsa---Tutsa-Naga-Bible	066	REV	012	018	Eno dragoon ah juusih kaang ni chapta.
+Holy-Bible---Nahali---Nahali-Bible	064	3JO	001	014	पुण मी जेल्दीच तुवाह मीलाह ओहली मार आसा हे, तेवी आपु आमने सामने वातु केरहु।
+Holy-Bible---Nahali---Nahali-Bible	066	REV	012	018	एने एजगेर देरीयान मीरे जाईन उबरी गीयो।
 Holy-Bible---Ncane---Ncane-Bible	044	ACT	015	034	
 Holy-Bible---Ncane---Ncane-Bible	064	3JO	001	014	N'yɛnɛ lɛ shɛɛ shige nto n'yɛŋ lo wo le, besa wo jɛme muh yɛde muh le bɛ ajii.
 Holy-Bible---Ncane---Ncane-Bible	066	REV	012	018	Yi mo yi gɛɛŋ yi tu yi lɛme ŋgɛɛme yi joo yì baaŋ le.
@@ -12169,6 +12543,365 @@ Holy-Bible---Pogolo---Pogoro-Bible	066	REV	012	018	Su njoka kagoloka mumpeku mwa
 Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-New-Alphabet	064	3JO	001	014	A i kaporoporeki, me koren, me i pan kilang uk, kita ap pan kasokasoi pena.
 Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-Old-Alphabet	064	3JO	001	014	A i kaporoporeki, me koren, me i pan kilan uk, kita ap pan kajokajoi pena.
 Holy-Bible---Polci---Polci-Bible	042	LUK	023	017	
+Holy-Bible---Polish---Jakub-Wujek-Bible	004	NUM	020	028	I zewłókszy Aarona z szat jego, obłókł w nie Eleazara syna jego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	006	JOS	004	023	Gdy osuszył Pan Bóg wasz wody jego przed oczyma waszemi, ażeście przeszli:
+Holy-Bible---Polish---Jakub-Wujek-Bible	006	JOS	005	014	A on odpowiedział: Nie: alem jest Hetman wojska Pańskiego, i terazem przyszedł.
+Holy-Bible---Polish---Jakub-Wujek-Bible	007	JDG	005	031	Tak niechaj zginą wszyscy nieprzyjaciele twoi Panie: a którzy cię miłują, jako się jaśni słońce kiedy wschodzi, tak niechaj świecą.
+Holy-Bible---Polish---Jakub-Wujek-Bible	009	1SA	020	042	I rzekł Jonathas do Dawida: Idź w pokoju: cośmy przysięgli oba na imie Pańskie, mówiąc: Pan niech będzie między mną i tobą, i między nasieniem mojem i nasieniem twojem aż na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	011	1KI	022	043	I chodził wszystką drogą Asa ojca swego, i nie ustąpił z niej: i czynił co było prawo przed oczyma Pańskiemi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	010	004	I rzekł Mardocheusz: Od Bogać się to stało.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	010	005	Wspomniałem na sen, którym widział, toż znaczący: a nic się z niego nie odmieniło.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	010	006	Małe źródło, które urosło w rzekę, i obróciło się w światłość i w słońce, i w wody wielkie się rozlało: jest Esther, którą król wziął za żonę, i chciał, aby była królową.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	010	007	A dwa smokowie: jestem ja i Aman.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	010	008	Narodowie, którzy się byli zebrali: ci są, którzy chcieli zgładzić imię Żydowskie.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	010	009	A naród mój, jest lud Izraelski, który wołał do Pana, i zachował Pan lud swój: i wybawił nas ode wszystkiego złego: i uczynił znaki wielkie i dziwy między narody.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	010	010	I rozkazał, aby dwa losy były, jeden ludu Bożego, a drugi wszystkich narodów.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	010	011	I przyszły oba losy na dzień złożony od onego czasu przed Bogiem wszem narodom:
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	010	012	I wspomniał Pan na lud swój, i zmiłował się nad swem dziedzictwem.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	010	013	I będą obchodzone te dni w miesiącu Adar, czternastego i piętnastego dnia tegoż miesiąca, ze wszystką pilnością i z weselem ludu w jednę gromadę zebranego, na wszystkie napotem rodzaje ludu Izraelskiego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	011	001	Roku czwartego za królowania Ptolomeusa i Kleopatry, Dositheus, który się mienił być kapłanem i z rodu Lewitckiego, i Ptolomeus syn jego przynieśli ten list Phurim, który powiedzieli, że przełożył Lysimachus syn Ptolomeusów w Jeruzalem.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	011	002	Roku wtórego za królowania Artaxerxa wielkiego, pierwszego dnia księżyca Nisan, widział sen Mardocheusz syn Jair, syna Semei, syna Cis, z pokolenia Benjamin:
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	011	003	Człowiek Żydowin, który mieszkał w mieście Susis, mąż zacny, i między pierwszemi dworu królewskiego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	011	004	A był z tej liczby więźniów, które był przeniósł Nabuchodonozor król Babiloński z Jeruzalem, z Jechoniaszem królem Judzkim:
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	011	005	A sen jego był ten: Ukazały się głosy i burzenia, i grzmienia, i trzęsienia ziemie, i zamieszanie wielkie na ziemi:
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	011	006	Alić oto dwa wielcy smokowie, i gotowi potkać się z sobą.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	011	007	Na których wołanie wzruszyły się wszystkie narody, aby walczyły przeciw narodowi sprawiedliwych.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	011	008	I był on dzień ciemności i niebezpieczeństwa, utrapienia i ucisku, i okrutny strach na ziemi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	011	009	I zatrwożył się naród sprawiedliwych, bojąc się złego swego, i gotowy na śmierć.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	011	010	I wołali do Boga: a gdy oni krzyczeli, źródło małe urosło rzeką wielką, i rozlało się wielką wodą.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	011	011	Światłość i słońce weszło, i poniżeni byli powyższeni, i pożarli zacne.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	011	012	Co gdy ujrzał Mardocheusz, i wstał z łoża, myślił coby chciał Bóg uczynić: i wbił sobie w serce, chcąc wiedzieć coby sen znaczył.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	012	001	A na on czas mieszkał na dworze królewskim, z Bagatha i z Thaa rzezańcami królewskimi, którzy byli odźwiernymi pałacu.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	012	002	A gdy wyrozumiał myśli ich, i starania ich pilnie wypatrzył, doszedł, iż się chcieli targnąć na króla Artaxerxa, i dał o tem znać królowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	012	003	Który obudwu dawszy na próbę, gdy się przyznali, kazał wieść na śmierć.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	012	004	A król to co się stało, w kroniki wpisał: ale i Mardocheusz pamiątkę rzeczy wypisał.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	012	005	I rozkazał mu król, aby mieszkał na pałacu, dawszy mu dary za odniesienie.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	012	006	A Aman syn Amadath Bugejczyk był nasławniejszy przed królem, i chciał zaszkodzić Mardocheuszowi, i narodowi jego, dla dwu rzezańców królewskich, którzy byli straceni.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	013	001	Król wielki Artaxerxes, od Indyej aż do Aethyopiej, sto dwadzieścia i siedm krain przełożonym i książętom, którzy są pod jego panowaniem, zdrowia.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	013	002	Gdyż nad barzo wielą narodów panuję, i wszystekem świat podbił pod moc swoję, nie chciałem jednak źle używać wielkości mocy, ale łaskawością i łagodnością sprawować poddane, aby bez żadnego strachu żywot spokojnie wiodąc, pokoju, którego wszyscy ludzie pragną, zażywali.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	013	003	Ale gdym się pytał Rad moich, jakoby się to wypełnić mogło, jeden z nich, który mądrością i wiernością inne przechodził, i był po królu wtóry, imieniem Aman,
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	013	004	Oznajmił mi, że jest lud po wszystkim świecie rozprószony, który nowych praw używa, i przeciwko wszech narodów zwyczajowi czyniąc, królewskim rozkazaniem gardzi, i zgodę wszech narodów swoją niezgodą targa.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	013	005	Czego, gdyśmy się dowiedzieli, widząc, że jeden naród odporny, przeciwko wszemu rodzajowi ludzkiemu przewrotnych praw używa, a naszemu się rozkazaniu sprzeciwia, a pokój i zgodę krain nam poddanych targa,
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	013	006	Rozkazaliśmy, aby którekolwiek Aman (który nad wszystkimi krainami jest przełożony, i wtóry po królu, i którego na miejscu ojca czciemy) pokaże, z żonami i z dziećmi od nieprzyjaciół swych byli wygładzeni, a żeby się ich żaden nie użałował, czternastego dnia dwunastego miesiąca Adar roku niniejszego:
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	013	007	Aby złościwi ludzie jednego dnia stąpiwszy do piekła, przywrócili królestwu naszemu pokój, który byli zgwałcili.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	013	008	A Mardocheusz modlił się Panu, pamiętając na wszystkie sprawy jego,
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	013	009	I rzekł: Panie, Panie, królu wszechmogący, bo w mocy twojej wszystko jest położono, i niemasz, ktoby się móg woli twej sprzeciwić, jeśli będziesz chciał zachować Izrael.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	013	010	Tyś stworzył niebo i ziemię, i cokolwiek się okręgiem niebieskim zamyka.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	013	011	Panem wszystkich jesteś, i niemasz, ktoby się sprzeciwił majestatowi twemu.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	013	012	Wszystko znasz, i wiesz, żem ani z pychy, ani ze wzgardy, ani z jakiej czci pragnienia to uczynił, żem się nie kłaniał Amanowi napyszniejszemu.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	013	013	(Dla zachowania bowiem ludu Izraelskiego gotówbych był i stopy nóg jego całować,)
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	013	014	Alem się bał, abym czci Boga mego nie przeniósł na człowieka, a żebych się nikomu nie kłaniał, oprócz Boga mego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	013	015	A teraz Panie królu, Boże Abrahamów, zmiłuj się nad ludem twym, boć nas chcą nieprzyjaciele naszy wytracić, i dziedzictwo twoje wygubić.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	013	016	Nie wzgardzaj cząstki twojej, którąś sobie wykupił z Egiptu.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	013	017	Wysłuchaj prośbę moję, a bądź miłościw działowi i sznurkowi twemu, a obróć żałobę naszę w wesele, abyśmy żywi będąc, chwalili imię twoje Panie, a nie zamykaj ust o tobie śpiewających.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	013	018	Wszystek też Izrael takiemże sercem i modlitwą wołał do Pana, przeto, iż nad nimi pewna śmierć wisiała.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	001	Esther też królowa uciekła się do Pana, bojąc się niebezpieczeństwa, które nadchodziło.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	002	A zewłókszy się z odzienia królewskiego, płaczu i żałobie przystojne szaty wzięła, a miasto rozlicznych olejków, popiołem i gnojem głowę napełniła, i ciało swe postami poniżyła, i wszystkie miejsca na, których przedtem zwykła bywać wesoła, targaniem włosów napełniła.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	003	I prosiła Pana Boga Izraelskiego, mówiąc: Panie mój, któryś sam jest królem naszym, wspomóż mię opuszczoną, a która oprócz ciebie żadnego innego pomocnika nie ma.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	004	Niebezpieczeństwo moje jest w ręku moich.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	005	Słyszałam od ojca mego, żeś ty Panie wziął Izraela ze wszech narodów, a ojce nasze ze wszystkich pozad przodków ich, abyś posiadł dziedzictwo wieczne, i uczyniłeś im jakoś rzekł.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	006	Zgrzeszyliśmy przed oczyma twemi, i przetoś nas dał w ręce nieprzyjaciół naszych:
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	007	Bośmy służyli bogom ich. Sprawiedliwyś jest Panie.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	008	Lecz teraz nie mają na tem dosyć, że nas ciężką niewolą ściskają, ale siłę rąk swoich mocy bałwańskiej przypisując,
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	009	Chcą odmienić obietnice twoje, i wytracić dziedzictwo twoje, i zawrzeć usta chwalących cię, i zgasić sławę kościoła i ołtarza twego,
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	010	Aby otworzyli usta poganów, a chwalili możność bałwanów, i wielbili cielesnego króla na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	011	Nie dawajże Panie sceptrum twego tym, którzy nie są, by się nie śmiali na upadek nasz: ale obróć radę ich na nie, a tego, który się począł srożyć na nas, zatrać.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	012	Wspomni Panie, a ukaż się nam czasu ucisku naszego, a daj mi śmiałość Panie królu Bogów, i wszystkiej mocy:
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	013	Daj mowę ozdobną w usta moje przed oczyma lwa, a obróć serce jego ku nienawiści nieprzyjaciela naszego, aby i on zginął, i inni, którzy się z nim zgadzają.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	014	A nas wybaw ręką twoją, a wspomóż mię, żadnej innej pomocy nie mającej, jedno ciebie Panie, który masz wiadomość wszystkich rzeczy,
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	015	I wiesz że w nienawiści mam chwałę grzesznych, a iż mię mierzi łoże nieobrzezańców, i każdego obcego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	016	Ty wiesz potrzebę moję, żeć się brzydzę znakiem pychy i chwały mojej, która jest na głowie mojej, we dni okazowania mego, a żeć mię mierzi jako szmat miesięcznej niewiasty, a żeć jej nie noszę w dzień milczenia mego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	017	Iżem też nie jadała u stołu Aman, ani mi się podobała uczta królewska, anim piła wina mokrych ofiar.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	018	I nigdy się nie weseliła służebnica twoja od tego czasu, jakom tu zawiedziona, aż do dnia dzisiejszego, jedno w tobie Panie Boże Abrahamów.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	014	019	Boże mocny nade wszystkie wysłuchaj głos tych, którzy żadnej nadzieje nie mają, a wybaw nas z rąk złośliwych, i wyrwi mię z bojaźni mojej.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	001	I rozkazał jej (bez pochyby), aby weszła do króla, i przyczyniła się za ludem swym, i za ojczyzną swoją.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	002	Pamiętaj (prawi) na dni uniżenia twego, jakoś wychowana na rękach moich: bo Aman wtóry po królu mówił przeciwko nam na śmierć:
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	003	Ty wzywaj Pana, i mów królowi o nas, i wybaw nas od śmierci.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	004	A dnia trzeciego złożyła z siebie szaty ubioru swego, i odziana jest chwałą swoją.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	005	A gdy się świeciła w odzieniu królewskiem, i wzywała wszystkich rządźce i zbawiciela Boga, wzięła z sobą dwie służebnice:
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	006	I na jednej się wspierała, jakoby od rozkoszy i od wielkiej ciała subtelności sama sobą władać nie mogła:
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	007	A druga panna szła za panią, wleczącą się po ziemi szatę niosąc.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	008	A ona sama różaną barwą na twarzy rozlaną, i wdzięcznemi a jasnemi oczyma, smutne serce swe i zbytnią bojaźnią ściśnione pokrywała.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	009	Wszedszy tedy porządnie przez wszystkie drzwi, stanęła przed królem, gdzie on siedział na stolicy królestwa swego, obleczony w szaty królewskie, i świecący się od złota i od drogiego kamienia, a był srogiego wejrzenia.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	010	A gdy podniósł oblicze swe, i pałającemi oczyma zapalczywość serca swego pokazał, upadła królowa, i zblaszy omdlała, głowę na panience służebnej położyła.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	011	I odmienił Bóg serce królewskie w łaskawość, i wnet ulększy się o nię, skoczył z stolice, a trzymając ją swemi rękoma, ażby przyszła ksobie, temi jej słowy pobłażał:
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	012	Cóżci Esther? jaciem jest brat twój, nie bój się.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	013	Nie umrzesz: bo nie na cię, ale na inne wszystkie to prawo uczyniono.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	014	Przystąp tedy, a dotkni się sceptru.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	015	A gdy ona milczała, wziął złote berło, i położył na jej szyjej, i pocałował ją, i rzekł: Przecz mi nie mówisz?
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	016	A ona odpowiedziała: Ujrzałam cię panie, jako Anioła Bożego, i strwożyło się serce moje dla bojaźni ozdoby twojej.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	017	Abowiemeś barzo dziwny panie, a oblicze twoje jest pełne wdzięczności.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	018	A gdy mówiła, zasię upadła, i ledwie nie umarła.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	015	019	A król się frasował, i wszyscy służebnicy jego cieszyli ją.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	001	Król wielki Artaxerxes od Indyej aż do Aethyopiej, sto dwadzieścia i siedmi ziem, książętam i przełożonym, którzy są posłuszni naszego rozkazania, zdrowia życzy.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	002	Wiele ludzi dobroci panów, i czci, którą im wyrządzili, źle na pychę używali:
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	003	I nie tylko poddane królewskie zagubić usiłują, ale czci, którą im dano niez nosząc, na oneż którzy dali o zdradzie myślą.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	004	A mało na tem mają, że nie dziękują za dobrodziejstwa, i gwałcą na prawo łaski im pokazanej, ale też mniemają, że dekretu Boga, który wszystko widzi, ujść mogą.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	005	I tak dalece w szaleństwo zaszli, że te, którzy urzędów sobie zwierzonych pilnie przestrzegają, i tak się na wszem sprawują, aby byli godni wszystkich pochwalenia, kłamstwy tajemnemi wywrócić usiłują:
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	006	Gdy uszy pańskie proste, a z swego przyrodzenia inne szacujące, chytrą zdradą oszukiwają.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	007	Która rzecz i z starych historyj dowodzi się, i z tego co się na każdy dzień dzieje, jako złem niektórych ludzi poduszczaniem, chęci królewskie bywają nakażone.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	008	Przetoż potrzeba obmyślać pokój wszystkich krain.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	009	A nie macie mniemać, jeśli różne rzeczy rozkazujemy, żeby to z lekkości myśli naszej pochodziło, ale że według sposobu i potrzeby czasu, jako wyciąga pożytek rzeczy pospolitej, wyroki wydawamy.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	010	A żebyście to co mówiemy jaśniej zrozumieli: Aman syn Amadathy, sercem i rodem Macedończyk, i ode krwie Perskiej daleki, i naszę dobrotliwość okrucieństwem swem mażący, obcym będąc od nas jest przyjęty:
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	011	I doznał przeciw sobie tak wielkiej ludzkości, że go ojcem naszym zwano, i kłaniali się mu wszyscy wtóremu po królu:
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	012	Który się w tak wielką nadętość pychy podniósł, że się o to starał, aby nas i królestwa i ducha zbawił.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	013	Abowiem Mardocheusza, za którego wiernością i dobrodziejstwem żywiemy, i towarzyszkę królestwa naszego Esther, ze wszystkim narodem ich, nowemi jakimiś a niesłychanemi chytrościami żądał na śmierć:
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	014	To myśląc, aby one pobiwszy, zasadzki czynił na opuściałość naszę, i królestwo Perskie do Macedonów przeniósł.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	015	A my od naniecnotliwszego, ze wszech ludzi, Żydy na śmierć skazane, w żadnej zgoła winie nie naleźliśmy, ale przeciwnym obyczajem praw sprawiedliwych używających,
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	016	I synami nawyższego i nawiętszego, i zawsze żywiącego Boga, za którego dobrodziejstwem, i ojcom naszym i nam królestwo jest dane, i aż po dziś dzień zachowane.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	017	Przetoż one listy, które on był naszem imieniem rozesłał, wiedzcie być kassowane.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	018	Dla której złości, przed bramami tego miasta, to jest Susan, i sam który knował, i wszystek ród jego na szubienicach wisi: nie my, ale Bóg oddał mu co zasłużył.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	019	A wyrok ten, który teraz ślemy, po wszystkich miastach niech będzie zawieszony, żeby wolno było Żydom używać praw swoich.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	020	Którym macie dopomagać, aby one, którzy się na pobicie ich gotowali mogli pobić, trzynastego dnia miesiąca dwunastego, który zowią Adar.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	021	Abowiem ten dzień smutku i żałość Bóg wszechmogący odmienił im w radość.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	022	Ztądże i wy między innemi święty ten dzień policzajcie, i obchodźcie ji ze wszelką radością, aby i napotem wiedziano,
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	023	Ze wszyscy, którzy Persam wiernie służą, godną za wierność swą zapłatę odnoszą: a którzy królestwu ich na zdradzie są, giną dla złości.
+Holy-Bible---Polish---Jakub-Wujek-Bible	017	EST	016	024	A wszelka kraina i miasto, któreby nie chciało być uczestnikiem tego święta, niech mieczem i ogniem zginie, i niech tak będzie wygładzone, żeby nie tylko ludziom, ale i bestiam drogi przez nie na wieki nie było, na przykład wzgardy i nieposłuszeństwa.
+Holy-Bible---Polish---Jakub-Wujek-Bible	018	JOB	016	004	Mogłem i ja podobne wam rzeczy mówić: ale daj Boże, by była dusza wasza miasto dusze mojej:
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	002	012	Chwyćcie się nauki, by się kiedy nie rozgniewał Pan: i nie poginęliście z drogi sprawiedliwej.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	003	001	Psalm Dawidowi, gdy uciekał przed Absolomem synem swoim.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	004	001	Na koniec w pieśniach, Psalm Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	005	001	Na koniec za tę, która dziedzictwa dostępuje, Psalm Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	006	001	Na koniec w pieśniach, Psalm Dawidowi na oktawę.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	007	001	Psalm Dawidów, który śpiewał Panu za słowa Chusy syna Jemini.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	008	001	Na koniec za prasy, Psalm Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	009	001	Na koniec za tajemnice synowskie, Psalm Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	011	001	Na koniec, Psalm Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	012	001	Na koniec na oktawę, Psalm Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	018	001	Na koniec, słudze Pańskiemu Dawidowi, który mówił Panu słowa pieśni tej, w dzień gdy, go wyrwał Pan z ręki wszystkich nieprzyjaciół jego, i z ręki Saulowej, i rzekł.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	019	001	Na koniec, Psalm Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	021	001	Na koniec, Psalm Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	022	001	Na koniec, za przyjęcie poranne, Psalm Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	030	001	Psalm pieśni, na poświącaniu domu Dawidowego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	031	001	Na koniec, Psalm Dawidowi, na zachwycenie.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	034	001	Dawidowi, kiedy odmienił twarz swoję, przed Achimelechem, i opuścił go, i odszedł.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	036	001	Na koniec, słudze Pańskiemu samemu Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	038	001	Psalm Dawidowi na rozpamiętanie, o Sobocie.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	039	001	Na koniec, samemu Idithun pieśń Dawidowa.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	040	001	Na koniec, Psalm samemu Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	041	001	Na koniec Psalm samemu Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	042	001	Na koniec, wyrozumienie synom Kore.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	043	001	Psalm Dawidowi. Osądź mię Boże, a rozeznaj sprawę moję od narodu nie świętego, od człowieka niesprawiedliwego i zdradliwego wyrwi mię.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	045	001	Na koniec, dla tych, którzy będą odmienieni synom Kore, ku wyrozumieniu, pieśń dla miłego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	046	001	Na koniec, Synom Kore, za tajemnice, Psalm.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	047	001	Na koniec, prze syny Kore Psalm.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	048	001	Psalm pienia, synów Kore, wtórego dnia Sabbathu.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	049	001	Na koniec, synom Kore Psalm.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	051	001	Na koniec, Psalm Dawidów.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	051	002	Gdy przyszedł do niego prorok Nathan, kiedy był wszedł do Bethsabeiej.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	052	001	Na koniec, wyrozumienie Dawidowi
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	052	002	Kiedy przyszedł Doeg Idumejczyk, i oznajmił Saulowi, przyszedł Dawid w dom Achimelecha.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	053	001	Na koniec, na Maeleth wyrozumienia Dawidowi. Rzekł głupi w sercu swojem: Niemasz Boga.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	054	001	Na koniec, w wierszach wyrozumienia Dawidowi,
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	054	002	Kiedy przyszli Zyphejanie, i rzekli do Saula: aza się u nas Dawid nie zataił?
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	055	001	Na koniec, w wierszach wyrozumienia Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	057	001	Na koniec, nie zatracaj, Dawidowi na napis tytułu, gdy uciekał przed Saulem do jaskiniej.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	058	001	Na koniec, nie zatracaj, Dawidowi na napis tytułu.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	059	001	Na koniec, nie zatracaj, Dawidowi na napis tytułu, kiedy posłał Saul i strzegł domu jego, żeby go zabił.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	060	001	Na koniec, za tymi, którzy będą odmienieni na napis tytułu, samemu Dawidowi na naukę:
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	060	002	Kiedy spalił Mezopotamią Syryjską, i Sobal: i wrócił się Joab i poraził Idumeą w dolinie Zup Solnych, dwanaście tysięcy.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	061	001	Na koniec, w pieśniach Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	062	001	Na koniec, przez Idithuna, Psalm Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	063	001	Psalm Dawidowi, gdy był na puszczy Idumejskiej.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	064	001	Na koniec, Psalm Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	065	001	Na koniec, Psalm Dawidowi. Pieśń Jeremiasza, i Ezechiela, ludu przeprowadzenia, kiedy poczęli iść w drogę.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	067	001	Na koniec, w Hymnach, Psalm pienia Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	068	001	Na koniec, Psalm pieśni samemu Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	069	001	Na koniec, za te, którzy będą odmienieni, Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	070	001	Na koniec, Psalm Dawidowi, na pamiątkę, że go Bóg wybawił.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	075	001	Na koniec, nie zatracaj Psalm pieśni Asaphowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	076	001	Na koniec, w Hymnach, Psalm Asaphowi, pieśń na Assyryjczyki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	077	001	Na koniec, przez Idithuna, Psalm Asaphowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	080	001	Na koniec, dla tych którzy będą odmienieni, świadectw Asaphowi, Psalm.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	081	001	Na koniec, za prasy, Psalm samemu Asaphowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	083	001	Pienie Psalmu Asaphowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	084	001	Na koniec, za prasy, synom Korego, Psalm.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	085	001	Na koniec, synom Kore, Psalm.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	088	001	Pienie Psalmu Synom Kore, na koniec, na Maelecie, ku odpowiadaniu, wyrozumienia Emana Esrahity.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	089	001	Wyrozumienia Ethana Esrahitskiego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	092	001	Psalm pienia, na dzień Sobotni.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	102	001	Modlitwa ubogiego, kiedy jest w ucisku, a wylewa przed Panem prośbę swoję.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	108	001	Pienie Psalmu samemu Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	140	001	Na koniec, Psalm Dawidowi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	019	PSA	142	001	Wyrozumienia Dawidowi, gdy był w jaskini, modlitwa.
+Holy-Bible---Polish---Jakub-Wujek-Bible	023	ISA	045	023	Przysiągłem sam przez się, wynidzie z ust moich słowo sprawiedliwości, a nie wróci się.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	024	I chodzili w pośród płomienia chwaląc Boga, i błogosławiąc Panu.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	025	A stojąc Azariasz tak się modlił, i otworzywszy usta swe w pośród ognia, rzekł:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	026	Błogosławionyś jest Panie Boże ojców naszych, i chwalebne i sławne imię twoje na wieki:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	027	Boś sprawiedliwy jest we wszystkich rzeczach, któreś nam uczynił: i wszystkie sprawy twe prawdziwe, a drogi twoje proste, i wszystkie sądy twoje prawdziwe.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	028	Abowiem sądy swoje prawdziwe uczyniłeś według wszego coś na nas dopuścił, i na miasto święte ojców naszych Jerusalem: boś w prawdzie i w sądzie przywiódł to wszystko dla grzechów naszych.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	029	Bośmy zgrzeszyli, i źleśmy czynili odstępując od ciebie: i wystąpiliśmy we wszystkiem:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	030	A nie słuchaliśmy, aniśmy strzegli przykazania twego, aniśmy czynili jakoś nam rozkazał, aby się nam dobrze działo.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	031	A tak wszystko coś przywiódł na nas, i wszystko coś nam uczynił, sprawiedliwymeś sądem uczynił:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	032	I dałeś nas w ręce nieprzyjaciół naszych niesprawiedliwych i złośliwych, i przestępników, i królowi niesprawiedliwemu, i nagorszemu nad wszystkę ziemię.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	033	A teraz nie możemy ust otworzyć: sromotą i hańbą staliśmy się sługom twoim, i tym, którzy cię chwalą.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	034	Prosimy cię, abyś nas na wieki nie podawał dla imienia twego, a nie rozruszał przymierza twego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	035	A nie oddalaj od nas miłosierdzia twego, dla Abrahama umiłowanego twego, i Izaaka sługi twego, i Izraela świętego twego:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	036	Do którycheś mówił obiecując, żeś miał rozmnożyć nasienie ich jako gwiazdy niebieskie, i jako piasek, który jest na brzegu morskim:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	037	Bo nas ubyło Panie, więcej niźli wszystkich narodów, i jesteśmy dziś podli na wszystkiej ziemi, dla grzechów naszych.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	038	I nie mamy tego czasu książęcia, i hetmana, i proroka, ani całopalenia, ani ofiary, ani obiaty, ani kadzenia, ani miejsca pierwocin przed tobą,
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	039	Żebyśmy mogli znaleść miłosierdzie twoje: ale z umysłem skruszonym i z duchem upokorzonym niech będziem przyjęci.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	040	Jako w całopaleniu baranów i wołów, i jako w tysiącach baranków tłustych: tak niechaj będzie ofiara nasza dzisia przed tobą, abyć się podobała: bo niemasz zawstydzenia ufającym w tobie.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	041	A teraz idziem za tobą ze wszystkiego serca, i bojemy się ciebie, i szukamy oblicza twego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	042	Nie zawstydzaj nas: ale uczyń z nami według łaskawości twojej, i według mnóstwa miłosierdzia twego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	043	A wyrwi nas według dziwów twoich: a daj chwałę imieniowi twemu Panie:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	044	A niech będą zawstydzeni wszyscy, którzy pokazują sługom twoim złości, niech będą zawstydzeni wszelką mocą twoją, a siła ich niechaj będzie pokruszona:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	045	A niech wiedzą, żeś ty jest Pan Bóg sam, i chwalebny na okręgu ziemie.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	046	A słudzy królewscy, którzy je byli wrzucili, nie przestawali podpalać pieca naphtą, i zgrzebiami, i smołą, i winnym chróstem,
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	047	A płomień wychodził nad piecem na czterdzieści i dziewięć łokci:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	048	I wypadł i popalił, które nalazł podle pieca z Chaldejczyków.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	049	A anioł Pański stąpił z Azaryaszem i z towarzyszami jego w piec: i wyrzucił płomień ogniowy z pieca,
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	050	I uczynił śród pieca, jakoby wiatr rosisty przewiewający, i nie dotknął się ich zgoła ogień, ani zasmucił, ani żadnej przykrości nie uczynił.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	051	Tedy ci trzej jakoby jednemi usty chwalili, i wysławiali, i błogosławili Boga w piecu, mówiąc:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	052	Błogosławiony jesteś Panie Boże ojców naszych: i chwalebny i sławny, i wywyższony na wieki: i błogosławione imię chwały twojej, i chwalebne i wywyższone po wszystkie wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	053	Błogosławionyś jest w kościele świętym chwały twojej: i przenachwalebniejszy i przenasławniejszy na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	054	Błogosławionyś jest na stolicy królestwa twego: i przenachwalebniejszy, i przenawyższeńszy na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	055	Błogosławionyś jest, który wypatrujesz przepaści a siedzisz na Cherubim, i chwalebny i naprzewyższeńszy na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	056	Błogosławionyś jest na utwierdzeniu niebieskiem: i sławny, i chwalebny na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	057	Błogosławcie wszystkie sprawy Pańskie Panu- chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	058	Błogosławcie aniołowie Pańscy Panu: chwalcie i wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	059	Błogosławcie niebiosa Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	060	Błogosławcie wody wszystkie, które są na niebie Panu: chwalcie i wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	061	Błogosławcie wszystkie mocy Pańskie Panu: chwalcie i wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	062	Błogosławcie słońce i miesiącu Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	063	Błogosławcie gwiazdy niebieskie Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	064	Błogosławcie wszelki dżdżu i roso Pana: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	065	Błogosławcie wszystkie wiatry Boże Pana: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	066	Błogosławcie ogniu i gorąco Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	067	Błogosławcie zimno i ciepło Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	068	Błogosławcie rosy i szron Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	069	Błogosławcie mróz i zimno Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	070	Błogosławcie lody i śniegi Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	071	Błogosławcie nocy i dni Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	072	Błogosławcie światłość i ciemności Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	073	Błogosławcie błyskawice i obłoki Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	074	Niech błogosławi ziemia Pana: niech chwali i wywyższa go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	075	Błogosławcie góry i pagórki Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	076	Błogosławcie wszystko rodzące na ziemi Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	077	Błogosławcie źródła Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	078	Błogosławcie morza i rzeki Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	079	Błogosławcie wielorybowie, i wszystko co się rucha w wodach Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	080	Błogosławcie wszyscy ptacy powietrzni Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	081	Błogosławcie wszystkie bestye i bydło Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	082	Błogosławcie synowie ludzcy Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	083	Niech błogosławi Izrael Pana: niech go chwali, a wywyższa go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	084	Błogosławcie kapłani Pańscy Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	085	Błogosławcie słudzy Pańscy Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	086	Błogosławcie duchowie i dusze sprawiedliwych Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	087	Błogosławcie święci a pokornego serca Panu: chwalcie a wywyższajcie go na wieki.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	088	Błogosławcie Ananiaszu, Azaryaszu, Misaelu Panu: chwalcie a wywyższajcie go na wieki. Bo wydarł nas z piekła, i wybawił z ręki śmierci, i wyjął nas z pośrodku płomienia pałającego, i z pośród ognia wyrwał nas.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	089	Wyznawajcie Panu bo dobry, bo na wieki miłosierdzie jego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	003	090	Błogosławcie wszyscy chwalcy Panu Bogu Bogów: chwalcie i wyznawajcie mu: bo na wszystkie wieki miłosierdzie jego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	001	I był mąż mieszkający w Babilonie, a imię jego Joakim.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	002	I pojął żonę imieniem Zuzannę, córkę Helcyasza barzo piękną i bojącą się Boga.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	003	Bo rodzice jej, będąc sprawiedliwi, wyćwiczyli córkę swą według zakonu Mojżeszowego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	004	A Joakim był barzo bogaty, i miał sad podle domu swego, a do niego się Żydowie schodzili, iż był ze wszystkich napoczciwszy.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	005	A postanowieni są dwa starcy z ludu sędziami onego roku, o których Pan powiedział: Iż wyszła nieprawość z Babilonu od starszych sędziów, którzy siłę zdali, żeby lud rządzili.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	006	Ci często bywali w domu Joakimowym, i przychodzili do nich wszyscy, którzy mieli sądy.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	007	A gdy się lud wracał w przypołudnie, wchodziła Zuzanna, i przechadzała się po sadu męża swego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	008	I widali ją starcy na każdy dzień wchodzącą i przechodzącą się: i zapalili się pożądliwością jej:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	009	I wywrócili rozum swój, i odwrócili oczy swe, aby nie patrzyli w niebo, ani pamiętali na sądy sprawiedliwe.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	010	Byli tedy obadwa zranieni miłością jej, a jeden drugiemu nie oznajmił bólu swego:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	011	Bo się wstydali jeden drugiemu oznajmić pożądliwości swej, chcąc z nią grzech popełnić:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	012	I strzegli na każdy dzień tem pilniej, aby ją widzieli. I rzekł jeden do drugiego:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	013	Pódźmy do domu, bo godzina obiadu jest, i wyszedłszy rozeszli się.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	014	A wróciwszy się przyszli na jedno miejsce: a pytając się jeden do drugiego przyczyny, wyznali pożądliwość swoję: a tedy społem postanowili czas, kiedyby ją samę zastać mogli.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	015	I przydało się, gdy pilnowali dnia sposobnego, weszła niekiedy, jako wczora, i dziś trzeci dzień ze dwiema samemi dziewkami, i chciała się myć w sadzie: bo gorąco było:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	016	A nie był tam nikt oprócz dwu starców zatajonych, i przypatrujących się jej.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	017	Rzekła tedy dziewkom: Przynieście mi olejku, i mydła, a drzwi u sadu zamknicie, abych się zmyła:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	018	I uczyniły tak jako była kazała: i zamknęły drzwi u sadu, i wyszły tyłem, aby przyniosły co była rozkazała. A nie wiedziały, iż się tam byli skryli starcy.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	019	A gdy wyszły dziewki, powstali dwa starcy, i przybiegli do niej, i rzekli:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	020	Oto drzwi sadu są zamknione, a nikt nas nie widzi, a my w pożądliwości twojej jesteśmy: przetoż przyzwól nam, a spi z nami.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	021	A jeśli nie będziesz chciała, damy przeciw tobie świadectwo, że był z tobą młodzieniec, a żeś dla tego wypuściła dziewki od siebie.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	022	Westchnęła Zuzanna i rzekła: Ciasno na mię ze wsząd: bo jeśli to uczynię, śmierć mi jest: a jeśli nie uczynię, nie ujdę rąk waszych.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	023	Ale mi lepiej bez uczynku, wpaść w ręce wasze: niźli zgrzeszyć przed obliczem Pańskiem.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	024	I zawołała głosem wielkim Zuzanna: zawołali też i starcowie przeciwko niej,
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	025	I bieżał jeden do drzwi sadu i otworzył. bieżeliśmy do nich, i widzieliśmy je mające sprawę z sobą.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	026	A czeladź domowa usłyszawszy wołanie w sadu, werwali się tyłem, chcąc widzieć coby to było.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	027	A gdy starcy powiedzieli, zawstydzili się słudzy barzo: bo nigdy nie była mówiona taka mowa o Zuzannie.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	028	I było nazajutrz, gdy się lud zszedł do Joakima męża jej, przyszli i dwa starcy, pełni myśli złościwej przeciw Zuzannie, aby ją stracili.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	029	I rzekli przed ludem: Poślicie do Zuzanny córci Helcyaszowej żony Joakimowej, i wnet posłali.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	030	I przyszła z rodzicmi i z synami, i ze wszystkimi krewnemi swemi.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	031	A była Zuzanna subtelna i pięknego wejrzenia.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	032	A oni złośliwi kazali ją odkryć, (bo była zakryta), żeby się przynajmniej tak nasycili piękności jej.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	033	A tak płakali przyjaciele jej, i wszyscy, którzy ją znali.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	034	I powstawszy dwa starcy w pośród ludu, włożyli ręce swe na głowę jej.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	035	Która płacząc wejrzała w niebo: bo serce jej było ufanie mające w Panu.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	036	I rzekli starcy: Gdyśmy się sami przechodzili w sadzie, weszła ta ze dwiema dziewkami: i zamknęła drzwi sadu, i odesłała dziewki od siebie.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	037	I przyszedł do niej młodzieniec, który się był skrył, i spał z nią.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	038	A my, gdyśmy byli w kącie sadu, widząc nieprawość,
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	039	A onegośmy pojmać nie mogli, iż był mocniejszy niźli my, a otworzywszy drzwi wyskoczył.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	040	Ale tę pojmawszy, pytaliśmy jej coby to był za młodzieniec, i nie chciała nam oznajmić.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	041	Tej rzeczy jesteśmy świadkami. Uwierzyło im pospólstwo, jako starcom i sędziom ludu, i skazali ją na śmierć.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	042	A Zuzanna zawołała głosem wielkim, i rzekła: Boże wieczny, który znasz skryte rzeczy, który wiesz wszystko pierwej niźli się stanie,
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	043	Ty wiesz, że fałszywe świadectwo wydali przeciwko mnie: a oto umieram, gdyżem nie uczyniła nic z tych rzeczy, które ci na mię złośliwie zmyślili.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	044	I wysłuchał Pan głosu jej.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	045	A gdy ją wiedziono na śmierć, wzbudził Pan ducha świętego pacholęcia młodego, któremu imię Daniel:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	046	I zawołał głosem wielkim: Czystym ja jest od krwie tej.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	047	I obróciwszy się wszystek lud do niego, rzekł: Co to za mowa, którąś ty powiedział?
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	048	Który gdy stanął w pośrodku ich, rzekł: tak szaleni synowie Izrael? nie rozsądziwszy, ani się prawdy dowiedziawszy, skazaliście na śmierć córkę Izraelską?
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	049	Wróćcie się do sądu, bo fałszywe świadectwo mówili przeciwko niej.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	050	Wrócił się tedy lud z kwapliwością, i rzekli mu starszy: Pódź, siądź a w pośród nas, a ukaż nam: ponieważ ci Bóg dał cześć starości.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	051	I rzekł do nich Daniel: Rozłączcie je precz, jednego od drugiego, a będę ich sądził.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	052	Gdy tedy byli rozłączeni jeden od drugiego, zawołał jednego z nich, i rzekł do niego. Zastarzały we złych dniach, teraz przyszły grzechy twe, któreś czynił przed tem:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	053	Sądząc sądy niesprawiedliwe, tłumiąc niewinne, a wypuszczając winne: gdyż Pan mówi: Niewinnego i sprawiedliwego nie będziesz zabijał.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	054	Teraz tedy, jeśliś ją widział, powiedz, pod którem drzewem widziałeś, je rozmawiające z sobą. Który rzekł: pod trzmielem.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	055	I rzekł Daniel: Prawieś skłamał na głowę twoję: bo oto Anioł Boży wziąwszy od niego skazanie, rozetnie cię na poły.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	056	I odwiódłszy go, kazał przyść drugiemu: i rzekł mu: Nasienie Chanaan, a nie Judzkie, piękność cię uwiodła, i pożądliwość wywróciła serce twoje.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	057	Takeście czynili córkom Izraelskim, a one bojąc się mówiły wam: ale córka Judzka nie ścierpiała niecnoty waszej.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	058	Teraz tedy powiedz mi, pod którem drzewem pojmałeś je mówiące z sobą? który rzekł: Pod jodłą
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	059	I rzekł mu Daniel: i tyś czyście skłamał na twą głowę, bo czeka Anioł Pański mający miecz, aby cię rozciął na poły, a zabił was.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	060	Tedy wszystko zgromadzenie zawołało głosem wielkim, i błogosławili Boga, który wybawia pokładające w nim nadzieję.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	061	I powstali przeciw dwiema starcom (bo je był przekonał Daniel z ust ich, iż fałszywe świadectwo dali) i uczynili im jako byli źle uczynili przeciw bliźniemu.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	062	Aby uczynili według zakonu Mojżeszowego i zabili je, a krew niewinna dnia onego była wybawiona.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	063	A Helcyasz i żona jego chwalili Boga, za córkę swą Zuzannę z Joakimem mężem jej, i ze wszemi powinowatemi, że się nie nalazła w niej rzecz sprosna.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	064	A Daniel stał się wielki w oczach ludu, od onego dnia i na potem.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	013	065	A król Astyages przyłożon jest do ojców swoich, i przyjął Cyrus Persa królestwo.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	001	A Daniel jadał z królem, i był we czci nad wszystkie przyjacioły jego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	002	Był też bałwan u Babilończyków imieniem Bel: a wydawano nań na każdy dzień dwanaście czwiercień białej mąki, i czterdzieści owiec, i sześć bareł wina.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	003	Król też chwalił go, i chodził na każdy dzień kłaniać się mu: ale Daniel chwalił Boga swego. I rzekł mu król: Przecz nie chwalisz Bela?
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	004	Który odpowiadając, rzekł mu: Iż nie chwalę bałwanów ręką uczynionych, ale Boga żywiącego, który stworzył niebo i ziemię, i ma moc nad wszelkiem ciałem.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	005	I rzekł król do niego: nie zda się tobie Bel być Bogiem żywiącym? A za nie widzisz jako wiele jada i pija na każdy dzień?
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	006	I rzekł Daniel, uśmiechnąwszy się: Nie myl się królu: Bo ten wewnątrz jest gliniany, a zwierzchu miedziany, a nie jada nigdy.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	007	I rozgniewawszy się król, przyzwał ministrów jego, i rzekł im: Jeśli mi nie powiecie, kto jest co jada te nakłady, pomrzecie.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	008	A jeśli pokażecie iż to Bel jada, umrze Daniel, iż bluźnił przeciw Belowi. I rzekł Daniel królowi: Niech tak będzie według słowa twego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	009	A było ministrów Belowych siedmdziesiąt, oprócz żon i dzieci i synów. I przyszedł król z Danielem do zboru Bel.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	010	I rzekli ministrowie Belowi: Oto my wychodzimy precz, a ty królu połóż potrawy, i nalej wina: a zamkni drzwi, i zapieczętuj sygnetem twoim:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	011	A gdy wnidziesz rano, jeśli nie najdziesz, że wszystko Bel pojadł, śmiercią pomrzemy, abo więc Daniel, który kłamał przeciwko nam.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	012	A niedbali bo byli uczynili tajemne weszcie pod stołem, i przez nie zawżdy wchodzili, a ono pożerali.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	013	Stało się tedy, gdy oni wyszli, król postawił potrawy przed Belem: Daniel rozkazał sługom swym i przynieśli popiołu, i przesiał po wszystkim zborze przed królem: i wyszedłszy zamknęli drzwi, a zapieczętowawszy sygnetem królewskim, odeszli.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	014	Tedy ministrowie weszli w nocy wedle zwyczaju swego, i żony, i synowie ich: i wszystko zjedli i spili.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	015	A król wstał rano, i Daniel z nim:
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	016	I rzekł król: Całeli są pieczęci Danielu? który odpowiedział: Całe królu.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	017	A zaraz gdy drzwi otworzył, pojrzawszy król na stół, zawołał głosem wielkim: Wielkiś jest Belu, a niemasz u ciebie żadnej zdrady.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	018	I rośmiał się Daniel: i zadzierżał króla, aby nie wchodził wewnątrz: I rzekł: Oto tło, obacz czyje to są stopy.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	019	I rzekł król: Widzę stopy mężów, i niewiast, i dzieci I rozgniewał się król.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	020	Tedy pojmał ministry, i żony, i syny ich, i ukazail mu skryte drzwiczki, któremi wchodzili, i zjadali to co bywało na stole.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	021	A tak pomordował je król, i dał Bela w moc Danielowi: który go wywrócił i zbór jego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	022	I był smok wielki na onem miejscu, i chwalili go Babilończycy.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	023	I rzekł król Danielowi: Oto teraz rzec nie możesz, żeby ten nie był Bóg żyjący: Przetoż kłaniaj się mu.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	024	Ale Daniel rzekł: Panu Bogu memu się kłaniam: bo on jest Bóg żywiący, a ten nie jest Bóg żywiący.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	025	Ale ty królu daj mi moc, a zabiję smoka bez miecza i kija. I rzekł król. Dajęć.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	026	Wziął tedy Daniel smoły, i sadła, i sierci, i zwarzył je społu: A naczynił sztuk, i dał w gębę smokowi, i rozpukł się smok. I rzekł: Oto kogoście chwalili.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	027	Co usłyszawszy Babilończycy, rozgniewali się barzo: a zebrawszy się na króla, rzekli: Król się stał Żydem. Bela zepsował, smoka zabił, i ministry pomordował.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	028	A gdy przyszli do króla, rzekli: Wydaj nam Daniela: bo inaczej, zabijemy cię, i dom twój.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	029	Widząc tedy król, że gwałtownie nań nalegali: gwałtem przymuszony, wydał im Daniela.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	030	Którzy go wrzucili w dół lwi, i był tam przez sześć dni.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	031	A w dole było lwów siedm, i dawano im na każdy dzień dwoje ciała, i dwie owcy: a na ten czas nie dano im, aby pożarli Daniela.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	032	A był Habakuk prorok w Judzkiej ziemi, a on był uwarzył potrawę i nadrobił był chleba na misę, i szedł na pole, aby zaniósł żeńcom.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	033	I rzekł Anioł pański do Habakuka: Zanieś obiad — który masz, do Babilonu Danielowi, który jest w lwim dole.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	034	I rzekł Habakuk: Panie, Babilonum nie widział, a o dole nie wiem.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	035	I ujął go anioł pański za wierzch głowy, a niósł go za włos głowy jego, i postawił go w Babilonie nad dołem w pędzie ducha swego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	036	I zawołał Habakuk, mówiąc: Danielu sługo Boży, weźmi obiad, któryć Bóg posłał.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	037	I rzekł Daniel: Wspomniałeś na mię Boże, a nieopuściłeś tych, którzy cię miłują.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	038	I wstawszy Daniel, jadł. A anioł pański natychmiast postawił zaś Habakuka na miejscu jego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	039	Przyszedł tedy król dnia siódmego, aby płakał Daniela: i przyszedł do dołu, i wejrzał weń: a oto Daniel siedzący między lwami.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	040	I zawołał król głosem wielkim rzekąc: Wielkiś jest Panie Boże Danielów. I wyciągnął go z dołu lwiego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	041	A one, którzy byli przyczyną zatracenia jego, wrzucił w dół, i pożarci są we mgnieniu oka przed nim.
+Holy-Bible---Polish---Jakub-Wujek-Bible	027	DAN	014	042	Tedy król rzekł: wszyscy mieszkający po wszej ziemi niech się boją Boga Danielowego: bo on jest zbawiciel, czyniący znaki i cuda na ziemi: który wybawił Daniela z dołu lwiego.
+Holy-Bible---Polish---Jakub-Wujek-Bible	028	HOS	002	023	I posieje ją sobie w ziemi, i zmiłuje się nad tą która była Bez miłosierdzia:
+Holy-Bible---Polish---Jakub-Wujek-Bible	030	AMO	006	010	I weźmie go blizki jego, i spali go, aby wyniósł kości z domu: i rzecze temu, który jest wewnątrz domu. Jestli jeszcze u ciebie?
+Holy-Bible---Polish---Jakub-Wujek-Bible	066	REV	012	018	I stanął na piasku morskim.
 Holy-Bible---Polish---Open-Access-Word-of-Life	064	3JO	001	014	mam bowiem nadzieję, że niebawem cię odwiedzę, a wtedy porozmawiamy o wszystkim osobiście.
 Holy-Bible---Polish---Polish-Gdansk	011	1KI	022	043	I chodził po wszystkiej drodze Azy, ojca swego, a nie odchylał się od niej, czyniąc to, co było dobrego przed oczyma Pańskiemi.
 Holy-Bible---Polish---Polish-Gdansk	019	PSA	003	001	Psalm Dawidowy, gdy uciekał przed Absalomem, synem swoim.
@@ -12334,11 +13067,17 @@ Holy-Bible---Romani-Vlax---Gurbet-Luke	064	3JO	001	014	al nadima kaj sigate ka d
 Holy-Bible---Romani-Vlax---Gurbet-Luke	066	REV	012	018	Tegani i Aždaja ačhili ki obala e moresi.
 Holy-Bible---Romanian---Bayash-Luke	042	LUK	005	030	
 Holy-Bible---Romanian---Free-Bible	042	LUK	017	036	
+Holy-Bible---Romanian---Free-Bible	042	LUK	023	017	
 Holy-Bible---Romanian---Free-Bible	044	ACT	008	037	
 Holy-Bible---Romanian---Free-Bible	044	ACT	015	034	
 Holy-Bible---Romanian---Free-Bible	044	ACT	024	007	
 Holy-Bible---Rote-Dela---Rote-Dela-Bible	064	3JO	001	014	Huu au hule-huleꞌ fo nda dooꞌ sa na ata tandaa, fo ruꞌa nggita ola-olaꞌ neuꞌ ena.
 Holy-Bible---Rote-Dela---Rote-Dela-Bible	066	REV	012	018	Basa ma, mengge-buta a neu nambariiꞌ nangginggio sia tasi suun.
+Holy-Bible---Russian---Freedom-Bible	042	LUK	017	036	
+Holy-Bible---Russian---Freedom-Bible	044	ACT	008	037	
+Holy-Bible---Russian---Freedom-Bible	044	ACT	015	034	
+Holy-Bible---Russian---Freedom-Bible	044	ACT	024	007	
+Holy-Bible---Russian---Freedom-Bible	045	ROM	016	025	
 Holy-Bible---Russian---Russian-Synodal-Translation	006	JOS	024	034	В тот день сыны Израилевы, взяв ковчег Божий, носили с собою, и Финеес был священником вместо Елеазара, отца своего, доколе не умер и не был погребен в городе своем Гаваафе.
 Holy-Bible---Russian---Russian-Synodal-Translation	006	JOS	024	035	И сыны Израилевы пошли каждый в свое место и в свой город.
 Holy-Bible---Russian---Russian-Synodal-Translation	006	JOS	024	036	И стали сыны Израилевы служить Астарте и Астарофу и богам окрестных народов; и предал их Господь в руки Еглона, царя Моавитского, и он владел ими восемнадцать лет.
@@ -13492,6 +14231,366 @@ Holy-Bible---Spanish---Reina-Valera-1909	032	JON	001	017
 Holy-Bible---Spanish---Reina-Valera-NT-1858	064	3JO	001	014	Porque espero verte en breve, y hablarémos boca á boca.
 Holy-Bible---Spanish---Sencillo-Bible	009	1SA	013	001	
 Holy-Bible---Spanish---Spanish-New-Open-Bible	064	3JO	001	014	Espero verte pronto y entonces hablaremos en persona.
+Holy-Bible---Spanish---Torres-Amat-Bible	004	NUM	020	028	Donde despojando á Aaron de sus vestiduras, revistió con ellas á Eleazar su hijo.
+Holy-Bible---Spanish---Torres-Amat-Bible	006	JOS	004	023	Secando el Señor Dios vuestro sus aguas á vuestra vista, hasta que hubisteis pasado:
+Holy-Bible---Spanish---Torres-Amat-Bible	006	JOS	005	014	El cual respondió: No soy lo que piensas; sino que soy el príncipe ó caudillo del ejército del Señor, que acabo de llegar.
+Holy-Bible---Spanish---Torres-Amat-Bible	007	JDG	005	031	Perezcan, Señor, como Sisara todos tus enemigos: y brillen como el sol en su oriente los que te aman.
+Holy-Bible---Spanish---Torres-Amat-Bible	009	1SA	020	042	En conclusion Jonathás dijo á David: Vete en paz: todo aquello que los dos hemos jurado en el nombre del Señor, diciendo: El Señor sea testigo entre mí y entre tí, entre mi descendencia y la tuya para siempre.....
+Holy-Bible---Spanish---Torres-Amat-Bible	011	1KI	022	043	Josaphat siguió en todo los pasos de su padre Asá, sin desviarse jamás; haciendo lo que era recto delante del Señor.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	010	004	Entonces Mardocheo dijo: Esto es obra de Dios.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	010	005	Acuérdome de un sueño que tuve, el cual significaba estas mismas cosas, y ninguna de ellas ha quedado sin cumplirse.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	010	006	Ví una pequeña fuente que creció hasta hacerse un rio: despues se convirtió en una luz y en un sol; y salió de madre por la abundancia de sus aguas. Esta fuente es Esther, á quien el rey tomó por mujer, y escogió por reina.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	010	007	Los dos dragones que ví, somos yo y Aman.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	010	008	Las gentes que se coligaron, son aquellos que intentaron borrar el nombre judáico.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	010	009	Mi gente es Israél, la cual clamó al Señor, y el Señor salvó á su pueblo; librándonos de todos los males, y obrando grandes milagros y portentos entre los Gentiles:
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	010	010	Y mandó que se pusiesen dos suertes, una para el pueblo de Dios, y otra para las demás naciones;
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	010	011	Y ambas suertes salieron fuera delante del Señor para todas las gentes, en el dia señalado ya desde aquel tiempo.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	010	012	Y acordóse el Señor de su pueblo, y tuvo compasion de su herencia.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	010	013	Por lo que los dias catorce y quince del mes de Adar deben solemnizarse con toda devocion y júbilo por todo el pueblo congregado en cuerpo, mientras haya descendencia del pueblo de Israél.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	011	001	El año cuarto del reinado de Ptoleméo y de Cleopatra, Dosithéo, que se decia sacerdote y de la estirpe de Leví, y Ptoleméo su hijo, trajeron esta carta del Phurim, la que aseguraron haber sido traducida en Jerusalem por Lysimacho hijo de Ptoleméo.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	011	002	El año segundo del reinado del muy grande Artajerjes, el primer dia del mes de Nisan tuvo un sueño Mardocheo hijo de Jair, hijo de Semei, hijo de Cis, de la tribu de Benjamin.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	011	003	Era Mardocheo de nacion Judío, habitaba en la ciudad de Susan, y llegó á ser un hombre poderoso y de los primeros de la corte del rey,
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	011	004	Y era del número de los cautivos que Nabuchodonosor, rey de Babylonia, trasladó de Jerusalem con Jechonías, ó Joachin, rey de Judá.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	011	005	Su sueño fué este: Parecióle que sentia voces, y alborotos, y truenos, y terremotos, y turbacion sobre la tierra;
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	011	006	Y aparecieron dos dragones descomunales en acto de entrar en batalla uno contra otro;
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	011	007	A cuyos grandes silbidos todas las naciones se alborotaron para pelear contra la nacion de los justos.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	011	008	Dia fué aquel de tinieblas y de peligros, de tribulacion y de angustias, y de grande espanto para la tierra.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	011	009	La nacion de los justos, temerosa de los desastres que la amenazaban, conturbóse extraordinariamente, considerándose destinada á la muerte.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	011	010	Clamaron empero á Dios: y á sus gritos una fuente pequeña creció hasta hacerse un grandísimo rio, que por las muchas aguas salió de madre.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	011	011	Apareció una luz y un sol; y los humildes fueron ensalzados, y devoraron á los grandes ó soberbios.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	011	012	Así que Mardocheo tuvo esta vision, levantándose de la cama, púsose á pensar qué es lo que Dios querria hacer; y tenia fijo el sueño en su mente, deseoso de saber su significacion.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	012	001	Estaba entonces Mardocheo en el palacio del rey con Bagatha y Thara eunucos del rey, á cargo de los cuales estaban las puertas de palacio;
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	012	002	Y como entendiese las tramas de estos, y hubiese averiguado bien sus designios, comprendió que atentaban contra la vida del rey Artajerjes, y avisóselo al rey.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	012	003	El cual, hecho el proceso á ambos, confesando ellos el delito, los mandó ajusticiar.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	012	004	Hizo el rey escribir en los anales este suceso: é igualmente lo puso por escrito Mardocheo, para conservar su memoria.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	012	005	Y mandóle el rey que morase en el palacio; despues de haberle gratificado por dicho descubrimiento.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	012	006	Pero Aman, hijo de Amadathi Bugéo, gozaba de gran favor con el rey, y quiso perder á Mardocheo y á su pueblo, á causa de los dos eunucos del rey, ajusticiados.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	013	001	El muy grande rey Artajerjes que reina desde la India hasta la Ethiopia, á los príncipes y gobernadores de las ciento y veinte y siete provincias que están sujetas á su imperio, salud.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	013	002	Siendo yo emperador de muchísimas naciones, y habiendo sometido á mi dominio toda la tierra, no he querido abusar de ningun modo de la grandeza de mi poderío, sino antes bien gobernar á mis vasallos con clemencia y mansedumbre, para que pasando la vida con sosiego, sin temor alguno, gozasen la paz deseada de todos los mortales.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	013	003	É informándome de mis consejeros del modo que esto podria conseguirse, uno de ellos llamado Aman, que aventajaba á los demás en sabiduría y fidelidad, y tenia el segundo puesto en el reino,
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	013	004	Me significó estar esparcido por toda la tierra un pueblo que se gobernaba con leyes nuevas; y portándose contra la costumbre de todas las gentes, menospreciaba las órdenes de los reyes, y con sus disensiones turbaba la concordia de todas las naciones.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	013	005	Lo cual entendido por Nos, viendo que una sola nacion se opone á todo el género humano, usa de leyes perversas, y desobedece nuestros decretos, y perturba la paz y concordia de las provincias que nos están sujetas:
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	013	006	Hemos decretado que todos cuantos fueren designados por Aman (el cual tiene la superintendencia de todas las provincias, y es el segundo despues de Nos, y á quien honramos como á padre) sean exterminados por sus enemigos, juntamente con las mujeres é hijos, el dia catorce del mes duodécimo llamado Adar, del presente año, sin que nadie los perdone:
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	013	007	A fin de que esos hombres malvados, bajando al sepulcro en un mismo dia, restituyan á nuestro imperio la paz que le habian quitado.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	013	008	Hizo pues Mardocheo oracion al Señor, y representándole todas las maravillas que habia obrado,
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	013	009	Dijo: Señor, oh Señor, Rey omnipotente, de tu potestad dependen todas las cosas, ni hay quien pueda resistir á tu voluntad, si has resuelto salvar á Israél.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	013	010	Tú hiciste el cielo y la tierra, y todo cuanto el ámbito de los cielos abraza.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	013	011	Tú eres el Señor de todas las cosas, ni hay quien resista á tu Majestad.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	013	012	Tú lo sabes todo, y por consiguiente sabes que no por soberbia, ni por desden, ni por ambicion de gloria he hecho esto de no adorar al soberbísimo Aman:
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	013	013	(Porque para salvar á Israél estaria pronto á besar de buena gana aun las huellas de sus piés):
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	013	014	Pero yo he temido trasladar á un hombre el honor debido á mi Dios, y adorar á ningun otro que al Dios mio.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	013	015	Por tanto ahora, oh Señor, Rey de reyes, oh Dios de Abraham, apiádate de tu pueblo; pues nuestros enemigos quieren perdernos, y acabar con tu heredad.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	013	016	No menosprecies tu posesion, este pueblo rescatado por tí de Egypto.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	013	017	Escucha mis súplicas, y muéstrate propicio á una nacion que has escogido por herencia tuya, y convierte nuestro llanto en gozo, para que viviendo alabemos, oh Señor, tu santo Nombre; y no cierres las bocas de los únicos que cantan tus alabanzas.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	013	018	Al mismo tiempo todo Israél orando unánimemente clamó al Señor, viéndose amenazados todos de una muerte irremediable.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	001	Asimismo la reina Esther, aterrada del peligro inminente, recurrió al Señor,
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	002	Y depuestas sus vestiduras reales, tomó un traje propio del tiempo de llanto y de luto; y en vez de varios perfumes, cubrió su cabeza de ceniza y de basura, y mortificó su cuerpo con ayunos, y esparcia los cabellos, que se arrancaba, por todos aquellos sitios en que antes acostumbraba divertirse;
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	003	Y hacia oracion al Señor Dios de Israél, diciendo: Oh Señor mio, tú que eres el único Rey nuestro, socórreme en el desamparo en que me hallo, pues no tengo otro protector fuera de tí.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	004	Mi peligro es inminente.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	005	Yo oí contar á mi padre como tú, oh Señor, escogiste á Israél de entre todas las naciones, y á nuestros padres de entre todos sus antepasados, para poseerlos eternamente como herencia tuya, y te portaste con ellos como habias prometido.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	006	Nosotros pecamos en tu presencia, y por eso nos has entregado en manos de nuestros enemigos;
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	007	Porque hemos adorado sus dioses. Justo eres, oh Señor.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	008	Mas ahora no se contentan de tenernos oprimidos con durísima esclavitud, sino que, atribuyendo al poder de los ídolos la fortaleza de sus brazos,
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	009	Presumen desbaratar tus promesas, y destruir tu heredad, y tapar la boca de los que te alaban, y extinguir la gloria de tu templo y de tu altar;
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	010	A fin de que abran los Gentiles sus bocas y desaten sus lenguas en alabanzas del poder de los ídolos, y celebren perpétuamente la gloria de un rey de carne y sangre.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	011	No entregues, oh Señor, tu cetro á los que nada son, para que no se rian de nuestra ruina: antes bien vuelve contra ellos sus tramas, y derriba al soberbio Aman, que ha empezado á encruelecerse contra nosotros.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	012	Acuérdate, Señor, de nosotros, y muéstranos tu rostro en el tiempo de nuestra tribulacion, y dame á mí firme esperanza, oh Señor, Rey de los dioses, y de todas las potestades.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	013	Pon en mi boca palabras discretas así que me presente al leon Assuero, y muda su corazon á que aborrezca á nuestro enemigo, para que perezca éste con todos sus cómplices.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	014	Y líbranos con tu mano poderosa, y asísteme á mí, oh Señor, tú que eres mi único auxilio, tú que conoces todas las cosas,
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	015	Y sabes que aborrezco la gloria de los inícuos, y detesto el lecho de los incircuncisos, y de cualquier extranjero.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	016	Tú conoces mi necesidad, y que abomino el soberbio distintivo de mi gloria que llevo sobre mi cabeza en los dias de gala y lucimiento, y que antes bien me da asco, cual paño de una menstruosa, y que nunca me le pongo en los dias de mi retiro y vida privada.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	017	Sabes que nunca he comido en la mesa de Aman, ni me han deleitado los convites del rey, ni he bebido vino de libaciones;
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	018	Y que desde el dia en que fuí trasladada acá hasta el presente, jamás ha tenido esta tu sierva contento sino en tí, oh Señor Dios de Abraham.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	014	019	Oh Dios poderoso sobre todos, escucha las voces de aquellos que no tienen otra esperanza sino en tí, y sálvanos de las manos de los malvados, y líbrame á mí de mis temores.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	001	Y envióle á decir (sin duda que seria Mardocheo á Esther) que se presentase al rey, é intercediese por su pueblo y por su patria:
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	002	Acuérdate, le dijo, del tiempo en que te hallabas en estado humilde, y cómo fuiste criada entre mis brazos: porque Aman, el segundo despues del rey, ha hablado contra nosotros para que se nos quite la vida.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	003	Por tanto invoca tú al Señor, y habla por nosotros al rey, y líbranos de la muerte.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	004	Al tercer dia dejó Esther los vestidos que llevaba, y se adornó de todas sus galas,
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	005	Y brillando con el esplendor de los aderezos de reina, despues de haber invocado á Dios, que es la guia y el salvador de todos, tomó consigo dos de sus camaristas;
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	006	Sobre una de las cuales se iba apoyando, como que no podia por la suma delicadeza y debilidad sostener su cuerpo:
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	007	La otra camarista iba detrás de su señora, llevándole la falda que arrastraba por el suelo.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	008	Entre tanto ella, con el color de rosa en su semblante, y con la gracia y brillo de sus ojos, encubria la tristeza de su corazon, comprimido de un excesivo temor.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	009	Pasadas pues de una en una todas las puertas, llegó á ponerse en frente del rey, que estaba sentado en su real solio, vestido con el régio manto, resplandeciendo con el oro y pedrería: su aspecto empero causaba terror.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	010	Y habiendo él alzado la vista, y manifestado en sus ojos encendidos el furor de su pecho, la reina se desmayó, y demudado el color en palidez, reclinó su vacilante cabeza sobre la camarista.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	011	Entonces Dios trocó el corazon del rey, inclinándole á la dulzura; y apresurado y temeroso saltó del trono, y cogiendo á Esther entre sus brazos hasta que volvió en sí, la acariciaba con estas palabras:
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	012	¿Qué tienes, Esther? Yo soy tu hermano, no temas:
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	013	No morirás, porque esta ley no fué puesta para tí, sino para todos los demás:
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	014	Arrímate pues, y toca el cetro.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	015	Como ella no hablase, tomó él el cetro de oro, y púsole sobre el cuello de Esther, y la besó, diciendo: ¿Por qué no me hablas?
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	016	La cual respondió: Te he visto, señor, como á un Ángel de Dios, y con el temor de tu majestad se ha conturbado mi corazon.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	017	Porque tú, oh señor, eres en extremo admirable, y está tu rostro lleno de gracias.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	018	Diciendo esto, demayóse de nuevo, y quedó casi sin sentido:
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	015	019	Con lo que el rey se acongojaba, y todos sus ministros consolaban á Esther.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	001	El grande Artajerjes, rey desde la India hasta la Ethiopia, á los gobernadores, y príncipes de las ciento y veinte y siete provincias que obedecen á nuestro imperio, salud.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	002	Muchos han abusado de la bondad de los príncipes, y de los honores que se les han conferido, para ensoberbecerse:
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	003	Ni se contentan con oprimir á los vasallos de los reyes; sino que no siendo capaces de mantener con moderacion la gloria recibida, maquinan traiciones contra los mismos que se la dieron.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	004	Ni les basta el ser ingratos á los beneficios, y el violar en sí mismos los derechos de la humanidad; sino que presumen tambien poder sustraerse al juicio de Dios que todo lo ve:
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	005	Y ha llegado á tal punto su desvarío, que con los ardides de sus mentiras han intentado arruinar á los que cumplen exactamente los cargos que les han sido confiados, y que se portan en todo de tal manera, que se hacen dignos del comun aplauso:
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	006	Engañando con astutas mañas los oidos sencillos de los príncipes, que juzgan de los otros por su buen natural.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	007	Lo cual se comprueba, ya con las historias antiguas, ya tambien con lo que sucede cada dia, donde se ve que por las malas sugestiones de los tales se pervierten las buenas inclinaciones de los reyes.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	008	Por tanto es necesario proveer á la paz de todas las provincias.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	009	Mas no penseis que si variamos nuestras órdenes, proviene esto de ligereza de ánimo, sino que la mira del bien de la república nos obliga á arreglar nuestras determinaciones conforme á la condicion y necesidad de los tiempos.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	010	Y para que conozcais mejor lo que decimos, sabed que Aman, hijo de Amadathi, Macedonio de corazon y de orígen, y que nada tiene de comun con la sangre de los Persas, el cual con su crueldad amancillaba nuestra clemencia, extranjero como era, fué acogido por Nos,
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	011	Y le dimos tantas muestras de benevolencia, que era llamado nuestro padre, y venerado de todos como el segundo despues del rey.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	012	Mas llegó á tan alto grado la hinchazon de su arrogancia, que maquinó privarnos del reino y de la vida.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	013	Puesto que con nuevos y nunca oidos artificios tramó la muerte de Mardocheo, á cuya lealtad y buenos servicios debemos la vida, y de Esther esposa nuestra y compañera en nuestro reino, y de toda su nacion:
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	014	Teniendo la mira, quitada la vida á estos, y quedando así Nos solo, de armar asechanzas á nuestra vida, y trasladar á los Macedonios el reino de los Persas.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	015	Nos empero hemos hallado exentos de toda culpa á los Judíos, á quienes habia destinado á la muerte el peor de los hombres, y que antes bien se gobiernan con leyes justas;
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	016	Y que son hijos del Dios altísimo, máximo, y siempre viviente, por cuyo beneficio fué dado el reino á nuestros padres, y á Nos, y conservado hasta el dia de hoy.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	017	Por tanto, sabed, que son nulas las cartas expedidas por él en nuestro nombre.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	018	Por cuya maldad, así él, que la fraguó, como toda su parentela, están colgados en patíbulos ante las puertas de esta ciudad de Susan; no siendo nosotros, sino Dios, el que le ha dado su merecido.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	019	Y este edicto, que ahora enviamos, publíquese en todas las ciudades, para que sea permitido á los Judíos el vivir segun sus leyes:
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	020	A los cuales debeis vosotros dar auxilio, á fin de que el dia trece del duodécimo mes llamado Adar, puedan acabar con la vida de aquellos que estaban ó estén prevenidos para darles á ellos la muerte;
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	021	Pues este dia de afliccion y de llanto, el Dios Todopoderoso ha hecho que se les convirtiese en dia de gozo.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	022	Por lo que tambien vosotros contareis este dia entre los demás dias festivos; y le celebrareis con toda suerte de regocijos, para que la posteridad sepa
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	023	Que todos los que son súbditos fieles de los Persas reciben la recompensa digna de su lealtad, al paso que los conspiradores contra su reino perecen en pena de su traicion.
+Holy-Bible---Spanish---Torres-Amat-Bible	017	EST	016	024	Cualquier provincia empero, ó ciudad, que no quisiere tener parte en esta solemnidad, perezca á fuego y á sangre, y sea de tal manera arrasada que quede para siempre intransitable, no solo á los hombres, sino aun á las bestias, para escarmiento de los despreciadores y desobedientes á las órdenes reales.
+Holy-Bible---Spanish---Torres-Amat-Bible	018	JOB	016	004	Bien pudiera yo hablar como vosotros. Mas en verdad que si vuestra alma se hallara en el estado de la mia,
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	002	012	Abrazad la buena doctrina; no sea que al fin se irrite el Señor, y perezcáis descarriados de la senda de la justicia.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	003	001	Salmo de David cuando temeroso iba huyendo de su hijo Absalom.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	004	001	Para el fin: Salmo y Cántico de David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	005	001	Para el fin: por aquella que consigue la herencia: Salmo de David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	006	001	Para el fin: Cántico y Salmo de David para la octava.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	007	001	Salmo de David, cantado por él al Señor con motivo de las palabras de Chusi, hijo de Jemini.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	008	001	Al fin: para los lagares: Salmo de David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	009	001	Para el fin: por los ocultos arcanos del Hijo: Salmo de David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	011	001	Para el fin: Salmo de David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	012	001	Para el fin: para la octava: Salmo de David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	018	001	Para el fin: Salmo de David, siervo del Señor, á cuya gloria dirigió las palabras de este cántico, en el dia en que le libró el Señor de las manos de todos sus enemigos, como tambien del poder de Saúl, con cuyo motivo dijo:
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	019	001	Para el fin: Salvo de David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	020	001	Para el fin: Salmo de David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	021	001	Para el fin: Salmo de David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	022	001	Para el fin: por el auxilio de la mañana, Salmo de David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	030	001	Salmo de David, cantado en la dedicacion de la casa de David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	031	001	Para el fin: Salmo de David, por un éxtasi ó exceso de pena.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	034	001	Salmo de David, cuando se desfiguró delante del rey Achimelech, el cual le echó de sí; con lo que David se escapó.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	036	001	Para el fin: Salmo del mismo David siervo del Señor.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	038	001	Salmo de David para recuerdo; en sábado.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	039	001	Para el fin, á Idithun: Cántico de David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	040	001	Para el fin: Salmo del mismo David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	041	001	Para el fin: Salmo del mismo David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	042	001	Para el fin: Salmo de instruccion, á los hijos de Coré.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	045	001	Para el fin: para aquellos que han de ser mudados ó trocados: Á los hijos de Coré, Salmo de inteligencia: Cántico en alabanza del amado.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	046	001	Para el fin á los hijos de Coré: Salmo para los misterios.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	047	001	Para el fin: á los hijos de Coré, Salmo.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	048	001	Salmo de cántico: á los hijos de Coré: para el segundo dia de la semana.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	049	001	Para el fin: á los hijos de Coré, Salmo.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	051	001	Para el fin: Salmo de David;
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	051	002	Cuando despues que pecó con Bethsabée, vino á él el Profeta Nathán.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	052	001	Para el fin: Salmo de inteligencia de David,
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	052	002	Cuando Doeg, Iduméo, fué á dar aviso á Saúl, diciéndole que David habia estado en casa de Achimelech.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	053	001	Para el fin: Por Maeleth. Salmo de inteligencia de David. Dijo el insensato en su corazon: No hay Dios.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	054	001	Para el fin: sobre los Cánticos. Salmo de inteligencia de David,
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	054	002	Cuando fueron los Ziphéos á decir á Saúl: ¿No sabes que David está escondido entre nosotros?
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	055	001	Para el fin: sobre los Cánticos. Salmo de inteligencia de David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	057	001	Para el fin: No destruyas á tu siervo. Salmo de David para inscribirse en una columna, cuando huyendo de Saúl, se retiró en una cueva.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	058	001	Para el fin: No destruyas á tu siervo. Salmo de David para inscribirse en una columna.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	059	001	Para el fin: No destruyas á tu siervo. Salmo de David para inscribirse en una columna: cuando Saúl envió una guardia á su casa, con el fin de quitarle la vida.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	060	001	Para el fin: Por aquellos que serán mudados. Inscripcion para una columna. Al mismo David para instruccion:
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	060	002	Cuando quemó la Mesopotamia de Syria y á Soba; y vuelto Joab, venció la Iduméa, derrotando doce mil hombres en el valle de las Salinas.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	061	001	Para el fin: sobre los Cánticos de David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	062	001	Para el fin: Salmo de David para Idithun.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	063	001	Salmo de David. Estando en el desierto de Iduméa.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	064	001	Para el fin: Salmo de David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	065	001	Para el fin: Salmo de David. Cántico de Jeremías y de Ezechiel para el pueblo trasportado al cautiverio, cuando empezaba á salir de él.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	067	001	Para el fin, sobre los himnos: Salmo y Cántico de David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	068	001	Para el fin: Salmo y Cántico del mismo David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	069	001	Para el fin: por los que han de ser mudados. Salmo de David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	070	001	Para el fin: Salmo de David, en memoria de haberle el Señor salvado.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	075	001	Para el fin: No nos destruyas. Salmo y Cántico de Asaph.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	076	001	Para el fin: para alabar. Salmo de Asaph. Cántico sobre los Assyrios.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	077	001	Para el fin: Para Idithun: Salmo de Asaph.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	080	001	Para el fin: Para aquellos que han de ser mudados. Testimonio de Asaph. Salmo.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	081	001	Para el fin: Para los lugares. Salmo para el mismo Asaph.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	083	001	Cántico y Salmo de Asaph.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	084	001	Para el fin. Para los lagares, ó vendimia. Salmo para los hijos de Coré.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	085	001	Para el fin: Salmo para los hijos de Coré.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	088	001	Cántico y Salmo. Para los hijos de Coré, hasta el fin, sobre Maheleth: para cantarse alternativamente. Instruccion de Eman Ezrahita.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	089	001	Instruccion de Ethan Ezrahita.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	092	001	Salmo y Cántico. Para el dia del sábado.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	102	001	Oracion de un miserable, que hallándose atribulado, derrama en la presencia del Señor sus plegarias.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	108	001	Cántico y Salmo del mismo David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	140	001	Para el fin: Salmo de David.
+Holy-Bible---Spanish---Torres-Amat-Bible	019	PSA	142	001	Salmo de inteligencia de David: su oracion cuando estaba en la cueva.
+Holy-Bible---Spanish---Torres-Amat-Bible	023	ISA	045	023	Jurado he por mí mismo; ha salido de mi boca una palabra justísima, y no será revocada:
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	024	Y andaban por medio de las llamas loando á Dios, y bendiciendo al Señor.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	025	Y Azarias, poniéndose en pié, oró de esta manera, y abriendo su boca en medio del fuego, dijo:
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	026	Bendito eres, oh Señor Dios de nuestros padres, y digno es de alabanza tu Nombre, y glorioso por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	027	Porque justo eres en todo aquello que has hecho con nosotros; y verdaderas ó perfectas son todas las obras tuyas, rectos tus caminos, y justos todos tus juicios.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	028	Pues justos fueron los juicios tuyos, segun los cuales hiciste recaer todas estas cosas sobre nosotros y sobre la santa ciudad de nuestros padres, Jerusalem; porque en verdad y en justicia enviaste todas estas cosas por causa de nuestros pecados.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	029	Puesto que nosotros hemos pecado y obrado inicuamente, apostatando de tí, y en todo hemos faltado;
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	030	Sin querer atender á tus preceptos, ni observarlos, ni guardarlos, segun tú habias dispuesto para que fuésemos felices.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	031	Todo cuanto pues has enviado sobre nosotros, y todo lo que nos has hecho, justísimamente lo has hecho:
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	032	Y nos has entregado en manos de nuestros malvados, perversos y prevaricadores enemigos, y de un rey injusto y el peor de toda la tierra.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	033	Y en esta sazon no podemos abrir la boca, siendo como somos objeto de confusion y de oprobio para tus siervos y para aquellos que te adoran.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	034	Rogámoste, Señor, que por amor de tu nombre, no nos abandones para siempre, ni destruyas tu alianza con Israél:
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	035	Ni apartes de nosotros tu misericordia, por amor de Abraham tu amado, y de Isaac siervo tuyo, y de Israél tu santo:
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	036	Á los cuales hablaste, prometiéndoles que multiplicarias su linaje como las estrellas del cielo, y como la arena que está en la playa del mar.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	037	Porque nosotros, oh Señor, hemos venido á ser la mas pequeña de todas las naciones, y estamos hoy dia abatidos en todo el mundo por causa de nuestros pecados.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	038	Y no tenemos en este tiempo ni príncipe, ni caudillo, ni profeta, ni holocausto, ni sacrificio, ni ofrenda, ni incienso, ni lugar donde presentarte las primicias,
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	039	Á fin de poder alcanzar tu misericordia. Pero recíbenos tú, oh Señor, contritos de corazon, y con espíritu humillado.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	040	Como recibias el holocausto de los carneros y toros, y los sacrificios de millares de gordos corderos: así sea hoy agradable nuestro sacrificio en presencia tuya; puesto que jamás quedan confundidos aquellos que en tí confian.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	041	Y ahora te seguimos con todo el corazon, y te tememos ó respetamos, y buscamos tu rostro.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	042	No quieras pues confundirnos: haz, sí, con nosotros segun la mansedumbre tuya, y segun tu grandísima misericordia.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	043	Y líbranos con tus prodigios, y glorifica, oh Señor, tu Nombre;
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	044	Y confundidos sean todos cuantos hacen sufrir tribulaciones á tus siervos, confundidos sean por medio de tu infinito poder, y aniquilada quede su fuerza:
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	045	Y sepan que solo tú eres el Señor Dios, y el glorioso en la redondez de la tierra.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	046	Entretanto los ministros del rey que los habian arrojado, no cesaban de cebar el horno con un cierto betun, estopa, y pez, y con sarmientos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	047	Y alzábase la llama sobre el horno cuarenta y nueve codos:
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	048	Y se extendió, y abrasó á los Chaldéos que halló cerca del horno.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	049	Y el Ángel del Señor habiendo descendido al horno, estaba con Azarias y con sus compañeros, y los preservaba de la llama del fuego del horno.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	050	É hizo que en medio del horno soplase como un viento fresco y húmedo que los recreaba: y el fuego no les tocó en parte alguna, ni los afligió, ni causó la menor molestia.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	051	Entonces aquellos tres jóvenes, como si no tuviesen los tres sino una sola boca, alababan, y glorificaban, y bendecian á Dios en medio del horno, diciendo:
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	052	Bendito seas tú, oh Señor Dios de nuestros padres; y digno eres de loor, y de gloria, y de ser ensalzado para siempre: bendito sea tu santo y glorioso Nombre, y digno es de ser alabado, y sobremanera ensalzado en todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	053	Bendito eres tú en el templo santo de tu gloria, y sobre todo loor y sobre toda gloria por todos los siglos de siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	054	Bendito eres tú en el trono de tu reino, y sobre todo loor, y sobre toda gloria por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	055	Bendito eres tú que con tu vista penetras los abismos, y estás sentado sobre cherubines, y eres digno de loor, y de ser ensalzado por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	056	Bendito eres tú en el firmamento del cielo, y digno de loor, y de gloria por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	057	Obras todas del Señor, bendecid al Señor, y loadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	058	Ángeles del Señor, bendecid al Señor: loadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	059	Cielos, bendecid al Señor: alabadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	060	Aguas todas que estais sobre los cielos, bendecid al Señor: alabadle, y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	061	Virtudes todas ó milicias celestiales, bendecid vosotras al Señor: loadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	062	Sol y luna, bendecid al Señor: loadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	063	Estrellas del cielo, bendecid al Señor: loadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	064	Lluvias todas y rocíos, bendecid al Señor: alabadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	065	Espíritus ó vientos de Dios, bendecid todos vosotros al Señor: loadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	066	Fuego y calor, bendecid vosotros al Señor: loadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	067	Frio y calor, bendecid al Señor: loadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	068	Rocíos y escarchas, bendecid al Señor: loadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	069	Hielos y frios, bendecid al Señor: loadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	070	Heladas y nieves, bendecid al Señor: loadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	071	Noches y dias, bendecid al Señor: loadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	072	Luz y tinieblas, bendecid al Señor: loadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	073	Relámpagos y nubes, bendecid al Señor: loadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	074	Bendiga al Señor la tierra, alábele y ensálcele sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	075	Montes y collados, bendecid al Señor: loadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	076	Plantas todas que naceis en la tierra, bendecid al Señor: loadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	077	Fuentes, bendecid al Señor: loadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	078	Mares y rios, bendecid al Señor: loadle y ensalzadle sobre todas las cosas por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	079	Ballenas y peces todos, que girais por las aguas, bendecid al Señor: loadle y ensalzadle por todos los siglos sobre todas las cosas.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	080	Aves todas del cielo, bendecid al Señor: loadle y ensalzadle por todos los siglos sobre todas las cosas.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	081	Bestias todas y ganados, bendecid al Señor: loadle y ensalzadle por todos los siglos sobre todas las cosas.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	082	Oh hijos de los hombres, bendecid al Señor: loadle y ensalzadle por todos los siglos sobre todas las cosas.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	083	Bendiga Israél al Señor: alábele y ensálcele por todos los siglos sobre todas las cosas.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	084	Vosotros sacerdotes del Señor, bendecid al Señor: loadle y ensalzadle por todos los siglos sobre todas las cosas.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	085	Siervos del Señor, bendecid vosotros al Señor: loadle y ensalzadle por todos los siglos sobre todas las cosas.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	086	Espíritus y almas de los justos, bendecid al Señor: loadle y ensalzadle por todos los siglos sobre todas las cosas.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	087	Vosotros santos, y humildes de corazon, bendecid al Señor: alabadle y ensalzadle por todos los siglos sobre todas las cosas.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	088	Vosotros, Ananias, Azarias y Misael, bendecid al Señor: loadle y ensalzadle por todos los siglos sobre todas las cosas. Porque él nos ha salvado del infierno ó del sepulcro, y librado de las manos de la muerte; y nos ha sacado de en medio de las ardientes llamas, y libertado del fuego del horno.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	089	Tributad las gracias al Señor: porque es tan bueno, y por ser eterna su misericordia.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	003	090	Vosotros todos, los que dais culto al Señor, bendecid al Dios de los dioses: loadle y tributadle gracias, porque su misericordia permanece por todos los siglos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	001	Habia un varon, que habitaba en Babylonia, llamado Joakim;
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	002	El cual casó con una mujer llamada Susanna, hija de Helcias, hermosa en extremo, y temerosa de Dios:
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	003	Porque sus padres, que eran virtuosos, instruyeron á su hija segun la Ley de Moysés.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	004	Era Joakim un hombre muy rico, y tenia un jardin junto á su casa, al cual concurrian muchos Judíos, por ser Joakim el mas respetable de todos ellos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	005	Y en aquel año fueron elegidos jueces del pueblo de los Judíos dos ancianos de aquellos de quienes dijo el Señor que la iniquidad habia salido en Babylonia de los ancianos que eran jueces, los cuales parecia que gobernaban al pueblo.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	006	Frecuentaban estos la casa de Joakim, donde acudian á ellos todos cuantos tenian algun pleito.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	007	Y cuando al medio dia se iba la gente, entraba Susanna á pasearse en el jardin de su marido.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	008	Veíanla los viejos cada dia como entraba á pasearse: é inflamáronse en malos deseos hácia ella;
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	009	Y perdieron el juicio, y desviaron sus ojos para no mirar al cielo, y para no acordarse de sus justos juicios.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	010	Quedaron pues ambos ciegos por ella, pero no se comunicaron el uno al otro su pasion;
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	011	Pues se avergonzaban de descubrir su concupiscencia y deseos de pecar con ella.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	012	Y buscaban cada dia con mayor solicitud el poderla ver. Y una vez dijo el uno al otro:
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	013	Vámonos á casa, que ya es hora de comer; y salieron, y se separaron el uno del otro.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	014	Mas volviendo cada cual otra vez, se encontraron en un mismo puesto; y preguntándose mútuamente el motivo, confesaron su pasion, y entonces acordaron el tiempo en que podrian hallarla sola.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	015	Y mientras estaban aguardando una ocasion oportuna, entró ella en el jardin como solia todos los dias, acompañada solamente de dos doncellas, y quiso bañarse en el jardin; pues hacia mucho calor.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	016	Y no habia en él nadie sino los dos viejos, que se habian escondido, y la estaban acechando.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	017	Dijo pues ella á sus doncellas: Traedme la confeccion aromática, y los perfumes, y cerrad las puertas del jardin; pues quiero bañarme.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	018	Hiciéronlo como lo mandaba, y cerraron las puertas del jardin; y salieron por una puerta excusada para traer lo que habia pedido; sin saber ellas que los viejos estaban dentro escondidos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	019	Así que se hubieron ido las criadas, salieron los dos viejos, y corriendo hácia ella, le dijeron:
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	020	Mira, las puertas del jardin están cerradas, nadie nos ve, y nosotros estamos enamorados de tí: condesciende pues con nosotros, y cede á nuestros deseos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	021	Porque si te resistieres á ello, testificaremos contra tí, diciendo que estaba contigo un jóven, y que por eso despachaste tus doncellas.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	022	Prorumpió Susanna en gemidos, y dijo: Estrechada me hallo por todos lados: porque si yo hiciere eso que quereis, seria una muerte para mí; y si no lo hago, no me libraré de vuestras manos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	023	Pero mejor es para mí el caer en vuestras manos sin haber hecho tal cosa, que el pecar en la presencia del Señor.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	024	Y dió Susanna un fuerte grito: y gritaron entonces los viejos contra ella.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	025	Y corrió uno de ellos á las puertas del jardin, y abriólas.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	026	Y así que los criados de la casa oyeron ruido en el jardin, corrieron allá por la puerta excusada para ver lo que era.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	027	Y despues de haber oido los criados lo que decian los jueces, quedaron sumamente avergonzados; porque nunca tal cosa se habia dicho de Susanna. Llegó pues el dia siguiente,
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	028	Y habiendo acudido el pueblo á la casa de Joakim su marido, vinieron tambien los dos viejos, armados de falsedades contra Susanna, para condenarla á muerte.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	029	Dijeron pues en presencia del pueblo: Envíese á llamar á Susanna, hija de Helcias, mujer de Joakim. Y enviaron luego por ella.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	030	La cual vino acompañada de sus padres é hijos, y de todos sus parientes.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	031	Era Susanna sumamente fina, y de extraordinaria belleza.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	032	Y aquellos malvados la mandaron descubrir (pues estaba ella con su velo puesto) para saciarse por lo menos viendo su hermosura.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	033	Entre tanto lloraban los suyos y cuantos la conocian.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	034	Y levantándose los dos viejos en medio del pueblo, pusieron sus manos sobre la cabeza de Susanna.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	035	Ella, empero, deshaciéndose en lágrimas, levantó sus ojos al cielo; porque su corazon estaba lleno de confianza en el Señor.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	036	Y dijeron los viejos: Estándonos paseando solos en el jardin, entró ésta con dos criadas; y cerró las puertas del jardin enviando fuera las criadas.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	037	Entonces se le acercó un jóven que estaba escondido, y pecó con ella.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	038	Y nosotros que estábamos en un lado del jardin, viendo el atentado fuimos corriendo á donde estaban, y los hallamos en el mismo acto.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	039	Mas al jóven no pudimos prenderle, porque era mas robusto que nosotros, y abriendo la puerta se escapó corriendo.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	040	Pero habiendo cogido á ésta, le preguntamos quién era el jóven, y no nos lo quiso declarar: de este suceso somos nosotros testigos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	041	Dióles crédito la asamblea, como á ancianos que eran, y jueces del pueblo; y la condenaron á muerte.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	042	Susanna, empero, exclamó en alta voz y dijo: Oh Dios eterno, que conoces las cosas ocultas, que sabes todas las cosas aun antes que sucedan,
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	043	Tú sabes que estos han levantado contra mí un falso testimonio; y hé aquí que yo muero sin haber hecho nada de lo que han inventado maliciosamente contra mí.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	044	Y oyó el Señor su oracion.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	045	Y cuando la conducian al suplicio, el Señor manifestó el santo espíritu de profecía en un tierno jovencito llamado Daniel:
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	046	El cual, á grandes voces, comenzó á gritar: Inocente seré yo de la sangre de ésta.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	047	Y volviéndose hácia él toda la gente, le dijeron: ¿Qué es eso que tú dices?
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	048	Mas él, puesto en pié en medio de todos, dijo: ¿Tan insensatos sois, oh hijos de Israél, que sin forma de juicio, y sin conocer la verdad del hecho, habeis condenado á una hija de Israél?
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	049	Volved al tribunal, porque estos han dicho falso testimonio contra ella.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	050	Retrocedió pues á toda priesa el pueblo; y los ancianos le dijeron á Daniel: Ven, y siéntate en medio de nosotros é instrúyenos; ya que te ha concedido Dios la honra y dignidad de anciano.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	051	Y dijo Daniel al pueblo: Separad á estos dos lejos el uno del otro, y yo los examinaré.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	052	Y así que estuvieron separados el uno del otro, llamando á uno de ellos, le dijo: Envejecido en la mala vida, ahora llevarán su merecido los pecados que has cometido hasta aquí,
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	053	Pronunciando injustas sentencias, oprimiendo á los inocentes y librando á los malvados, á pesar de que el Señor tiene dicho: No harás morir al inocente ni al justo.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	054	Ahora bien, si la viste pecar, dí: ¿Bajo qué árbol los viste confabular entre sí? Respondió él: Debajo de un lentisco.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	055	Á lo que replicó Daniel: Ciertamente que á costa de tu cabeza has mentido; pues hé aquí que el Ángel del Señor, por sentencia que ha recibido de él, te partirá por medio.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	056	Y habiendo hecho retirar á éste, hizo venir al otro, y le dijo: Raza de Chanaan y no de Judá, la hermosura te fascinó, y la pasion pervirtió tu corazon:
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	057	Así os portabais con las hijas de Israél, las cuales de miedo condescendian con vuestros deseos; pero esta hija de Judá no ha sufrido vuestra maldad.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	058	Ahora bien, díme: ¿Bajo de qué árbol los sorprendiste tratando entre sí? Él respondió: Debajo de una encina.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	059	Á lo que repuso Daniel: Ciertamente que tambien tú mientes en daño tuyo; pues el Ángel del Señor te está esperando con la espada en la mano, para partirte por medio y matarte.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	060	Entonces toda la asamblea ó muchedumbre exclamó en alta voz, bendiciendo á Dios que salva á los que ponen en él su esperanza.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	061	Y se levantaron contra los dos viejos, á los cuales convenció Daniel por la misma boca de ellos de haber proferido un falso testimonio, é hiciéronles el mal que ellos habian intentado contra su prójimo;
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	062	Y poniendo en ejecucion la Ley de Moysés, los mataron: con lo que fué salvada en aquel dia la sangre inocente.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	063	Entonces Helcias y su esposa alabaron á Dios por haber salvado á su hija Susanna; y lo mismo hizo Joakim su marido con todos los parientes: porque nada se halló en ella de menos honesto.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	064	Daniel empero desde aquel dia en adelante fué tenido en gran concepto por todo el pueblo.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	013	065	Y el rey Astyages fué á reunirse con sus padres; entrando á sucederle en el trono Cyro de Persia.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	001	Era Daniel uno de aquellos que comian á la mesa del rey, quien le distinguia entre todos sus amigos ó cortesanos.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	002	Habia á la sazon en Babylonia un ídolo llamado Bel: y se consumian para él cada dia doce artabas ó fanegas de flor de harina, y cuarenta ovejas, y seis cántaros de vino.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	003	Tributábale culto tambien el rey, é iba todos los dias á adorarle. Daniel empero adoraba á su Dios. Y díjole el rey: ¿Por qué no adoras tú á Bel?
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	004	A lo que respondió, diciendo: Porque yo no adoro á los ídolos hechos de mano de hombres, sino al Dios vivo, que crió el cielo y la tierra, y es Señor de todo viviente.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	005	Replicóle el rey: Pues qué, ¿crees tú que Bel no es un Dios vivo? ¿No ves cuánto come, y bebe cada dia?
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	006	A esto contestó Daniel, sonriéndose: No vivas engañado, oh rey: porque él por dentro es de barro, y por defuera de bronce, y nunca come.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	007	Montó el rey en cólera, y llamando á los sacerdotes del ídolo, les dijo: Si no me decís quién come todo eso que se gasta, morireis.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	008	Pero si me haceis ver que todo eso lo come Bel, morirá Daniel por haber blasfemado contra Bel. Y dijo Daniel al rey: Así sea como lo has dicho.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	009	Eran los sacerdotes de Bel setenta, sin contar las mujeres y los párvulos y los muchachos. Y fué el rey con Daniel al templo de Bel.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	010	Dijeron pues los sacerdotes de Bel: Hé aquí que nosotros nos salimos fuera; y tú, oh rey, haz poner las viandas y servir el vino, y cierra la puerta, y séllala con tu anillo:
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	011	Y si mañana temprano no hallares, al entrar, que todo se lo ha comido Bel, moriremos nosotros sin recurso; de lo contrario morirá Daniel, que ha mentido contra nosotros.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	012	Burlábanse ellos en su interior; pues habian hecho debajo de la mesa una comunicacion secreta, y siempre entraban por allí, y se comian aquella vianda.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	013	Luego pues que se hubieron ellos salido, hizo el rey poner las viandas delante de Bel. Daniel empero mandó á sus criados traer ceniza, y la hizo esparcir con una criba por todo el templo en presencia del rey; saliéronse, cerraron la puerta, la sellaron con el anillo del rey, y se fueron.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	014	Mas los sacerdotes entraron de noche, segun su costumbre, con sus mujeres é hijos, y se lo comieron y bebieron todo.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	015	Levantóse el rey muy de mañana, y del mismo modo Daniel;
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	016	Y preguntó el rey: ¿Están intactos los sellos, oh Daniel? Y respondió este: Oh rey, intactos están.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	017	Y abriendo luego la puerta, así que dirigió el rey sus ojos hácia la mesa ó altar, exclamó en alta voz: Grande eres, oh Bel, y no hay engaño alguno en tu templo.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	018	Sonrióse Daniel, y detuvo al rey para que no entrase dentro; y dijo: Mira el pavimento, y reflexiona de quién serán estas pisadas.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	019	Veo, dijo el rey, pisadas de hombres y de mujeres, y de niños. Con esto irritóse el rey,
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	020	É hizo luego prender á los sacerdotes, y á sus mujeres, é hijos: quienes le descubrieron el postigo secreto por donde entraban allí á comer cuanto habia sobre la mesa.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	021	Por lo que hízolos morir el rey, y entregó á Bel en poder de Daniel: quien le destruyó juntamente con el templo.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	022	Habia en aquel lugar un dragon grande, al cual adoraban los Babylonios:
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	023	Y dijo el rey á Daniel: Mira; no puedes tú decir ya que no sea este un Dios vivo: adórale pues tú tambien.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	024	Á lo que respondió Daniel: Yo adoro al Señor mi Dios, porque él es el Dios vivo; mas ese no es el Dios vivo.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	025	Y así dame, oh rey, licencia, y mataré al dragon sin espada ni palo. Y le dijo el rey: Yo te la doy.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	026	Tomó pues Daniel pez, y sebo, y pelos, y cociólo todo junto, é hizo de ello unas pellas, las que arrojó á la boca del dragon, el cual reventó. Entonces dijo Daniel: Ved aquí al que adorabais.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	027	Así que supieron esto los Babylonios, se irritaron en extremo; y levantándose contra el rey, dijeron: El rey se ha vuelto Judío: destruyó á Bel, ha muerto al dragon, y quitado la vida á los sacerdotes.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	028	Y habiendo ido á encontrar al rey, le dijeron: Entréganos á Daniel; de lo contrario te matamos á tí y á tu familia.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	029	Viéndose pues el rey tremendamente acometido, obligado de la necesidad les entregó á Daniel.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	030	Metiéronle ellos en el lago ó cueva de los leones, donde estuvo seis dias.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	031	Habia en el lago siete leones, y les daban cada dia dos cadáveres, y dos ovejas; y nada les dieron entonces, á fin de que devorasen á Daniel.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	032	Estaba el Profeta Habacuc en la Judéa; y habia cocido un potaje, y desmenuzado unos panes en una vasija, é íbase al campo á llevarlo á los segadores.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	033	Y dijo el Ángel del Señor á Habacuc: Esa comida que tienes llévala á Babylonia, á Daniel que está en el lago de los leones.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	034	Y respondió Habacuc: Señor, yo no he visto á Babylonia, ni tengo noticia del lago.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	035	Entonces el Ángel del Señor le cogió por la coronilla de la cabeza, y asiéndole por los cabellos le llevó con la celeridad de su espíritu á Babylonia sobre el lago.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	036	Y Habacuc levantó la voz, y dijo: Daniel, siervo de Dios, toma la comida que Dios te envía.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	037	Daniel entonces dijo: Tú, oh Señor, te has acordado de mí, y no has desamparado á los que te aman.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	038	Y levantóse Daniel y comió. Y el Ángel del Señor volvió luego á Habacuc á su lugar.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	039	Vino pues el rey el dia séptimo para hacer el duelo por Daniel; y llegando al lago, miró hácia dentro, y vió á Daniel sentado en medio de los leones.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	040	Entonces exclamó el rey en alta voz diciendo: Grande eres, oh Señor Dios de Daniel. Y le hizo sacar del lago de los leones.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	041	Á aquellos empero que habian maquinado perderle, los hizo echar dentro del lago, y fueron al punto devorados en su presencia.
+Holy-Bible---Spanish---Torres-Amat-Bible	027	DAN	014	042	Entonces dijo el rey: Teman al Dios de Daniel todos los moradores del orbe; porque él es el Salvador; el que obra prodigios y maravillas sobre la tierra, y ha librado á Daniel del lago de los leones.
+Holy-Bible---Spanish---Torres-Amat-Bible	028	HOS	002	023	Y la sembraré yo para mí, como preciosa simiente sobre la tierra, porque apiadarme he de aquella nacion que fué llamada NO MAS MISERICORDIA.
+Holy-Bible---Spanish---Torres-Amat-Bible	030	AMO	006	010	Y algun pariente suyo los tomará uno despues de otro, y los quemará, y sacará los huesos fuera de la casa para enterrarlos, y dirá despues al que está en el fondo de la casa: ¿Tienes todavía aquí dentro algun otro cadáver?
+Holy-Bible---Spanish---Torres-Amat-Bible	043	JOH	006	051	Yo soy el pan vivo, que he descendido del cielo.
+Holy-Bible---Spanish---Torres-Amat-Bible	066	REV	012	018	Y apostóse sobre la arena del mar.
 Holy-Bible---Swahili---Contemporary	064	3JO	001	014	Badala yake, nataraji kukuona upesi, nasi tutaongea pamoja ana kwa ana.
 Holy-Bible---Swahili---New-Swahili-Bible	064	3JO	001	014	Bali ninatarajia kukuona hivi karibuni, na tutaongea nawe ana kwa ana.
 Holy-Bible---Swahili---New-Swahili-Bible	066	REV	012	018	Kisha joka alisimama juu ya mchanga ufukwe wa bahari.
@@ -13669,6 +14768,8 @@ Holy-Bible---Tagalog---Tagalog-Bible-Unlocked	064	3JO	001	014	Pero ako ay umaasa
 Holy-Bible---Tagalog---Tagalog-Bible-Unlocked	066	REV	012	018	Pagkatapos tumayo ang dragon sa buhangin ng dalampasigan.
 Holy-Bible---Tagin---Tagin-First-Bible	064	3JO	001	014	Nonua ngo baapubv kaarwk sinvpv mvngtin sidu, okv vbvrikubolo ngonuv doorwk sitola atuanying ngv japrwk sipa reku.
 Holy-Bible---Tagin---Tagin-First-Bible	066	REV	012	018	Okv svmasa gv agumai lo Sichingpanv angv ridudakdu.
+Holy-Bible---Tai---Tay-Bible	064	3JO	001	014	Gos yad pen anɨgɨl mɨdeb. Wulep mɨdeb yad nep am nɨŋɨd, nad ayɨp takaw agɨnɨgabul.
+Holy-Bible---Tai---Tay-Bible	066	REV	012	018	am ñɨg solwala gol sɨŋak jak yek.
 Holy-Bible---Tamil---Open-Contemporary	064	3JO	001	014	உன்னை விரைவில் சந்திப்பேன் என எதிர்பார்க்கிறேன். அப்பொழுது, நாம் நேரடியாகவே பேசிக்கொள்ளலாம். உனக்கு சமாதானம் உண்டாவதாக.
 Holy-Bible---Tamil---Tamil-Bible	064	3JO	001	014	சீக்கிரமாக உன்னைப் பார்க்கலாம் என்று நம்பியிருக்கிறேன், அப்பொழுது முகமுகமாகப் பேசிக்கொள்ளுவோம்.
 Holy-Bible---Tavoyan---Tavoyan-Bible	040	MAT	017	021	
@@ -13708,6 +14809,7 @@ Holy-Bible---Tharu-Rana---Rana-Tharu-Bible	064	3JO	001	014	मोकै आस�
 Holy-Bible---Tharu-Rana---Rana-Tharu-Bible	066	REV	012	018	और बौ अजगर समुंदर के किनारे ठाड़गौ।
 Holy-Bible---Tsakhur---Tsakhur-Bible	009	1SA	020	042	Yonatanee Davuduk'le eyhen: – Vas yugna yəq vuxhena. Zınay ğu Rəbbine doyule sana-sang'us k'ın g'assır, uvhuynniy: Rəbb yizdeyiy yiğne, yişde uşaxaaşine yı'q'neenar gırgıne gahbışisda Şahad vorna.
 Holy-Bible---Tsakhur---Tsakhur-Bible	020	PRO	031	025	
+Holy-Bible---Tswana---Setswana-Freedom-Bible	042	LUK	017	036	
 Holy-Bible---Turkish---Open-Basic-Turkish	064	3JO	001	014	Yakında seni görmeyi umut ediyorum. O zaman yüz yüze konuşacağız.
 Holy-Bible---Turkish---Open-Basic-Turkish	066	REV	012	018	Ejderha gidip deniz kenarında dikilip durdu.
 Holy-Bible---Turkish---Turkish-Bible	066	REV	012	018	Denizin kıyısında dikilip durdu.

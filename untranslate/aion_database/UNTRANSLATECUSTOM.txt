@@ -250,11 +250,14 @@ Holy-Bible---Dongxiang---Donxian-Bible	058	HEB	006	001	AIONIAN	g166		NULL
 Holy-Bible---Dongxiang---Donxian-Bible	058	HEB	006	002	SKIP			NULL
 Holy-Bible---Dongxiang---Donxian-Bible								NULL
 Holy-Bible---Dutch---Canisiusvertaling								NULL
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	150	005	SKIP			NULL
+Holy-Bible---Dutch---Contemporary-Statenvertaling								NULL
 Holy-Bible---Dutch---Leuvense-Bible	066	REV	020	009	LOF	g3041 g4442		NULL
 Holy-Bible---Dutch---Leuvense-Bible	066	REV	020	010	AIONS	g165		NULL
 Holy-Bible---Dutch---Leuvense-Bible								NULL
 Holy-Bible---Dutch---Schrift	061	2PE	002	017	NOTE			questioned
 Holy-Bible---Dutch---Schrift								NULL
+Holy-Bible---Dutch---Simple-Statenvertaling								NULL
 Holy-Bible---Dutch---Statenvertaling	061	2PE	002	017	NOTE			questioned
 Holy-Bible---Dutch---Statenvertaling								NULL
 Holy-Bible---Duya---Duya-Bible								NULL
@@ -816,6 +819,7 @@ Holy-Bible---French---Geneva-Bible								NULL
 Holy-Bible---French---Vulgate-Glaire	042	LUK	016	022	HADES	g86		NULL
 Holy-Bible---French---Vulgate-Glaire	042	LUK	016	023	SKIP			NULL
 Holy-Bible---French---Vulgate-Glaire								NULL
+Holy-Bible---Gaanda---Gaanda-Bible								NULL
 Holy-Bible---Gamit---Gamit-Bible	066	REV	004	010	SKIP			NULL
 Holy-Bible---Gamit---Gamit-Bible	066	REV	020	012	HADES	g86		NULL
 Holy-Bible---Gamit---Gamit-Bible	066	REV	020	013	SKIP			NULL
@@ -866,6 +870,9 @@ Holy-Bible---German---German-Reinhardt-Bible								NULL
 Holy-Bible---German---German-Schlachter								NULL
 Holy-Bible---German---German-Tafel-Bible	061	2PE	002	017	NOTE			questioned
 Holy-Bible---German---German-Tafel-Bible								NULL
+Holy-Bible---German---Joseph-Franz-Allioli	042	LUK	016	022	HADES	g86		NULL
+Holy-Bible---German---Joseph-Franz-Allioli	042	LUK	016	023	SKIP			NULL
+Holy-Bible---German---Joseph-Franz-Allioli								NULL
 Holy-Bible---German---Open-Bible								NULL
 Holy-Bible---German---Zurich-Bible								NULL
 Holy-Bible---Ghanongga---Kubokota-Adapt-Bible								NULL
@@ -1009,6 +1016,7 @@ Holy-Bible---Hungarian---Hungarian-Karoli	061	2PE	002	017	NOTE			questioned
 Holy-Bible---Hungarian---Hungarian-Karoli								NULL
 Holy-Bible---Hungarian---Magyar-Bible	061	2PE	002	017	NOTE			questioned
 Holy-Bible---Hungarian---Magyar-Bible								NULL
+Holy-Bible---Icelandic---Icelandic-316								NULL
 Holy-Bible---Icelandic---Open-Living-Word	061	2PE	002	017	NOTE			questioned
 Holy-Bible---Icelandic---Open-Living-Word								NULL
 Holy-Bible---Igbo---Igbo-Bible								NULL
@@ -1039,6 +1047,7 @@ Holy-Bible---Irish---Odomhnuill-Modern								NULL
 Holy-Bible---Isanzu---Isanzu-Bible	061	2PE	002	017	NOTE			questioned
 Holy-Bible---Isanzu---Isanzu-Bible								NULL
 Holy-Bible---Italian---Conferenza-Episcopale-Italiana								NULL
+Holy-Bible---Italian---Freedom-Bible								NULL
 Holy-Bible---Italian---Italian-Giovanni-Diodati-Bible								NULL
 Holy-Bible---Italian---Italian-Riveduta-Bible								NULL
 Holy-Bible---Janji---Janji-Bible	040	MAT	025	045	AIONIAN	g166		NULL
@@ -1255,6 +1264,7 @@ Holy-Bible---Naga-Tutsa---Tutsa-Naga-Bible	058	HEB	013	020	AIONS,AIONIAN	g165,g1
 Holy-Bible---Naga-Tutsa---Tutsa-Naga-Bible	058	HEB	013	021	SKIP			NULL
 Holy-Bible---Naga-Tutsa---Tutsa-Naga-Bible	061	2PE	002	017	NOTE			questioned
 Holy-Bible---Naga-Tutsa---Tutsa-Naga-Bible								NULL
+Holy-Bible---Nahali---Nahali-Bible								NULL
 Holy-Bible---Ncane---Ncane-Bible	042	LUK	001	054	AIONS	g165		NULL
 Holy-Bible---Ncane---Ncane-Bible	042	LUK	001	055	SKIP			NULL
 Holy-Bible---Ncane---Ncane-Bible								NULL
@@ -1317,6 +1327,9 @@ Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-New-Alphabet								NULL
 Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-Old-Alphabet	061	2PE	002	017	NOTE			questioned
 Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-Old-Alphabet								NULL
 Holy-Bible---Polci---Polci-Bible								NULL
+Holy-Bible---Polish---Jakub-Wujek-Bible	042	LUK	016	022	HADES	g86		NULL
+Holy-Bible---Polish---Jakub-Wujek-Bible	042	LUK	016	023	SKIP			NULL
+Holy-Bible---Polish---Jakub-Wujek-Bible								NULL
 Holy-Bible---Polish---Open-Access-Word-of-Life	042	LUK	001	069	AIONS	g165		NULL
 Holy-Bible---Polish---Open-Access-Word-of-Life	042	LUK	001	070	SKIP			NULL
 Holy-Bible---Polish---Open-Access-Word-of-Life	058	HEB	013	020	AIONS,AIONIAN	g165,g166		NULL
@@ -1365,6 +1378,11 @@ Holy-Bible---Rote-Dela---Rote-Dela-Bible	058	HEB	013	020	AIONS,AIONIAN	g165,g166
 Holy-Bible---Rote-Dela---Rote-Dela-Bible	058	HEB	013	021	SKIP			NULL
 Holy-Bible---Rote-Dela---Rote-Dela-Bible	061	2PE	002	017	NOTE			questioned
 Holy-Bible---Rote-Dela---Rote-Dela-Bible								NULL
+Holy-Bible---Russian---Freedom-Bible	001	GEN	004	019	SKIP			NULL
+Holy-Bible---Russian---Freedom-Bible	001	GEN	004	020	SKIP			NULL
+Holy-Bible---Russian---Freedom-Bible	001	GEN	004	023	SKIP			NULL
+Holy-Bible---Russian---Freedom-Bible	001	GEN	036	004	SKIP			NULL
+Holy-Bible---Russian---Freedom-Bible								NULL
 Holy-Bible---Russian---Russian-Synodal-Translation	001	GEN	004	019	SKIP			NULL
 Holy-Bible---Russian---Russian-Synodal-Translation	001	GEN	004	020	SKIP			NULL
 Holy-Bible---Russian---Russian-Synodal-Translation	001	GEN	004	023	SKIP			NULL
@@ -1998,6 +2016,9 @@ Holy-Bible---Spanish---Spanish-New-Open-Bible	045	ROM	016	026	SKIP			NULL
 Holy-Bible---Spanish---Spanish-New-Open-Bible	065	JUD	001	024	AIONS	g165		NULL
 Holy-Bible---Spanish---Spanish-New-Open-Bible	065	JUD	001	025	SKIP			NULL
 Holy-Bible---Spanish---Spanish-New-Open-Bible								NULL
+Holy-Bible---Spanish---Torres-Amat-Bible	042	LUK	016	022	HADES	g86		NULL
+Holy-Bible---Spanish---Torres-Amat-Bible	042	LUK	016	023	SKIP			NULL
+Holy-Bible---Spanish---Torres-Amat-Bible								NULL
 Holy-Bible---Swahili---Contemporary								NULL
 Holy-Bible---Swahili---New-Swahili-Bible								NULL
 Holy-Bible---Swahili---Swahili-Bible	050	PHI	004	020	SKIP			NULL
@@ -2015,6 +2036,20 @@ Holy-Bible---Tagalog---Tagalog-Bible-1905								NULL
 Holy-Bible---Tagalog---Tagalog-Bible-Unlocked								NULL
 Holy-Bible---Tagin---Tagin-First-Bible	061	2PE	002	017	NOTE			questioned
 Holy-Bible---Tagin---Tagin-First-Bible								NULL
+Holy-Bible---Tai---Tay-Bible	040	MAT	013	038	AIONS	g165		NULL
+Holy-Bible---Tai---Tay-Bible	040	MAT	013	039	SKIP			NULL
+Holy-Bible---Tai---Tay-Bible	042	LUK	001	054	AIONS	g165		NULL
+Holy-Bible---Tai---Tay-Bible	042	LUK	001	055	SKIP			NULL
+Holy-Bible---Tai---Tay-Bible	042	LUK	001	069	AIONS	g165		NULL
+Holy-Bible---Tai---Tay-Bible	042	LUK	001	070	SKIP			NULL
+Holy-Bible---Tai---Tay-Bible	045	ROM	016	025	AIONS,AIONIAN	g165,g166		NULL
+Holy-Bible---Tai---Tay-Bible	045	ROM	016	026	SKIP			NULL
+Holy-Bible---Tai---Tay-Bible	045	ROM	016	027	SKIP			NULL
+Holy-Bible---Tai---Tay-Bible	058	HEB	006	004	AIONS	g165		NULL
+Holy-Bible---Tai---Tay-Bible	058	HEB	006	005	SKIP			NULL
+Holy-Bible---Tai---Tay-Bible	066	REV	020	002	ABYSS	g12		NULL
+Holy-Bible---Tai---Tay-Bible	066	REV	020	003	SKIP			NULL
+Holy-Bible---Tai---Tay-Bible								NULL
 Holy-Bible---Tamil---Open-Contemporary	061	2PE	002	017	NOTE			questioned
 Holy-Bible---Tamil---Open-Contemporary								NULL
 Holy-Bible---Tamil---Tamil-Bible	041	MAR	004	018	AIONS	g165		NULL
@@ -2073,6 +2108,8 @@ Holy-Bible---Tongan---Revised-West-Version								NULL
 Holy-Bible---Tsakhur---Tsakhur-Bible								NULL
 Holy-Bible---Tsikimba---Tsikimba-Bible								NULL
 Holy-Bible---Tsishingini---Tsishingini-Bible								NULL
+Holy-Bible---Tswana---Setswana-Bible								NULL
+Holy-Bible---Tswana---Setswana-Freedom-Bible								NULL
 Holy-Bible---Turkish---Open-Basic-Turkish								NULL
 Holy-Bible---Turkish---Turkish-Bible								NULL
 Holy-Bible---Twi---Akuapem-Twi-Bible	061	2PE	002	017	NOTE			questioned
@@ -2115,6 +2152,9 @@ Holy-Bible---Wolio---Kitabi-Momangkilona-Bible	001	GEN	044	031	SKIP			NULL
 Holy-Bible---Wolio---Kitabi-Momangkilona-Bible								NULL
 Holy-Bible---Yaka---Congo-Bible								NULL
 Holy-Bible---Yaka---Yaka-Bible								NULL
+Holy-Bible---Yale---Yale-Bible	042	LUK	001	054	AIONS	g165		NULL
+Holy-Bible---Yale---Yale-Bible	042	LUK	001	055	SKIP			NULL
+Holy-Bible---Yale---Yale-Bible								NULL
 Holy-Bible---Yalunka---Yalunka-Bible								NULL
 Holy-Bible---Yamap---Yamap-Bible								NULL
 Holy-Bible---Yansi---Yansi-Bible								NULL

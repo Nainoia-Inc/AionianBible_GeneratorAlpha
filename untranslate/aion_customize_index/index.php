@@ -89,9 +89,9 @@ $modified = date("n/j/Y", filemtime("./index.php"));
 <div id='aion'>Aionian Life!</div>
 <div id='moto'>
 The world's first Holy Bible <u>untranslation</u><br>
-Two hundred ninety-two languages<br>
-Five hundred forty-four versions<br>
-9,719,081 Scripture verses<br>
+Two hundred ninety-one languages<br>
+Five hundred fifty-eight versions<br>
+9,964,723 Scripture verses<br>
 100% free to copy &amp; print<br>
 Anonymous on TOR<br>
 Updated <? echo $modified; ?><br>

@@ -1,6 +1,6 @@
 # File Name: ANAVIGATION.txt
-# File Size: 43766       
-# File Date: 12/13/2026 01:06:52
+# File Size: 44836       
+# File Date: 12/19/2026 06:12:37
 # File Purpose: Supporting resource for the Aionian Bible project
 # File Location: https://resources.AionianBible.org
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
@@ -174,8 +174,10 @@ Holy-Bible---Dombe---Dombe-Bible
 Holy-Bible---Dongxiang---Donxian-Bible		
 Holy-Bible---Dongxiang---Donxian-Bible	VERSMISS	058-HEB-006-002
 Holy-Bible---Dutch---Canisiusvertaling		
+Holy-Bible---Dutch---Contemporary-Statenvertaling		
 Holy-Bible---Dutch---Leuvense-Bible		
 Holy-Bible---Dutch---Schrift		
+Holy-Bible---Dutch---Simple-Statenvertaling		
 Holy-Bible---Dutch---Statenvertaling		
 Holy-Bible---Duya---Duya-Bible		
 Holy-Bible---Ekajuk---Ekajuk-Bible		
@@ -304,6 +306,7 @@ Holy-Bible---French---French-Stapfer-Bible
 Holy-Bible---French---French-Synodale-Bible		
 Holy-Bible---French---Geneva-Bible		
 Holy-Bible---French---Vulgate-Glaire		
+Holy-Bible---Gaanda---Gaanda-Bible		
 Holy-Bible---Gamit---Gamit-Bible		
 Holy-Bible---Gamit---Gamit-Bible	VERSMISS	066-REV-004-010
 Holy-Bible---Gamit---Gamit-Bible	VERSMISS	066-REV-020-013
@@ -335,6 +338,7 @@ Holy-Bible---German---German-Menge
 Holy-Bible---German---German-Reinhardt-Bible		
 Holy-Bible---German---German-Schlachter		
 Holy-Bible---German---German-Tafel-Bible		
+Holy-Bible---German---Joseph-Franz-Allioli		
 Holy-Bible---German---Open-Bible		
 Holy-Bible---German---Open-Bible	CHAPMISS	001-GEN-042-038
 Holy-Bible---German---Open-Bible	CHAPMISS	004-NUM-016-030
@@ -498,6 +502,7 @@ Holy-Bible---Hruso---Hrusso-Angka-Bible
 Holy-Bible---Hungarian---Hungarian-Jewish-Bible		
 Holy-Bible---Hungarian---Hungarian-Karoli		
 Holy-Bible---Hungarian---Magyar-Bible		
+Holy-Bible---Icelandic---Icelandic-316		
 Holy-Bible---Icelandic---Open-Living-Word		
 Holy-Bible---Igbo---Igbo-Bible		
 Holy-Bible---Ikizu---Ikizu-Bible		
@@ -515,6 +520,7 @@ Holy-Bible---Indonesian---Simple
 Holy-Bible---Irish---Odomhnuill-Modern		
 Holy-Bible---Isanzu---Isanzu-Bible		
 Holy-Bible---Italian---Conferenza-Episcopale-Italiana		
+Holy-Bible---Italian---Freedom-Bible		
 Holy-Bible---Italian---Italian-Giovanni-Diodati-Bible		
 Holy-Bible---Italian---Italian-Riveduta-Bible		
 Holy-Bible---Janji---Janji-Bible		
@@ -623,6 +629,7 @@ Holy-Bible---Myanmar---Myanmar-Burmese-Judson	VERSMISS	042-LUK-001-070
 Holy-Bible---Naga-Pidgin---Nagamese-Bible		
 Holy-Bible---Naga-Tutsa---Tutsa-Naga-Bible		
 Holy-Bible---Naga-Tutsa---Tutsa-Naga-Bible	VERSMISS	058-HEB-013-021
+Holy-Bible---Nahali---Nahali-Bible		
 Holy-Bible---Ncane---Ncane-Bible		
 Holy-Bible---Ncane---Ncane-Bible	VERSMISS	042-LUK-001-055
 Holy-Bible---Ndebele---Accessible-Bible		
@@ -662,6 +669,8 @@ Holy-Bible---Pogolo---Pogoro-Bible
 Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-New-Alphabet		
 Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-Old-Alphabet		
 Holy-Bible---Polci---Polci-Bible		
+Holy-Bible---Polish---Jakub-Wujek-Bible		
+Holy-Bible---Polish---Jakub-Wujek-Bible	VERSMISS	066-REV-020-015
 Holy-Bible---Polish---Open-Access-Word-of-Life		
 Holy-Bible---Polish---Open-Access-Word-of-Life	VERSMISS	042-LUK-001-070
 Holy-Bible---Polish---Open-Access-Word-of-Life	VERSMISS	058-HEB-013-021
@@ -697,6 +706,7 @@ Holy-Bible---Romanian---Free-Bible
 Holy-Bible---Romanian---Ludari-Luke		
 Holy-Bible---Rote-Dela---Rote-Dela-Bible		
 Holy-Bible---Rote-Dela---Rote-Dela-Bible	VERSMISS	058-HEB-013-021
+Holy-Bible---Russian---Freedom-Bible		
 Holy-Bible---Russian---Russian-Synodal-Translation		
 Holy-Bible---Saafi-Saafi---Saafi-Saafi-Bible		
 Holy-Bible---Saafi-Saafi---Saafi-Saafi-Bible	VERSMISS	058-HEB-006-005
@@ -771,6 +781,7 @@ Holy-Bible---Spanish---Spanish-New-Open-Bible	VERSMISS	018-JOB-021-013
 Holy-Bible---Spanish---Spanish-New-Open-Bible	VERSMISS	018-JOB-026-006
 Holy-Bible---Spanish---Spanish-New-Open-Bible	VERSMISS	045-ROM-016-026
 Holy-Bible---Spanish---Spanish-New-Open-Bible	VERSMISS	065-JUD-001-025
+Holy-Bible---Spanish---Torres-Amat-Bible		
 Holy-Bible---Swahili---Contemporary		
 Holy-Bible---Swahili---New-Swahili-Bible		
 Holy-Bible---Swahili---Swahili-Bible		
@@ -801,6 +812,14 @@ Holy-Bible---Tagakaulo---Tagakaulo-Bible	VERSMISS	040-MAT-005-030
 Holy-Bible---Tagalog---Tagalog-Bible-1905		
 Holy-Bible---Tagalog---Tagalog-Bible-Unlocked		
 Holy-Bible---Tagin---Tagin-First-Bible		
+Holy-Bible---Tai---Tay-Bible		
+Holy-Bible---Tai---Tay-Bible	VERSMISS	040-MAT-013-039
+Holy-Bible---Tai---Tay-Bible	VERSMISS	042-LUK-001-055
+Holy-Bible---Tai---Tay-Bible	VERSMISS	042-LUK-001-070
+Holy-Bible---Tai---Tay-Bible	VERSMISS	045-ROM-016-026
+Holy-Bible---Tai---Tay-Bible	VERSMISS	045-ROM-016-027
+Holy-Bible---Tai---Tay-Bible	VERSMISS	058-HEB-006-005
+Holy-Bible---Tai---Tay-Bible	VERSMISS	066-REV-020-003
 Holy-Bible---Tamil---Open-Contemporary		
 Holy-Bible---Tamil---Tamil-Bible		
 Holy-Bible---Tarok---Tarok-Nigeria-Bible		
@@ -823,6 +842,8 @@ Holy-Bible---Tongan---Revised-West-Version
 Holy-Bible---Tsakhur---Tsakhur-Bible		
 Holy-Bible---Tsikimba---Tsikimba-Bible		
 Holy-Bible---Tsishingini---Tsishingini-Bible		
+Holy-Bible---Tswana---Setswana-Bible		
+Holy-Bible---Tswana---Setswana-Freedom-Bible		
 Holy-Bible---Turkish---Open-Basic-Turkish		
 Holy-Bible---Turkish---Turkish-Bible		
 Holy-Bible---Twi---Akuapem-Twi-Bible		
@@ -854,6 +875,8 @@ Holy-Bible---Wolio---Kitabi-Momangkilona-Bible
 Holy-Bible---Wolio---Kitabi-Momangkilona-Bible	VERSMISS	001-GEN-044-031
 Holy-Bible---Yaka---Congo-Bible		
 Holy-Bible---Yaka---Yaka-Bible		
+Holy-Bible---Yale---Yale-Bible		
+Holy-Bible---Yale---Yale-Bible	VERSMISS	042-LUK-001-055
 Holy-Bible---Yalunka---Yalunka-Bible		
 Holy-Bible---Yamap---Yamap-Bible		
 Holy-Bible---Yansi---Yansi-Bible		

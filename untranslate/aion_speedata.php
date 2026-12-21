@@ -206,7 +206,7 @@ function AION_LOOP_PDF_POD($source, $destiny) {
 		'q_pdfjo'	=> FALSE,	// TRUE = do John PDFs
 		'q_epubc'	=> TRUE,	// TRUE = do ePub and covers
 		//'include'	=> "/Holy-Bible---.*(Sanskrit---Tamil-Script).*---Aionian-Edition\.noia$/",
-		//'include'	=> "/Holy-Bible---.*(Aruamu).*---Aionian-Edition\.noia$/",
+		//'include'	=> "/Holy-Bible---.*(Contemporary-Staten|Torres-Amat).*---Aionian-Edition\.noia$/",
 		//'include'	=> "/Holy-Bible---.*(Aruamu-Bible|Aionian-Bible|New-Arabic-Bible|Spanish---Free-for-the-World).*---Aionian-Edition\.noia$/",
 		//'include'	=> "/Holy-Bible---Spanish---Free-for-the-World---Aionian-Edition\.noia$/",
 		'include'	=> "/---Aionian-Edition\.noia$/",
