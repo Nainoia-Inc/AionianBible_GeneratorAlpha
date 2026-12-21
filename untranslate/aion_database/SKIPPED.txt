@@ -1,6 +1,6 @@
 # File Name: SKIPPED.txt
-# File Size: 2069697     
-# File Date: 12/19/2026 01:58:37
+# File Size: 2089052     
+# File Date: 12/20/2026 16:24:39
 # File Purpose: Supporting resource for the Aionian Bible project
 # File Location: https://resources.AionianBible.org
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
@@ -1406,7 +1406,75 @@ Holy-Bible---Dutch---Canisiusvertaling	040	MAT	018	011
 Holy-Bible---Dutch---Canisiusvertaling	041	MAR	011	026	
 Holy-Bible---Dutch---Canisiusvertaling	042	LUK	017	036	
 Holy-Bible---Dutch---Canisiusvertaling	066	REV	012	018	Hij ging staan aan het strand van de zee.
+Holy-Bible---Dutch---Contemporary-Statenvertaling	011	1KI	022	043	En hij  wandelde  in  al  de  weg  van zijn  vader   Asa ; hij  week   niet   daarvan , en deed dat  recht  was in de  ogen  van de    HEERE   .
 Holy-Bible---Dutch---Contemporary-Statenvertaling	016	NEH	007	073	En de  priesters , en de  Levieten , en de  poortwachters , en de  zangers , en  sommigen  van het  volk , en de  tempelknechten , en  geheel   Israël ,  woonden  in hun  steden .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	003	001	Een  psalm  van  David , als hij  vluchtte  voor het  aangezicht  van zijn  zoon   Absalom .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	004	001	Een  psalm  van  David , voor de  opperzangmeester , op de  Neginoth .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	005	001	Een  psalm  van  David , voor de  opperzangmeester ,  op  de  Nechiloth .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	006	001	Een  psalm  van  David , voor de  opperzangmeester , op de  Neginoth ,  op  de  Scheminith .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	007	001	Davids   Schiggajon ,  dat  hij voor de    HEERE     gezongen  heeft,  over  de  woorden  van  Cusch , de  zoon  van  Jemini .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	008	001	Een  psalm  van  David , voor de  opperzangmeester ,  op  de  Gittith .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	009	001	Een  psalm  van  David , voor de  opperzangmeester , op Muth-Labben.
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	012	001	Een  psalm  van  David , voor de  opperzangmeester ,  op  de  Scheminith .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	018	001	Voor de  koorleider . Van  David , de  dienaar  van de    HEERE   ,  die  de  woorden  van  dit   lied  tot de    HEERE     sprak  op de  dag  dat de    HEERE     hem   redde  uit de  hand  van  al  zijn  vijanden  en uit de  hand  van  Saul .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	019	001	Een  psalm  van  David , voor de  opperzangmeester .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	020	001	Een  psalm  van  David , voor de  opperzangmeester .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	021	001	Een  psalm  van  David , voor de  opperzangmeester .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	022	001	Een  psalm  van  David , voor de  opperzangmeester ,  op   Aijeleth   hasschachar .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	030	001	Een  psalm , een  lied  van de  inwijding  van  Davids   huis .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	031	001	Een  psalm  van  David , voor de  opperzangmeester .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	034	001	Een psalm van  David , als hij zijn  gezicht   veranderd  had voor het  aangezicht  van  Abimelech , die hem  wegjoeg , dat hij  doorging .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	036	001	Een psalm van  David , de  knecht  van de    HEERE   , voor de  opperzangmeester .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	038	001	Een  psalm  van  David , om te doen  gedenken .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	039	001	Een  psalm  van  David , voor de  opperzangmeester , voor  Jeduthun .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	040	001	Davids   psalm , voor de  opperzangmeester .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	041	001	Een  psalm  van  David , voor de  opperzangmeester .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	042	001	Een  onderwijzing , voor de  opperzangmeester , onder de  kinderen  van  Korach .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	044	001	Een  onderwijzing , voor de  opperzangmeester , onder de  kinderen  van  Korach .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	045	001	Een  onderwijzing , een  lied  van de  liefden , voor de  opperzangmeester , onder de  kinderen  van  Korach ,  op   Schoschannim .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	046	001	Een  lied   op   Alamoth , voor de  opperzangmeester , onder de  kinderen  van  Korach .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	047	001	Een  psalm , voor de  opperzangmeester , onder de  kinderen  van  Korach .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	048	001	Een  lied , een  psalm , voor de  kinderen  van  Korach .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	049	001	Een  psalm , voor de  opperzangmeester , onder de  kinderen  van  Korach .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	051	001	Een  psalm  van  David , voor de  opperzangmeester .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	051	002	Toen de  profeet   Nathan   tot  hem was  gekomen ,  nadat  hij  tot   Bathseba  was  ingegaan .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	052	001	Een  onderwijzing  van  David , voor de  opperzangmeester .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	052	002	Als  Doëg , de  Edomiet ,  gekomen  was, en  Saul  te kennen  gegeven , en tot hem  gezegd  had:  David  is  gekomen   in  het  huis  van  Achimelech .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	053	001	Een  onderwijzing  van  David , voor de  opperzangmeester ,  op   Machalath .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	054	001	Een  onderwijzing  van  David , voor de  opperzangmeester , op de  Neginoth ;
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	054	002	Als de  Zifieten   gekomen  waren, en tot  Saul   gezegd  hadden:  Verbergt  zich  David   niet   bij  ons?
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	055	001	Een  onderwijzing  van  David , voor de  opperzangmeester , op de  Neginoth .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	056	001	Een  gouden kleinood  van  David , voor de  opperzangmeester ,  op   Jonath   Elem   Rechokim ; als de  Filistijnen   hem   gegrepen  hadden te  Gath .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	057	001	Een  gouden kleinood  van  David , voor de  opperzangmeester ,  Al-Tascheth ; als hij voor  Sauls   aangezicht   vluchtte  in de  grot .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	058	001	Een  gouden kleinood  van  David , voor de  opperzangmeester ,  Al-Tascheth .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	059	001	Een  gouden kleinood  van  David , voor de  opperzangmeester ,  Al-Tascheth ; toen  Saul   gezonden  had, die zijn  huis   bewaren  zouden, om hem te  doden .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	060	001	Een  gouden kleinood  van  David  tot  onderwijzing , voor de  opperzangmeester ,  op   Schusan   Eduth ;
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	060	002	Als hij  gevochten  had met de  Syriërs  van  Mesopotamië , en met de  Syriërs  van  Zoba ; en  Joab  terugkwam, en de  Edomieten   sloeg  in het  Zoutdal , twaalfduizend.
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	061	001	Een psalm van  David , voor de  opperzangmeester ,  op  de  Neginoth .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	062	001	Een  psalm  van  David , voor de  opperzangmeester ,  over   Jeduthun .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	063	001	Een  psalm  van  David , als hij  was  in de  woestijn  van  Juda .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	064	001	Een  psalm  van  David , voor de  opperzangmeester .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	065	001	Een  psalm  van  David , een  lied , voor de  opperzangmeester .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	067	001	Een  psalm , een  lied , voor de  opperzangmeester , op de  Neginoth .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	068	001	Een  psalm , een  lied  van  David , voor de  opperzangmeester .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	069	001	Een psalm van  David , voor de  opperzangmeester ,  op   Schoschannim .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	070	001	Een psalm van  David , voor de  opperzangmeester , om te doen  gedenken .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	075	001	Voor de  opperzangmeester ,  Al-Tascheth ; een  psalm , een  lied , voor  Asaf .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	076	001	Een  psalm , een  lied  van  Asaf , voor de  opperzangmeester , op de  Neginoth .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	077	001	Een  psalm  van  Asaf , voor de  opperzangmeester ,  over   Jeduthun .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	080	001	Voor de  opperzangmeester ,  op   Schoschannim ; een  getuigenis , een  psalm  van  Asaf .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	081	001	Voor de  opperzangmeester ,  op  de  Gittith , een psalm van  Asaf .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	083	001	Een  lied , een  psalm  van  Asaf .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	084	001	Voor de  opperzangmeester ,  op  de  Gittith ; een  psalm , voor de  kinderen  van  Korach .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	085	001	Een  psalm , voor de  opperzangmeester , onder de  kinderen  van  Korach .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	088	001	Een  lied , een  psalm  voor de  kinderen  van  Korach , voor de  opperzangmeester ,  op   Machalath   Leannoth ; een  onderwijzing  van  Heman , de  Ezrahiet .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	089	001	Een  onderwijzing  van  Ethan , de  Ezrahiet .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	092	001	Een  psalm , een  lied , op de  sabbatdag .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	102	001	Een  gebed  van de  verdrukte ,  als  hij  overstelpt  is, en zijn  klacht   uitstort  voor het  aangezicht  van de    HEERE   .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	108	001	Een  lied , een  psalm  van  David .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	140	001	Een  psalm  van  David , voor de  opperzangmeester .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	019	PSA	142	001	Een  onderwijzing  van  David , een  gebed , als hij in de  grot   was .
+Holy-Bible---Dutch---Contemporary-Statenvertaling	043	JOH	001	038	En   Jezus  keerde Zich om, zag  hen   volgen , en  zei  tot  hen :
 Holy-Bible---Dutch---Contemporary-Statenvertaling	064	3JO	001	014	Maar  ik  hoop   u   spoedig   te zien ,  en  wij zullen  mond   tot   mond   spreken .
 Holy-Bible---Dutch---Contemporary-Statenvertaling	066	REV	012	018	En   ik   stond   op   het zand   van de zee .
 Holy-Bible---Dutch---Leuvense-Bible	004	NUM	020	028	Ende als hi Aaron berooft hadde van sijnen cleederen, soo heeft hi daer mede ghecleet Eleazarus sijnen sone,
@@ -1705,7 +1773,75 @@ Holy-Bible---Dutch---Leuvense-Bible	030	AMO	006	010	Ende zijn naeste sal hem nem
 Holy-Bible---Dutch---Leuvense-Bible	043	JOH	006	051	Ick ben dleuende broot, die vanden hemel comen ben.
 Holy-Bible---Dutch---Leuvense-Bible	064	3JO	001	014	Ick hope cortelijck v te sien ende dan sullen wij mont aen mont spreken,
 Holy-Bible---Dutch---Leuvense-Bible	066	REV	012	018	Ende hy heeft ghestaen op dat sandt der zee.
+Holy-Bible---Dutch---Simple-Statenvertaling	011	1KI	022	043	Hij ging in alle opzichten de weg van zijn vader Asa en week daar niet van af. Hij deed wat goed is in de ogen van de  HEERE .
 Holy-Bible---Dutch---Simple-Statenvertaling	016	NEH	007	073	De priesters, de Levieten, de poortwachters, de zangers, een deel van het volk, de tempelknechten en heel Israël woonden in hun steden.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	003	001	Een psalm van David, toen hij vluchtte voor zijn zoon Absalom.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	004	001	Een psalm van David, voor de koorleider, bij snaarspel.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	005	001	Een psalm van David, voor de koorleider, bij fluitspel.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	006	001	Een psalm van David, voor de koorleider, bij snaarspel, op de wijs van de achtste.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	007	001	Een klaaglied van David, dat hij voor de  HEERE  zong over de woorden van Cusch, uit de stam Benjamin.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	008	001	Een psalm van David, voor de koorleider, op de wijs van de Gittith.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	009	001	Een psalm van David, voor de koorleider, op de wijs van Muth-Labben.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	012	001	Een psalm van David, voor de koorleider, op de wijs van de achtste.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	018	001	Voor de koorleider. Een psalm van David, de knecht van de  HEERE . Hij sprak deze woorden tot de  HEERE  op de dag dat de  HEERE  hem gered had. Toen bevrijdde Hij hem uit de hand van al zijn vijanden en van Saul.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	019	001	Een psalm van David, voor de koorleider.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	020	001	Een psalm van David, voor de koorleider.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	021	001	Een psalm van David, voor de koorleider.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	022	001	Een psalm van David, voor de koorleider, op de wijs van De hinde van de dageraad.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	030	001	Een psalm, een lied bij de inwijding van het huis van David.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	031	001	Een psalm van David, voor de koorleider.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	034	001	Een psalm van David, van toen hij zich anders voordeed bij Abimelech, die hem wegstuurde zodat hij weg kon gaan.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	036	001	Een psalm van David, de dienaar van de  HEERE , voor de koorleider.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	038	001	Een psalm van David, om te blijven gedenken.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	039	001	Een psalm van David, voor de koorleider, voor Jedutun.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	040	001	Een psalm van David, voor de koorleider.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	041	001	Een psalm van David, voor de koorleider.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	042	001	Een lied om van te leren, voor de koorleider, van de zonen van Korach.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	044	001	Een lied om van te leren, voor de koorleider, van de zonen van Korach.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	045	001	Een lied om van te leren, een liefdeslied, voor de koorleider, van de zonen van Korach, op de wijs van De lelies.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	046	001	Een lied op de wijs van Alamot, voor de koorleider, van de zonen van Korach.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	047	001	Een psalm, voor de koorleider, van de zonen van Korach.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	048	001	Een lied, een psalm, van de zonen van Korach.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	049	001	Een psalm, voor de koorleider, van de zonen van Korach.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	051	001	Een psalm van David, voor de koorleider.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	051	002	Van toen de profeet Natan bij hem was gekomen, nadat hij met Batseba had geslapen.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	052	001	Een lied van David om van te leren, voor de koorleider.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	052	002	Van toen Doëg uit Edom bij Saul was gekomen en hem had verteld: David is in het huis van Achimelech geweest.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	053	001	Een lied van David om van te leren, voor de koorleider, op de wijs van Machalat.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	054	001	Een lied van David om van te leren, voor de koorleider, bij snarenspel.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	054	002	Van toen de mannen uit Zif bij Saul waren gekomen en tegen hem hadden gezegd: David houdt zich toch bij ons verborgen?
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	055	001	Een lied van David om van te leren, voor de koorleider, bij snarenspel.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	056	001	Een gouden lied van David, voor de koorleider, op de wijs van De duif van de verre bomen. Van toen de Filistijnen hem in Gat hadden gegrepen.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	057	001	Een gouden lied van David, voor de koorleider, op de wijs van Verderf niet, van toen hij voor Saul in de grot vluchtte.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	058	001	Een gouden lied van David, voor de koorleider, op de wijs van Verderf niet.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	059	001	Een gouden lied van David, voor de koorleider, op de wijs van Verderf niet, van toen Saul zijn huis liet bewaken om hem te doden.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	060	001	Een gouden lied van David om van te leren, voor de koorleider, op de wijs van De lelie van de vermaning.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	060	002	Van toen hij gevochten had tegen de Arameeërs van Mesopotamië en van Soba, en Joab terugkwam en twaalfduizend Edomieten versloeg in het Zoutdal.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	061	001	Een psalm van David, voor de koorleider, bij snarenspel.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	062	001	Een psalm van David, voor de koorleider, over Jedutun.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	063	001	Een psalm van David, van toen hij in de woestijn van Juda was.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	064	001	Een psalm van David, voor de koorleider.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	065	001	Een psalm van David, een lied, voor de koorleider.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	067	001	Een psalm, een lied, voor de koorleider, bij snarenspel.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	068	001	Een psalm, een lied van David, voor de koorleider.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	069	001	Een psalm van David, voor de koorleider, op de wijs van De lelies.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	070	001	Een psalm van David, voor de koorleider, om te blijven gedenken.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	075	001	Voor de koorleider, op de wijs van Verderf niet, een psalm, een lied van Asaf.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	076	001	Een psalm, een lied van Asaf, voor de koorleider, bij snarenspel.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	077	001	Een psalm van Asaf, voor de koorleider, over Jedutun.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	080	001	Voor de koorleider, op de wijs van De lelies, een getuigenis, een psalm van Asaf.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	081	001	Voor de koorleider, op de wijs van de Gittiet, een psalm van Asaf.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	083	001	Een lied, een psalm van Asaf.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	084	001	Voor de koorleider, op de wijs van de Gittiet, een psalm van de zonen van Korach.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	085	001	Een psalm, voor de koorleider, van de zonen van Korach.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	088	001	Een lied, een psalm van de zonen van Korach, voor de koorleider, op de wijs van Machalat Leannot. Een lied van Heman de Ezrachiet om van te leren.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	089	001	Een lied van Etan de Ezrachiet om van te leren.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	092	001	Een psalm, een lied voor de sabbat.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	102	001	Een gebed van iemand die het zwaar heeft, wanneer hij het niet meer aankan en zijn klacht uitstort voor de  HEERE .
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	108	001	Een lied, een psalm van David.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	140	001	Een psalm van David, voor de koorleider.
+Holy-Bible---Dutch---Simple-Statenvertaling	019	PSA	142	001	Een lied van David om van te leren, een gebed toen hij in de grot was.
+Holy-Bible---Dutch---Simple-Statenvertaling	043	JOH	001	038	Jezus draaide zich om en zag dat ze Hem volgden. Hij vroeg hun:
 Holy-Bible---Dutch---Simple-Statenvertaling	064	3JO	001	014	Ik hoop je snel te zien, dan zullen wij persoonlijk spreken.
 Holy-Bible---Dutch---Simple-Statenvertaling	066	REV	012	018	En ik stond op het zand bij de zee.
 Holy-Bible---Dutch---Statenvertaling	009	1SA	020	042	Toen zeide Jonathan tot David: Ga in vrede; hetgeen wij beiden in den Naam des HEEREN gezworen Hebben, zeggende: De HEERE zij tussen mij en tussen u, en tussen mijn zaad en tussen uw zaad, zij tot in eeuwigheid!

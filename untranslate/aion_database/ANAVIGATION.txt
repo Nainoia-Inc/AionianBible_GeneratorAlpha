@@ -1,6 +1,6 @@
 # File Name: ANAVIGATION.txt
-# File Size: 44836       
-# File Date: 12/19/2026 06:12:37
+# File Size: 44771       
+# File Date: 12/20/2026 20:28:50
 # File Purpose: Supporting resource for the Aionian Bible project
 # File Location: https://resources.AionianBible.org
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
@@ -670,7 +670,6 @@ Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-New-Alphabet
 Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-Old-Alphabet		
 Holy-Bible---Polci---Polci-Bible		
 Holy-Bible---Polish---Jakub-Wujek-Bible		
-Holy-Bible---Polish---Jakub-Wujek-Bible	VERSMISS	066-REV-020-015
 Holy-Bible---Polish---Open-Access-Word-of-Life		
 Holy-Bible---Polish---Open-Access-Word-of-Life	VERSMISS	042-LUK-001-070
 Holy-Bible---Polish---Open-Access-Word-of-Life	VERSMISS	058-HEB-013-021

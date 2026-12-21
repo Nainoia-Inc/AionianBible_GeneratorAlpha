@@ -1,6 +1,6 @@
 # File Name: TALLY_HO.txt
-# File Size: 32349       
-# File Date: 12/19/2026 05:51:40
+# File Size: 32352       
+# File Date: 12/20/2026 20:06:58
 # File Purpose: Supporting resource for the Aionian Bible project
 # File Location: https://resources.AionianBible.org
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
@@ -69,7 +69,7 @@ Holy-Bible---Chin-Matu---Matupi-Chin-2019	31102	31102	31104
 Holy-Bible---Chin-Matu---Matupi-Chin-Bible	31102	31102	31104
 Holy-Bible---Chin-Matu---Tuivang-Matu-Chin-Bible	11333	11333	11333
 Holy-Bible---Chin-Siyin---Siyin-Chin-Bible	7957	7957	7959
-Holy-Bible---Chin-Thado---Chongthu-Bible	31056	31056	31059
+Holy-Bible---Chin-Thado---Chongthu-Bible	31057	31057	31060
 Holy-Bible---Chin-Thaiphum---Thai-Phum-Bible	31102	31102	31104
 Holy-Bible---Chinese---Chinese-Easy-to-Read	7941	7941	7959
 Holy-Bible---Chinese---Chinese-Sigao-Bible	31101	31101	31348
@@ -100,10 +100,10 @@ Holy-Bible---Dholuo---Dholuo-Bible	31102	31102	31103
 Holy-Bible---Dombe---Dombe-Bible	7955	7955	7959
 Holy-Bible---Dongxiang---Donxian-Bible	7919	7919	7921
 Holy-Bible---Dutch---Canisiusvertaling	31069	31069	31417
-Holy-Bible---Dutch---Contemporary-Statenvertaling	31102	31102	31105
+Holy-Bible---Dutch---Contemporary-Statenvertaling	31034	31034	31105
 Holy-Bible---Dutch---Leuvense-Bible	31078	31078	31374
 Holy-Bible---Dutch---Schrift	31102	31102	31102
-Holy-Bible---Dutch---Simple-Statenvertaling	31102	31102	31105
+Holy-Bible---Dutch---Simple-Statenvertaling	31034	31034	31105
 Holy-Bible---Dutch---Statenvertaling	31102	31102	31175
 Holy-Bible---Duya---Duya-Bible	7939	7939	7940
 Holy-Bible---Ekajuk---Ekajuk-Bible	15889	15889	15891
@@ -217,7 +217,7 @@ Holy-Bible---German---German-Menge	31096	31096	31169
 Holy-Bible---German---German-Reinhardt-Bible	3774	3774	3774
 Holy-Bible---German---German-Schlachter	31101	31101	31102
 Holy-Bible---German---German-Tafel-Bible	26076	26076	26143
-Holy-Bible---German---Joseph-Franz-Allioli	31070	31070	31433
+Holy-Bible---German---Joseph-Franz-Allioli	31071	31071	31434
 Holy-Bible---German---Open-Bible	7919	7919	8301
 Holy-Bible---German---Zurich-Bible	31102	31102	31113
 Holy-Bible---Ghanongga---Kubokota-Adapt-Bible	7946	7946	7948
@@ -407,7 +407,7 @@ Holy-Bible---Pogolo---Pogoro-Bible	7957	7957	7959
 Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-New-Alphabet	10415	10415	10416
 Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-Old-Alphabet	10415	10415	10416
 Holy-Bible---Polci---Polci-Bible	6193	6193	6194
-Holy-Bible---Polish---Jakub-Wujek-Bible	31049	31049	31411
+Holy-Bible---Polish---Jakub-Wujek-Bible	31052	31052	31414
 Holy-Bible---Polish---Open-Access-Word-of-Life	7917	7917	7918
 Holy-Bible---Polish---Polish-Gdansk	31101	31101	31170
 Holy-Bible---Polish---Polish-Updated-Gdansk	31102	31102	31102
@@ -499,7 +499,7 @@ Holy-Bible---Spanish---Reina-Valera-NT-1858	7957	7957	7958
 Holy-Bible---Spanish---Sagradas-Escrituras-1569	31102	31102	31102
 Holy-Bible---Spanish---Sencillo-Bible	31101	31101	31102
 Holy-Bible---Spanish---Spanish-New-Open-Bible	29101	29101	29102
-Holy-Bible---Spanish---Torres-Amat-Bible	31071	31071	31434
+Holy-Bible---Spanish---Torres-Amat-Bible	31073	31073	31436
 Holy-Bible---Swahili---Contemporary	31102	31102	31103
 Holy-Bible---Swahili---New-Swahili-Bible	31101	31101	31103
 Holy-Bible---Swahili---Swahili-Bible	7853	7853	7853
@@ -529,7 +529,7 @@ Holy-Bible---Tongan---Revised-West-Version	31102	31102	31102
 Holy-Bible---Tsakhur---Tsakhur-Bible	7002	7002	7004
 Holy-Bible---Tsikimba---Tsikimba-Bible	1149	1149	1149
 Holy-Bible---Tsishingini---Tsishingini-Bible	1929	1929	1929
-Holy-Bible---Tswana---Setswana-Bible	678	678	678
+Holy-Bible---Tswana---Setswana-Bible	1749	1749	1749
 Holy-Bible---Tswana---Setswana-Freedom-Bible	3778	3778	3779
 Holy-Bible---Turkish---Open-Basic-Turkish	7899	7899	7901
 Holy-Bible---Turkish---Turkish-Bible	30238	30238	30239
