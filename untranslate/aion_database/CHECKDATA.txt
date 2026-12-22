@@ -1,6 +1,6 @@
 # File Name: CHECKDATA.txt
-# File Size: 11197423    
-# File Date: 12/20/2026 20:06:58
+# File Size: 11192559    
+# File Date: 12/22/2026 04:25:50
 # File Purpose: Supporting resource for the Aionian Bible project
 # File Location: https://resources.AionianBible.org
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
@@ -17125,6 +17125,8 @@ Holy-Bible---German---Joseph-Franz-Allioli	Aion txt != Sour	019-PSA-040-002	019	
 Holy-Bible---German---Joseph-Franz-Allioli	Aion txt != Sou2	019-PSA-040-002	019	PSA	041	001	Selig ist, der des Armen und Dürftigen gedenket: am Tage des Unglücks wird ihn erretten der Herr.
 Holy-Bible---German---Joseph-Franz-Allioli	Aion txt != Sour	019-PSA-041-002	019	PSA	042	001	Zum Ende, eine Unterweisung für die Söhne Cores. Gleichwie ein Hirsch verlanget nach Wasserquellen, also verlanget meine Seele nach dir, o Gott!
 Holy-Bible---German---Joseph-Franz-Allioli	Aion txt != Sou2	019-PSA-041-002	019	PSA	042	001	Gleichwie ein Hirsch verlanget nach Wasserquellen, also verlanget meine Seele nach dir, o Gott!
+Holy-Bible---German---Joseph-Franz-Allioli	Aion txt != Sour	019-PSA-043-002	019	PSA	044	001	Zum Ende. Den Söhnen Cores zur Unterweisung. Gott, mit unsern Ohren haben wir's gehöret, unsere Väter haben es uns erzählt, das Werk, das du gethan in ihren Tagen, und in den Tagen der Vorzeit.
+Holy-Bible---German---Joseph-Franz-Allioli	Aion txt != Sou2	019-PSA-043-002	019	PSA	044	001	Gott, mit unsern Ohren haben wir's gehöret, unsere Väter haben es uns erzählt, das Werk, das du gethan in ihren Tagen, und in den Tagen der Vorzeit.
 Holy-Bible---German---Joseph-Franz-Allioli	Aion txt != Sour	019-PSA-044-002	019	PSA	045	001	Zum Ende, für die, so verwandelt werden sollen, den Söhnen Cores zur Unterweisung, ein Lobgesang auf den Geliebten. Es quillt mein Herz von guter Rede; ich singe mein Lied für den König. Meine Zunge ist die Feder eines Schreibers, der schnell schreibet.
 Holy-Bible---German---Joseph-Franz-Allioli	Aion txt != Sou2	019-PSA-044-002	019	PSA	045	001	Es quillt mein Herz von guter Rede; ich singe mein Lied für den König. Meine Zunge ist die Feder eines Schreibers, der schnell schreibet.
 Holy-Bible---German---Joseph-Franz-Allioli	Aion txt != Sour	019-PSA-045-002	019	PSA	046	001	Zum Ende, für die Söhne Cores, ein Psalm für die Geheimnisse. Gott ist unsere Zuflucht und Stärke, ein Helfer in Trübsalen, die uns sehr hart getroffen.
@@ -17253,18 +17255,6 @@ Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Stan	018-JOB-016-004	018	
 Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Sta2	018-JOB-016-004	018	JOB	016	005	Auch ich könnte dergleichen reden wie ihr: und o daß eure Seele an meiner Seele Statt wäre! so könnte ich euch auch mit Worten trösten, und mein Haupt über euch schütteln:
 Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Aion	018-JOB-016-004	018	JOB	016	005	so könnte ich euch auch mit Worten trösten, und mein Haupt über euch schütteln:
 Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Aio2	018-JOB-016-004	018	JOB	016	005	Auch ich könnte dergleichen reden wie ihr: und o daß eure Seele an meiner Seele Statt wäre! so könnte ich euch auch mit Worten trösten, und mein Haupt über euch schütteln:
-Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Stan	018-JOB-038-039	018	JOB	038	039	Wirst du Beute der Löwin erjagen, und die Gier ihrer Jungen sättigen,
-Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Sta2	018-JOB-038-039	018	JOB	038	039	Weißt du die Zeit der Geburt der Steinböcke auf den Felsen, oder hast du Acht gehabt auf die gebärenden Hirschkühe?
-Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Aion	018-JOB-038-039	018	JOB	038	039	Wirst du Beute der Löwin erjagen, und die Gier ihrer Jungen sättigen,
-Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Aio2	018-JOB-038-039	018	JOB	038	039	Weißt du die Zeit der Geburt der Steinböcke auf den Felsen, oder hast du Acht gehabt auf die gebärenden Hirschkühe?
-Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Stan	018-JOB-038-040	018	JOB	038	040	wenn sie liegen in den Höhlen, und lauern in den Löchern?
-Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Sta2	018-JOB-038-040	018	JOB	038	040	Hast du die Monde seit ihrer Empfängniß gezählt, und weißt du die Zeit ihrer Geburt?
-Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Aion	018-JOB-038-040	018	JOB	038	040	wenn sie liegen in den Höhlen, und lauern in den Löchern?
-Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Aio2	018-JOB-038-040	018	JOB	038	040	Hast du die Monde seit ihrer Empfängniß gezählt, und weißt du die Zeit ihrer Geburt?
-Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Stan	018-JOB-038-041	018	JOB	038	041	Wer bereitet dem Raben seine Speise, wenn seine Jungen zu Gott schreien, und unstät sind, weil sie nicht zu essen haben?
-Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Sta2	018-JOB-038-041	018	JOB	038	041	Sie krümmen sich gegen das Junge, und gebären, und geben Gebrülle von sich.
-Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Aion	018-JOB-038-041	018	JOB	038	041	Wer bereitet dem Raben seine Speise, wenn seine Jungen zu Gott schreien, und unstät sind, weil sie nicht zu essen haben?
-Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Aio2	018-JOB-038-041	018	JOB	038	041	Sie krümmen sich gegen das Junge, und gebären, und geben Gebrülle von sich.
 Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Stan	019-PSA-002-012	019	PSA	002	013	wenn in Kurzem sein Zorn aufbrennt: selig Alle, die vertrauen auf ihn.
 Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Sta2	019-PSA-002-012	019	PSA	002	013	Ergreifet die Zucht, daß nicht etwa zürne der Herr, und ihr zum Untergange gehet vom rechten Wege; wenn in Kurzem sein Zorn aufbrennt: selig Alle, die vertrauen auf ihn.
 Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Aion	019-PSA-002-012	019	PSA	002	013	wenn in Kurzem sein Zorn aufbrennt: selig Alle, die vertrauen auf ihn.
@@ -17361,6 +17351,10 @@ Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Stan	019-PSA-042-001	019	
 Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Sta2	019-PSA-042-001	019	PSA	041	002	Zum Ende, eine Unterweisung für die Söhne Cores. Gleichwie ein Hirsch verlanget nach Wasserquellen, also verlanget meine Seele nach dir, o Gott!
 Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Aion	019-PSA-042-001	019	PSA	041	002	Gleichwie ein Hirsch verlanget nach Wasserquellen, also verlanget meine Seele nach dir, o Gott!
 Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Aio2	019-PSA-042-001	019	PSA	041	002	Zum Ende, eine Unterweisung für die Söhne Cores. Gleichwie ein Hirsch verlanget nach Wasserquellen, also verlanget meine Seele nach dir, o Gott!
+Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Stan	019-PSA-044-001	019	PSA	043	002	Gott, mit unsern Ohren haben wir's gehöret, unsere Väter haben es uns erzählt, das Werk, das du gethan in ihren Tagen, und in den Tagen der Vorzeit.
+Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Sta2	019-PSA-044-001	019	PSA	043	002	Zum Ende. Den Söhnen Cores zur Unterweisung. Gott, mit unsern Ohren haben wir's gehöret, unsere Väter haben es uns erzählt, das Werk, das du gethan in ihren Tagen, und in den Tagen der Vorzeit.
+Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Aion	019-PSA-044-001	019	PSA	043	002	Gott, mit unsern Ohren haben wir's gehöret, unsere Väter haben es uns erzählt, das Werk, das du gethan in ihren Tagen, und in den Tagen der Vorzeit.
+Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Aio2	019-PSA-044-001	019	PSA	043	002	Zum Ende. Den Söhnen Cores zur Unterweisung. Gott, mit unsern Ohren haben wir's gehöret, unsere Väter haben es uns erzählt, das Werk, das du gethan in ihren Tagen, und in den Tagen der Vorzeit.
 Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Stan	019-PSA-045-001	019	PSA	044	002	Es quillt mein Herz von guter Rede; ich singe mein Lied für den König. Meine Zunge ist die Feder eines Schreibers, der schnell schreibet.
 Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Sta2	019-PSA-045-001	019	PSA	044	002	Zum Ende, für die, so verwandelt werden sollen, den Söhnen Cores zur Unterweisung, ein Lobgesang auf den Geliebten. Es quillt mein Herz von guter Rede; ich singe mein Lied für den König. Meine Zunge ist die Feder eines Schreibers, der schnell schreibet.
 Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Aion	019-PSA-045-001	019	PSA	044	002	Es quillt mein Herz von guter Rede; ich singe mein Lied für den König. Meine Zunge ist die Feder eines Schreibers, der schnell schreibet.
@@ -17541,7 +17535,7 @@ Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Stan	066-REV-013-001	066	
 Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Sta2	066-REV-013-001	066	REV	013	001	Und er stellte sich auf den Sand des Meeres. Und ich sah aus dem Meere ein Thier aufsteigen, das hatte sieben Köpfe und zehn Hörner, auf seinen Hörnern zehn Kronen, und auf seinen Köpfen Namen der Lästerung.
 Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Aion	066-REV-013-001	066	REV	013	001	Und ich sah aus dem Meere ein Thier aufsteigen, das hatte sieben Köpfe und zehn Hörner, auf seinen Hörnern zehn Kronen, und auf seinen Köpfen Namen der Lästerung.
 Holy-Bible---German---Joseph-Franz-Allioli	Sour txt != Aio2	066-REV-013-001	066	REV	013	001	Und er stellte sich auf den Sand des Meeres. Und ich sah aus dem Meere ein Thier aufsteigen, das hatte sieben Köpfe und zehn Hörner, auf seinen Hörnern zehn Kronen, und auf seinen Köpfen Namen der Lästerung.
-Holy-Bible---German---Joseph-Franz-Allioli	Data checks: aionian=31071 standard=31071 source=31434						
+Holy-Bible---German---Joseph-Franz-Allioli	Data checks: aionian=31073 standard=31073 source=31434						
 Holy-Bible---German---Open-Bible	Aion txt != Sour	005-DEU-012-022	005	DEU	012	022	Nur/Gewiss, wie er (man) wird essen die Gazelle und den Hirsch, so wirst du sie essen, der Reine und der Unreine miteinander (i. s. v. „beide“) werden es essen.
 Holy-Bible---German---Open-Bible	Aion txt != Sou2	005-DEU-012-022	005	DEU	012	022	Nur/Gewiss, wie er (man) wird essen die Gazelle und den Hirsch, so wirst du sie essen, der Reine und der Unreine miteinander (i. s.v. „beide“) werden es essen.
 Holy-Bible---German---Open-Bible	Aion txt != Sour	019-PSA-006-002	019	PSA	006	001	'Für den Chorleiter (Dirigenten, Singenden, Musizierenden) '. 'Zum Saitenspiel (auf Saiteninstrumenten) [vorzutragen] von Basstimmen' 'Ein Psalm (begleitetes Lied) von (für, über, nach Art von) David.' JHWH, nicht in deinem Zorn strafe (züchtige) michUnd nicht in deinem Grimm züchtige mich.
@@ -31541,18 +31535,6 @@ Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Stan	018-JOB-016-004	018	JOB
 Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Sta2	018-JOB-016-004	018	JOB	016	005	Mogłem i ja podobne wam rzeczy mówić: ale daj Boże, by była dusza wasza miasto dusze mojej: Cieszyłbym i ja was mowami, i kiwałbym głową moją nad wami:
 Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Aion	018-JOB-016-004	018	JOB	016	005	Cieszyłbym i ja was mowami, i kiwałbym głową moją nad wami:
 Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Aio2	018-JOB-016-004	018	JOB	016	005	Mogłem i ja podobne wam rzeczy mówić: ale daj Boże, by była dusza wasza miasto dusze mojej: Cieszyłbym i ja was mowami, i kiwałbym głową moją nad wami:
-Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Stan	018-JOB-038-039	018	JOB	038	039	Izali ułapisz lwicy pokarm, i duszę szczeniąt jej napełnisz?
-Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Sta2	018-JOB-038-039	018	JOB	038	039	Izali wiesz czas porodzenia dzikich kóz na skałach, aboś widział, gdy łanie rodzą?
-Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Aion	018-JOB-038-039	018	JOB	038	039	Izali ułapisz lwicy pokarm, i duszę szczeniąt jej napełnisz?
-Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Aio2	018-JOB-038-039	018	JOB	038	039	Izali wiesz czas porodzenia dzikich kóz na skałach, aboś widział, gdy łanie rodzą?
-Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Stan	018-JOB-038-040	018	JOB	038	040	Gdy leżą w łóżkach, a w jaskiniach zasadzają się?
-Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Sta2	018-JOB-038-040	018	JOB	038	040	Rozliczyłeś miesiące poczęcia ich, i wiedziałeś czas rodzenia ich?
-Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Aion	018-JOB-038-040	018	JOB	038	040	Gdy leżą w łóżkach, a w jaskiniach zasadzają się?
-Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Aio2	018-JOB-038-040	018	JOB	038	040	Rozliczyłeś miesiące poczęcia ich, i wiedziałeś czas rodzenia ich?
-Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Stan	018-JOB-038-041	018	JOB	038	041	Kto gotuje krukowi jedło jego, gdy dzieci jego wołają do Boga, tułając się, że nie mają pokarmu?
-Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Sta2	018-JOB-038-041	018	JOB	038	041	Skurczają się na płód i rodzą, i ryk wypuszczają.
-Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Aion	018-JOB-038-041	018	JOB	038	041	Kto gotuje krukowi jedło jego, gdy dzieci jego wołają do Boga, tułając się, że nie mają pokarmu?
-Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Aio2	018-JOB-038-041	018	JOB	038	041	Skurczają się na płód i rodzą, i ryk wypuszczają.
 Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Stan	019-PSA-002-012	019	PSA	002	013	Gdyby się wkrótce zapalił gniew jego, Błogosławieni wszyscy, którzy w nim ufają.
 Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Sta2	019-PSA-002-012	019	PSA	002	013	Chwyćcie się nauki, by się kiedy nie rozgniewał Pan: i nie poginęliście z drogi sprawiedliwej. Gdyby się wkrótce zapalił gniew jego, Błogosławieni wszyscy, którzy w nim ufają.
 Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Aion	019-PSA-002-012	019	PSA	002	013	Gdyby się wkrótce zapalił gniew jego, Błogosławieni wszyscy, którzy w nim ufają.
@@ -31825,7 +31807,7 @@ Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Stan	066-REV-013-001	066	REV
 Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Sta2	066-REV-013-001	066	REV	013	001	I stanął na piasku morskim. I widziałem bestyą wychodzącą z morza, mającą siedm głów, i rogów dziesięć, a na rogach jej dziesięć koron, a na głowach jej imiona bluźnierstwa.
 Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Aion	066-REV-013-001	066	REV	013	001	I widziałem bestyą wychodzącą z morza, mającą siedm głów, i rogów dziesięć, a na rogach jej dziesięć koron, a na głowach jej imiona bluźnierstwa.
 Holy-Bible---Polish---Jakub-Wujek-Bible	Sour txt != Aio2	066-REV-013-001	066	REV	013	001	I stanął na piasku morskim. I widziałem bestyą wychodzącą z morza, mającą siedm głów, i rogów dziesięć, a na rogach jej dziesięć koron, a na głowach jej imiona bluźnierstwa.
-Holy-Bible---Polish---Jakub-Wujek-Bible	Data checks: aionian=31052 standard=31052 source=31414						
+Holy-Bible---Polish---Jakub-Wujek-Bible	Data checks: aionian=31055 standard=31055 source=31414						
 Holy-Bible---Polish---Open-Access-Word-of-Life	Aion txt != Stan	040-MAT-018-008	040	MAT	018	008	Jeśli więc twoja własna ręka albo noga skłania cię do grzechu, odetnij ją i wyrzuć! Lepiej kalekim wejść do nieba, niż mając obie ręce i nogi zostać wrzuconym do piekła. (aiōnios g166, questioned)
 Holy-Bible---Polish---Open-Access-Word-of-Life	Aion txt != Sta2	040-MAT-018-008	040	MAT	018	008	Jeśli więc twoja własna ręka albo noga skłania cię do grzechu, odetnij ją i wyrzuć! Lepiej kalekim wejść do nieba, niż mając obie ręce i nogi zostać wrzuconym do piekła.
 Holy-Bible---Polish---Open-Access-Word-of-Life	Aion txt != Sour	040-MAT-018-008	040	MAT	018	008	Jeśli więc twoja własna ręka albo noga skłania cię do grzechu, odetnij ją i wyrzuć! Lepiej kalekim wejść do nieba, niż mając obie ręce i nogi zostać wrzuconym do piekła. (aiōnios g166, questioned)
@@ -37575,18 +37557,6 @@ Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Stan	018-JOB-016-004	018	JO
 Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Sta2	018-JOB-016-004	018	JOB	016	005	Bien pudiera yo hablar como vosotros. Mas en verdad que si vuestra alma se hallara en el estado de la mia, Yo sé que os consolaria, y que compasivo inclinaria hácia vosotros mi cabeza;
 Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Aion	018-JOB-016-004	018	JOB	016	005	Yo sé que os consolaria, y que compasivo inclinaria hácia vosotros mi cabeza;
 Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Aio2	018-JOB-016-004	018	JOB	016	005	Bien pudiera yo hablar como vosotros. Mas en verdad que si vuestra alma se hallara en el estado de la mia, Yo sé que os consolaria, y que compasivo inclinaria hácia vosotros mi cabeza;
-Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Stan	018-JOB-038-039	018	JOB	038	039	¿Andarás tú por ventura á coger caza para la leona, y saciarás la hambre de sus cachoros,
-Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Sta2	018-JOB-038-039	018	JOB	038	039	¿Por ventura, oh Job, tienes noticia del tiempo en que las cabras monteses paren entre las breñas, ó has observado las ciervas al tiempo de su parto?
-Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Aion	018-JOB-038-039	018	JOB	038	039	¿Andarás tú por ventura á coger caza para la leona, y saciarás la hambre de sus cachoros,
-Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Aio2	018-JOB-038-039	018	JOB	038	039	¿Por ventura, oh Job, tienes noticia del tiempo en que las cabras monteses paren entre las breñas, ó has observado las ciervas al tiempo de su parto?
-Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Stan	018-JOB-038-040	018	JOB	038	040	Cuando están echados en sus cuevas, y acechando desde sus cavernas?
-Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Sta2	018-JOB-038-040	018	JOB	038	040	¿Tienes contados los meses de su preñez, y sabes el tiempo de su parto?
-Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Aion	018-JOB-038-040	018	JOB	038	040	Cuando están echados en sus cuevas, y acechando desde sus cavernas?
-Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Aio2	018-JOB-038-040	018	JOB	038	040	¿Tienes contados los meses de su preñez, y sabes el tiempo de su parto?
-Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Stan	018-JOB-038-041	018	JOB	038	041	¿Quién prepara al cuervo su alimento, cuando sus pollitos levantan sus graznidos hácia Dios, yendo de un lado á otro del nido, por no tener nada que comer?
-Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Sta2	018-JOB-038-041	018	JOB	038	041	Encórvanse para dar á luz su cria, y paren dando grandes bramidos.
-Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Aion	018-JOB-038-041	018	JOB	038	041	¿Quién prepara al cuervo su alimento, cuando sus pollitos levantan sus graznidos hácia Dios, yendo de un lado á otro del nido, por no tener nada que comer?
-Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Aio2	018-JOB-038-041	018	JOB	038	041	Encórvanse para dar á luz su cria, y paren dando grandes bramidos.
 Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Stan	019-PSA-002-012	019	PSA	002	013	Porque cuando de aquí á poco se inflamare su ira, bienaventurados todos aquellos que ponen en él su confianza.
 Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Sta2	019-PSA-002-012	019	PSA	002	013	Abrazad la buena doctrina; no sea que al fin se irrite el Señor, y perezcáis descarriados de la senda de la justicia. Porque cuando de aquí á poco se inflamare su ira, bienaventurados todos aquellos que ponen en él su confianza.
 Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Aion	019-PSA-002-012	019	PSA	002	013	Porque cuando de aquí á poco se inflamare su ira, bienaventurados todos aquellos que ponen en él su confianza.
@@ -37863,7 +37833,7 @@ Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Stan	066-REV-013-001	066	RE
 Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Sta2	066-REV-013-001	066	REV	013	001	Y apostóse sobre la arena del mar. Y ví una bestia que subia del mar, la cual tenia siete cabezas, y diez cuernos, y sobre los cuernos diez diademas, y sobre las cabezas nombres de blasfemia.
 Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Aion	066-REV-013-001	066	REV	013	001	Y ví una bestia que subia del mar, la cual tenia siete cabezas, y diez cuernos, y sobre los cuernos diez diademas, y sobre las cabezas nombres de blasfemia.
 Holy-Bible---Spanish---Torres-Amat-Bible	Sour txt != Aio2	066-REV-013-001	066	REV	013	001	Y apostóse sobre la arena del mar. Y ví una bestia que subia del mar, la cual tenia siete cabezas, y diez cuernos, y sobre los cuernos diez diademas, y sobre las cabezas nombres de blasfemia.
-Holy-Bible---Spanish---Torres-Amat-Bible	Data checks: aionian=31073 standard=31073 source=31436						
+Holy-Bible---Spanish---Torres-Amat-Bible	Data checks: aionian=31076 standard=31076 source=31436						
 Holy-Bible---Swahili---Contemporary	Aion txt != Sour	041-MAR-016-009	041	MAR	016	009	(note: The most reliable and earliest manuscripts do not include Mark 16:9-20.) Yesu alipofufuka alfajiri na mapema siku ya kwanza ya juma alimtokea kwanza Maria Magdalene, yule ambaye alikuwa amemtoa pepo wachafu saba.
 Holy-Bible---Swahili---Contemporary	Aion txt != Sou2	041-MAR-016-009	041	MAR	016	009	Yesu alipofufuka alfajiri na mapema siku ya kwanza ya juma alimtokea kwanza Maria Magdalene, yule ambaye alikuwa amemtoa pepo wachafu saba.
 Holy-Bible---Swahili---Contemporary	Aion txt != Stan	043-JOH-003-015	043	JOH	003	015	Ili kila mtu amwaminiye awe na uzima wa milele. (aiōnios g166)

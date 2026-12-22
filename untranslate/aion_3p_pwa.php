@@ -982,7 +982,7 @@ div.rtl .num { margin-left: 12px; }
 The world's first Holy Bible <u>untranslation</u><br>
 Two hundred ninety-one languages<br>
 Five hundred fifty-eight versions<br>
-9,964,723 Scripture verses<br>
+9,964,731 Scripture verses<br>
 100% free to copy &amp; print<br>
 Anonymous on TOR<br>
 Updated {$G_PWA->modified}<br>
@@ -1207,7 +1207,7 @@ The <span class='notranslate'>Aionian</span>  Bible republishes public domain an
 All versions are available online at <a href='https://www.AionianBible.org/Read' target='_blank' title='The worlds first Holy Bible untranslation'>AionianBible.org</a> in web page, ePub, text, and PDF format.  Also read online with the  <a href='https://www.AionianBible.org/Google-Play' target='_blank' title='Aionian Bible free online at Google Play'><span class='notranslate'>Android</span></a>  and  <a href='https://www.AionianBible.org/Apple-iOS-App' target='_blank' title='Apple iOS App'><span class='notranslate'>Apple iOS App</span></a>.  Buy print Bibles at <a href='https://www.AionianBible.org/Buy' target='_blank' title='Holy Bible Aionian Edition at Amazon.com and Lulu.com'><span class='notranslate'>Amazon.com and Lulu.com</span></a>.<br>
 <br>
 </p><p>
-<b>2026-12-20</b>&nbsp;&nbsp;558 translations in 291 languages with 9,964,723 verses.<br>
+<b>2026-12-20</b>&nbsp;&nbsp;558 translations in 291 languages with 9,964,731 verses.<br>
 </p><p>
 <b>2026-11-01</b>&nbsp;&nbsp;544 translations now available in 291 languages.<br>
 </p><p>

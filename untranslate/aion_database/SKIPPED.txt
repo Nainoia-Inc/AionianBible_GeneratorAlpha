@@ -1,6 +1,6 @@
 # File Name: SKIPPED.txt
-# File Size: 2089052     
-# File Date: 12/20/2026 16:24:39
+# File Size: 2089157     
+# File Date: 12/22/2026 02:15:19
 # File Purpose: Supporting resource for the Aionian Bible project
 # File Location: https://resources.AionianBible.org
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
@@ -5675,6 +5675,7 @@ Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	039	001	Zum Ende, für Idithu
 Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	040	001	Zum Ende, ein Psalm Davids selbst.
 Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	041	001	Zum Ende, ein Psalm Davids selbst.
 Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	042	001	Zum Ende, eine Unterweisung für die Söhne Cores.
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	044	001	Zum Ende. Den Söhnen Cores zur Unterweisung.
 Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	045	001	Zum Ende, für die, so verwandelt werden sollen, den Söhnen Cores zur Unterweisung, ein Lobgesang auf den Geliebten.
 Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	046	001	Zum Ende, für die Söhne Cores, ein Psalm für die Geheimnisse.
 Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	047	001	Zum Ende, ein Psalm für die Söhne Cores.

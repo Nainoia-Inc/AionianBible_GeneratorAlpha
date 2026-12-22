@@ -20963,6 +20963,13 @@ goto RAWHIDE;
 // RAWFIX BIBLE ********************
 case "Holy-Bible---Spanish---Torres-Amat-Bible" :
 $textfix = <<<EOF
+II Corinthians 13:12 Saludaos recíprocamente con el ósculo santo.
+II Corinthians 13:13 Todos los santos ó fieles os saludan.
+II Corinthians 13:14 La gracia de nuestro Señor Jesu-Christo, y la caridad de Dios Padre, y la participacion del Espíritu Santo sea con todos vosotros. Amen. 
+Galatians 1:1 
+EOF;
+if (!($bfile = preg_replace("/II Corinthians 13:12 (.+?)Galatians 1:1 /us",$textfix,$bfile,-1,$rnum)) || $rnum!=1) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
+$textfix = <<<EOF
 II Thessalonians 2:10 Y con todas las ilusiones que pueden conducir á la iniquidad á aquellos que se perderán: por no haber recibido y amado la verdad á fin de salvarse.
 II Thessalonians 2:11 Por eso Dios les enviará ó permitirá que obre en ellos el artificio del error, con que crean á la mentira,
 II Thessalonians 2:12 Para que sean condenados todos los que no creyeron á la verdad, sino que se complacieron en la maldad ó injusticia.

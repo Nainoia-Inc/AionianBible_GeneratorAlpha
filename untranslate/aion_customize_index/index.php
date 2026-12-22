@@ -91,7 +91,7 @@ $modified = date("n/j/Y", filemtime("./index.php"));
 The world's first Holy Bible <u>untranslation</u><br>
 Two hundred ninety-one languages<br>
 Five hundred fifty-eight versions<br>
-9,964,723 Scripture verses<br>
+9,964,731 Scripture verses<br>
 100% free to copy &amp; print<br>
 Anonymous on TOR<br>
 Updated <? echo $modified; ?><br>

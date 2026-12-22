@@ -656,7 +656,7 @@ function AION_LOOP_CONV($source, $destiny, $raw_orig, $raw_fixed, $reverse, $ski
 		'include'	=> '/---Source-Edition\.(STEP\.txt|NHEB\.txt|VPL\.txt|UNBOUND\.txt|B4U\.txt|SWORD\.txt)$/',
 		//'include'	=> '/Holy-Bible---German---(Open|Zurich).*---Source-Edition\.(STEP\.txt|NHEB\.txt|VPL\.txt|UNBOUND\.txt|B4U\.txt|SWORD\.txt)$/',
 		//'include'	=> '/(Holy-Bible---Urdu---Urdu-Free-Contemporary)---Source-Edition\.(STEP\.txt|NHEB\.txt|VPL\.txt|UNBOUND\.txt|B4U\.txt|SWORD\.txt)$/',	
-		//'include'	=> '/Holy-Bible---([D-Z]{1}).+---Source-Edition\.(STEP\.txt|NHEB\.txt|VPL\.txt|UNBOUND\.txt|B4U\.txt|SWORD\.txt)$/',
+		//'include'	=> '/Holy-Bible---([S-T]{1}).+---Source-Edition\.(STEP\.txt|NHEB\.txt|VPL\.txt|UNBOUND\.txt|B4U\.txt|SWORD\.txt)$/',
 		//'include'	=> '/Holy-Bible---French---French-Crampon-Bible---Source-Edition\.(STEP\.txt|NHEB\.txt|VPL\.txt|UNBOUND\.txt|B4U\.txt|SWORD\.txt)$/',	
 		//'include'	=> '/Holy-Bible---Chin-Matu---Matupi-Chin-2019---Source-Edition\.(STEP\.txt|NHEB\.txt|VPL\.txt|UNBOUND\.txt|B4U\.txt|SWORD\.txt)$/',	
 		'destiny'	=> $destiny,
@@ -1557,10 +1557,18 @@ function AION_BIBLES_REMAPPER($bible,&$index,&$book,&$chapter,&$verse,&$text) {
 	}
 	/* GEN49 */
 	if (isset($database[T_VERSEMAP][$bible.'-GEN49'])!==FALSE) {
-		/* genesis */	
 		if ($book=='GEN' && $chapter==49 && $verse>=32) {
 			$verse = sprintf('%03d', $verse + 1);
 			$current="WARNING REMAPPED = $bible: SINGLE Genesis 49";
+			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
+			goto YO;
+		}
+	}
+	/* GEN50 */
+	if (isset($database[T_VERSEMAP][$bible.'-GEN50'])!==FALSE) {
+		if ($book=='GEN' && $chapter==50 && $verse>=23) {
+			$verse = sprintf('%03d', $verse + 1);
+			$current="WARNING REMAPPED = $bible: SINGLE Genesis 50";
 			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
 			goto YO;
 		}
@@ -1875,6 +1883,15 @@ function AION_BIBLES_REMAPPER($bible,&$index,&$book,&$chapter,&$verse,&$text) {
 			goto YO;
 		}
 	}
+	/* 2KI21 */
+	if (isset($database[T_VERSEMAP][$bible.'-2KI21'])!==FALSE) {
+		if ($book=='2KI' && $chapter==21 && $verse>=23) {
+			$verse = sprintf('%03d', $verse + 1);
+			$current="WARNING REMAPPED = $bible: SINGLE 2 Kings 21";
+			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
+			goto YO;
+		}
+	}
 	/* 1CH2 */
 	if (isset($database[T_VERSEMAP][$bible.'-1CH2'])!==FALSE) {
 		/* 1 Chronicles 2 */
@@ -1981,6 +1998,15 @@ function AION_BIBLES_REMAPPER($bible,&$index,&$book,&$chapter,&$verse,&$text) {
 		if ($book=='NEH' && $chapter==10) {
 			AION_BIBLES_SLIDE_BACK($bible, 9, 38, 1, $chapter, $verse);
 			$current="WARNING REMAPPED = $bible: SINGLE Nehmiah 9-10";
+			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
+			goto YO;
+		}
+	}
+	/* NEH12 */
+	if (isset($database[T_VERSEMAP][$bible.'-NEH12'])!==FALSE) {
+		if ($book=='NEH' && $chapter==12 && $verse>=34) {
+			$verse = sprintf('%03d', $verse + 1);
+			$current="WARNING REMAPPED = $bible: SINGLE Nehemiah 12";
 			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
 			goto YO;
 		}
@@ -2511,6 +2537,15 @@ function AION_BIBLES_REMAPPER($bible,&$index,&$book,&$chapter,&$verse,&$text) {
 			goto YO;
 		}
 	}
+	/* JER37 */
+	if (isset($database[T_VERSEMAP][$bible.'-JER37'])!==FALSE) {
+		if ($book=='JER' && $chapter==37 && $verse>=5) {
+			$verse = sprintf('%03d', $verse + 1);
+			$current="WARNING REMAPPED = $bible: SINGLE Jeremiah 37";
+			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
+			goto YO;
+		}
+	}
 	/* JER51 */
 	if (isset($database[T_VERSEMAP][$bible.'-JER51'])!==FALSE) {
 		/* Jeremiah 51 */
@@ -2677,6 +2712,15 @@ function AION_BIBLES_REMAPPER($bible,&$index,&$book,&$chapter,&$verse,&$text) {
 			goto YO;
 		}
 	}
+	/* MIC5 */
+	if (isset($database[T_VERSEMAP][$bible.'-MIC5'])!==FALSE) {
+		if ($book=='MIC' && $chapter==5 && $verse>=12) {
+			$verse = sprintf('%03d', $verse + 1);
+			$current="WARNING REMAPPED = $bible: SINGLE Micah 5";
+			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
+			goto YO;
+		}
+	}
 	/* NAH1-2 */
 	if (isset($database[T_VERSEMAP][$bible.'-NAH1-2'])!==FALSE) {	
 		/* nahum */
@@ -2693,6 +2737,15 @@ function AION_BIBLES_REMAPPER($bible,&$index,&$book,&$chapter,&$verse,&$text) {
 		if ($book=='ZEC' && $chapter==2) {
 			AION_BIBLES_SLIDE_BACK($bible, 1, 21, 4, $chapter, $verse);
 			$current="WARNING REMAPPED = $bible: SINGLE Zechariah 1-2";
+			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
+			goto YO;
+		}
+	}
+	/* ZEC8 */
+	if (isset($database[T_VERSEMAP][$bible.'-ZEC8'])!==FALSE) {
+		if ($book=='ZEC' && $chapter==8 && $verse>=21) {
+			$verse = sprintf('%03d', $verse + 1);
+			$current="WARNING REMAPPED = $bible: SINGLE Zechariah 8";
 			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
 			goto YO;
 		}
@@ -2733,6 +2786,16 @@ function AION_BIBLES_REMAPPER($bible,&$index,&$book,&$chapter,&$verse,&$text) {
 		if ($book=='MAT' && $chapter==16 && $verse>=2) {
 			$verse = sprintf('%03d', $verse + 1);
 			$current="WARNING REMAPPED = $bible: SINGLE Matthew 16";
+			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
+			goto YO;
+		}
+	}
+	/* MAT17 */
+	if (isset($database[T_VERSEMAP][$bible.'-MAT17'])!==FALSE) {
+		/* matthew */
+		if ($book=='MAT' && $chapter==17 && $verse>=15) {
+			$verse = sprintf('%03d', $verse + 1);
+			$current="WARNING REMAPPED = $bible: SINGLE Matthew 17";
 			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
 			goto YO;
 		}
@@ -2787,6 +2850,15 @@ function AION_BIBLES_REMAPPER($bible,&$index,&$book,&$chapter,&$verse,&$text) {
 			goto YO;
 		}
 	}
+	/* JOH9 */
+	if (isset($database[T_VERSEMAP][$bible.'-JOH9'])!==FALSE) {
+		if ($book=='JOH' && $chapter==9 && $verse>=36) {
+			$verse = sprintf('%03d', $verse + 1);
+			$current="WARNING REMAPPED = $bible: SINGLE John 9";
+			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
+			goto YO;
+		}
+	}
 	/* JOH14 */
 	if (isset($database[T_VERSEMAP][$bible.'-JOH14'])!==FALSE) {
 		/* John */
@@ -2833,6 +2905,24 @@ function AION_BIBLES_REMAPPER($bible,&$index,&$book,&$chapter,&$verse,&$text) {
 		if ($book=='LUK' && $chapter==17 && $verse>=36) {
 			$verse = sprintf('%03d', $verse + 1);
 			$current="WARNING REMAPPED = $bible: SINGLE Luke 17";
+			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
+			goto YO;
+		}
+	}
+	/* ACT7 */
+	if (isset($database[T_VERSEMAP][$bible.'-ACT7'])!==FALSE) {
+		if ($book=='ACT' && $chapter==7 && $verse>=56) {
+			$verse = sprintf('%03d', $verse + 1);
+			$current="WARNING REMAPPED = $bible: SINGLE Act 7";
+			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
+			goto YO;
+		}
+	}
+	/* ACT14 */
+	if (isset($database[T_VERSEMAP][$bible.'-ACT14'])!==FALSE) {
+		if ($book=='ACT' && $chapter==14 && $verse>=7) {
+			$verse = sprintf('%03d', $verse + 1);
+			$current="WARNING REMAPPED = $bible: SINGLE Act 14";
 			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
 			goto YO;
 		}
@@ -2888,12 +2978,30 @@ function AION_BIBLES_REMAPPER($bible,&$index,&$book,&$chapter,&$verse,&$text) {
 			goto YO;
 		}
 	}
+	/* 1CO3 */
+	if (isset($database[T_VERSEMAP][$bible.'-1CO3'])!==FALSE) {
+		if ($book=='1CO' && $chapter==3 && $verse>=20) {
+			$verse = sprintf('%03d', $verse + 1);
+			$current="WARNING REMAPPED = $bible: SINGLE 1 Corinthians 3";
+			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
+			goto YO;
+		}
+	}
 	/* COL3-4 */
 	if (isset($database[T_VERSEMAP][$bible.'-COL3-4'])!==FALSE) {
 		/* Colossians */
 		if ($book=='COL' && (($chapter==3 && $verse>=26) || ($chapter==4))) {
 			AION_BIBLES_SLIDE_FORE($bible, 3, 25, 1, $chapter, $verse);
 			$current="WARNING REMAPPED = $bible: SINGLE Colossians 3-4";
+			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
+			goto YO;
+		}
+	}
+	/* 1TH4 */
+	if (isset($database[T_VERSEMAP][$bible.'-1TH4'])!==FALSE) {
+		if ($book=='1TH' && $chapter==4 && $verse>=12) {
+			$verse = sprintf('%03d', $verse + 1);
+			$current="WARNING REMAPPED = $bible: SINGLE 1 Thessalonians 4";
 			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
 			goto YO;
 		}
@@ -2914,6 +3022,15 @@ function AION_BIBLES_REMAPPER($bible,&$index,&$book,&$chapter,&$verse,&$text) {
 		if ($book=='2TI' && $chapter==4 && $verse>=12) {
 			$verse = sprintf('%03d', $verse + 1);
 			$current="WARNING REMAPPED = $bible: SINGLE 2 Timothy 4";
+			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
+			goto YO;
+		}
+	}
+	/* HEB3 */
+	if (isset($database[T_VERSEMAP][$bible.'-HEB3'])!==FALSE) {
+		if ($book=='HEB' && $chapter==3 && $verse>=13) {
+			$verse = sprintf('%03d', $verse + 1);
+			$current="WARNING REMAPPED = $bible: SINGLE Hebrews 3";
 			if ($previous!=$current) { AION_ECHO($current); $previous=$current; }
 			goto YO;
 		}
@@ -3497,22 +3614,22 @@ function AION_LOOP_HTMS($source, $destiny, $destiny2) {
 	$grandmarker['BOOK_OT']		= $grandtotal['BOOK_OT']-10343;
 	$grandmarker['BOOK_NT']		= $grandtotal['BOOK_NT']-12778;
 	$grandmarker['CHAP_TOTAL']	= $grandtotal['CHAP_TOTAL']-371632;
-	$grandmarker['VERS_TOTAL']	= $grandtotal['VERS_TOTAL']-9964723;
+	$grandmarker['VERS_TOTAL']	= $grandtotal['VERS_TOTAL']-9964731;
 	$grandmarker['VERS_AION']	= $grandtotal['VERS_AION']-112152;
 	$grandmarker['VERS_QUES']	= $grandtotal['VERS_QUES']-511;
 	$grandmarker['LONG']		= $grandtotal['LONG']-2600;
 	$grandmarker['CHAP_NO']		= $grandtotal['CHAP_NO']-192;
-	$grandmarker['VERS_NO']		= $grandtotal['VERS_NO']-7654;
-	$grandmarker['VERS_EX']		= $grandtotal['VERS_EX']-1100;
-	$grandmarker['FIXED']		= $grandtotal['FIXED']-15512;
-	$grandmarker['NOTFIXED']	= $grandtotal['NOTFIXED']-60647;
-	$grandmarker['CHAP_RE']		= $grandtotal['CHAP_RE']-12461;
-	$grandmarker['REVE_NO']		= $grandtotal['REVE_NO']-808;
+	$grandmarker['VERS_NO']		= $grandtotal['VERS_NO']-7617;
+	$grandmarker['VERS_EX']		= $grandtotal['VERS_EX']-1099;
+	$grandmarker['FIXED']		= $grandtotal['FIXED']-15502;
+	$grandmarker['NOTFIXED']	= $grandtotal['NOTFIXED']-60637;
+	$grandmarker['CHAP_RE']		= $grandtotal['CHAP_RE']-12497;
+	$grandmarker['REVE_NO']		= $grandtotal['REVE_NO']-809;
 	$grandmarker['REVE_EX']		= $grandtotal['REVE_EX']-718;
 	$grandmarker['CUSTO']		= $grandtotal['CUSTO']-1643;
-	$grandmarker['PDFPA']		= $grandtotal['PDFPA']-270930;
+	$grandmarker['PDFPA']		= $grandtotal['PDFPA']-270932;
 	$grandmarker['PDFPN']		= $grandtotal['PDFPN']-62850;
-	$grandmarker['PDFPI']		= (float)$grandtotal['PDFPI']-6193.52;
+	$grandmarker['PDFPI']		= (float)$grandtotal['PDFPI']-6193.56;
 	$grandmarker['PDF_PKDP']	= $grandtotal['PDF_PKDP']-176;
 	$grandmarker['PDF_PKNT']	= $grandtotal['PDF_PKNT']-100;
 	$grandmarker['PDF_PKJO']	= $grandtotal['PDF_PKJO']-16;

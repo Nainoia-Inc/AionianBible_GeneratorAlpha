@@ -2148,6 +2148,7 @@ Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	039	001	13	1	end
 Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	040	001	17	1	end
 Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	041	001	13	1	end
 Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	042	001	11	1	end
+Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	044	001	25	1	end
 Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	045	001	17	1	end
 Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	046	001	11	1	end
 Holy-Bible---German---Joseph-Franz-Allioli	019	PSA	047	001	9	1	end

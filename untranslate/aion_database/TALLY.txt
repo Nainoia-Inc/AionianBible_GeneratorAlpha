@@ -1,6 +1,6 @@
 # File Name: TALLY.txt
 # File Size: 32349       
-# File Date: 12/20/2026 16:24:39
+# File Date: 12/22/2026 02:15:19
 # File Purpose: Supporting resource for the Aionian Bible project
 # File Location: https://resources.AionianBible.org
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
@@ -217,7 +217,7 @@ Holy-Bible---German---German-Menge	31096	31096	31169
 Holy-Bible---German---German-Reinhardt-Bible	3774	3774	3774
 Holy-Bible---German---German-Schlachter	31101	31101	31102
 Holy-Bible---German---German-Tafel-Bible	26076	26076	26143
-Holy-Bible---German---Joseph-Franz-Allioli	31071	31071	31434
+Holy-Bible---German---Joseph-Franz-Allioli	31073	31073	31434
 Holy-Bible---German---Open-Bible	7919	7919	8301
 Holy-Bible---German---Zurich-Bible	31102	31102	31113
 Holy-Bible---Ghanongga---Kubokota-Adapt-Bible	7946	7946	7948
@@ -407,7 +407,7 @@ Holy-Bible---Pogolo---Pogoro-Bible	7957	7957	7959
 Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-New-Alphabet	10415	10415	10416
 Holy-Bible---Pohnpeian---Pohnpeian-NT-Psalms-Old-Alphabet	10415	10415	10416
 Holy-Bible---Polci---Polci-Bible	6193	6193	6194
-Holy-Bible---Polish---Jakub-Wujek-Bible	31052	31052	31414
+Holy-Bible---Polish---Jakub-Wujek-Bible	31055	31055	31414
 Holy-Bible---Polish---Open-Access-Word-of-Life	7917	7917	7918
 Holy-Bible---Polish---Polish-Gdansk	31101	31101	31170
 Holy-Bible---Polish---Polish-Updated-Gdansk	31102	31102	31102
@@ -499,7 +499,7 @@ Holy-Bible---Spanish---Reina-Valera-NT-1858	7957	7957	7958
 Holy-Bible---Spanish---Sagradas-Escrituras-1569	31102	31102	31102
 Holy-Bible---Spanish---Sencillo-Bible	31101	31101	31102
 Holy-Bible---Spanish---Spanish-New-Open-Bible	29101	29101	29102
-Holy-Bible---Spanish---Torres-Amat-Bible	31073	31073	31436
+Holy-Bible---Spanish---Torres-Amat-Bible	31076	31076	31436
 Holy-Bible---Swahili---Contemporary	31102	31102	31103
 Holy-Bible---Swahili---New-Swahili-Bible	31101	31101	31103
 Holy-Bible---Swahili---Swahili-Bible	7853	7853	7853
