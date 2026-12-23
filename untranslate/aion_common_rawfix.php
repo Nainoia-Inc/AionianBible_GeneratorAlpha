@@ -3635,6 +3635,7 @@ goto RAWHIDE;
 
 // RAWFIX BIBLE ********************
 case "Holy-Bible---English---Brenton-English-Septuagint" :
+if (!($bfile = preg_replace("/\x{fb01}/us","fi",$bfile,-1,$rnum)) || $rnum!=3) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
 if (!($bfile = preg_replace("/\nESG /us","\nEST ",$bfile,-1,$rnum)) || $rnum!=164) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
 if (!($bfile = preg_replace("/\nDNG /ius","\nDAN ",$bfile,-1,$rnum)) || $rnum!=357) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
 $bfile_saved = $bfile;
@@ -3670,6 +3671,7 @@ goto RAWHIDE;
 // RAWFIX BIBLE ********************
 case "Holy-Bible---English---British-English-Septuagint-2012" :
 case "Holy-Bible---English---LXX2012-U-S-English" :
+if (!($bfile = preg_replace("/\x{fb01}/us","fi",$bfile,-1,$rnum)) || $rnum!=3) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); }
 if (!($bfile = preg_replace("/[°]+/us","",$bfile,-1,$rnum)) || $rnum!=2682) { AION_ECHO("ERROR! Rawfix preg_replace(line=".__LINE__."): $rnum $file"); } // https://unicodelookup.com/#%C2%B0/1
 $bfile_saved = $bfile;
 $textfix = <<<EOF

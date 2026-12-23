@@ -270,6 +270,7 @@ EOF;
 			$book_index		= array_search($book, $args['database']['T_BOOKS']['CODE']);
 			$book_english	= $args['database']['T_BOOKS']['ENGLISH'][$book_index];
 			$book_foreign	= $args['database']['T_BOOKS'][$bible][$book_index];
+			$book_form		= ($book_english == $book_foreign ? $book_english : "<span $cssbok>$book_foreign</span>");
 			if(strpos($book_english,'"')!==FALSE || strpos($book_foreign,'"')!==FALSE) { AION_ECHO("ERROR! $error book name quote problem! $book_english $book_foreign"); }
 			// warning if beginning chapters missed
 			for($x = 1; $x < (int)$chap; $x++) {
@@ -292,7 +293,7 @@ EOF;
 				$pageindex++;
 			}
 			// Add Book name to TOC
-			$G_PWA->bible_menu .= "<a title='View Book' href='?{$book_index}' onclick=\"ABDO('{$book_index}');return false;\">$book_foreign</a>, ";
+			$G_PWA->bible_menu .= "<a title='View Book' href='?{$book_index}' onclick=\"ABDO('{$book_index}');return false;\">$book_form</a>, ";
 			$links[$book] = array($chaN => $pageindex);
 			$G_PWA->bible_map .= "'{$book_index}':{$pageindex},"; // map
 			$G_PWA->bible_map .= "'{$book_index}-{$chaN}':{$pageindex},"; // map
@@ -395,7 +396,7 @@ EOF;
 			$book_foreign	= $args['database']['T_BOOKS'][$bible][$book_index];
 			if(strpos($book_english,'"')!==FALSE || strpos($book_foreign,'"')!==FALSE) { AION_ECHO("ERROR! $error book name quote problem! $book_english $book_foreign"); }
 			$book_form		= ($book_english == $book_foreign ? $book_english : "$book_english / <span $cssbok>$book_foreign</span>");
-			$chap_number	= $args['database']['T_NUMBERS'][$bible][$last_chaN];
+			$chap_number	= ($args['database']['T_NUMBERS'][$bible][1]==='1' ? $last_chaN : "<span $cssbok>{$args['database']['T_NUMBERS'][$bible][$last_chaN]}</span>");
 			$book_format	= NULL;
 			if ($last_chaN==1 && count($links[$last_book])>1) {
 				$book_format .= "<div class='chapnav'>Chapter";
@@ -450,7 +451,7 @@ EOF;
 	$book_foreign	= $args['database']['T_BOOKS'][$bible][$book_index];
 	if(strpos($book_english,'"')!==FALSE || strpos($book_foreign,'"')!==FALSE) { AION_ECHO("ERROR! $error book name quote problem! $book_english $book_foreign"); }
 	$book_form = ($book_english == $book_foreign ? $book_english : "$book_english / <span $cssbok>$book_foreign</span>");
-	$chap_number	= $args['database']['T_NUMBERS'][$bible][$last_chaN];
+	$chap_number	= ($args['database']['T_NUMBERS'][$bible][1]==='1' ? $last_chaN : "<span $cssbok>{$args['database']['T_NUMBERS'][$bible][$last_chaN]}</span>");
 	$book_format	= NULL;
 	if ($last_chaN==1 && count($links[$last_book])>1) {
 		$book_format .= "<div class='chapnav'>Chapter";
@@ -982,7 +983,7 @@ div.rtl .num { margin-left: 12px; }
 The world's first Holy Bible <u>untranslation</u><br>
 Two hundred ninety-one languages<br>
 Five hundred fifty-eight versions<br>
-9,964,731 Scripture verses<br>
+9,967,764 Scripture verses<br>
 100% free to copy &amp; print<br>
 Anonymous on TOR<br>
 Updated {$G_PWA->modified}<br>
@@ -1207,7 +1208,7 @@ The <span class='notranslate'>Aionian</span>  Bible republishes public domain an
 All versions are available online at <a href='https://www.AionianBible.org/Read' target='_blank' title='The worlds first Holy Bible untranslation'>AionianBible.org</a> in web page, ePub, text, and PDF format.  Also read online with the  <a href='https://www.AionianBible.org/Google-Play' target='_blank' title='Aionian Bible free online at Google Play'><span class='notranslate'>Android</span></a>  and  <a href='https://www.AionianBible.org/Apple-iOS-App' target='_blank' title='Apple iOS App'><span class='notranslate'>Apple iOS App</span></a>.  Buy print Bibles at <a href='https://www.AionianBible.org/Buy' target='_blank' title='Holy Bible Aionian Edition at Amazon.com and Lulu.com'><span class='notranslate'>Amazon.com and Lulu.com</span></a>.<br>
 <br>
 </p><p>
-<b>2026-12-20</b>&nbsp;&nbsp;558 translations in 291 languages with 9,964,731 verses.<br>
+<b>2026-12-20</b>&nbsp;&nbsp;558 translations in 291 languages with 9,967,764 verses.<br>
 </p><p>
 <b>2026-11-01</b>&nbsp;&nbsp;544 translations now available in 291 languages.<br>
 </p><p>

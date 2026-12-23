@@ -1,6 +1,6 @@
 # File Name: SKIPPED.txt
-# File Size: 2089157     
-# File Date: 12/22/2026 02:15:19
+# File Size: 2089364     
+# File Date: 12/22/2026 21:58:21
 # File Purpose: Supporting resource for the Aionian Bible project
 # File Location: https://resources.AionianBible.org
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
@@ -318,7 +318,7 @@ Holy-Bible---Chin-Matu---Matupi-Chin-Bible	064	3JO	001	014	Tedae nangmih te tlek
 Holy-Bible---Chin-Matu---Matupi-Chin-Bible	066	REV	012	018	Tedae tuitunli kah laivin dongah sut pai.
 Holy-Bible---Chin-Siyin---Siyin-Chin-Bible	064	3JO	001	014	Ahihang hai ngawl in hong mu tu in ki um khi hi, maitang kisi in i ki paupui tu hi.
 Holy-Bible---Chin-Siyin---Siyin-Chin-Bible	066	REV	012	018	Taciang Pathian thupiak te a zui le Jesus Christ i tettipanna a nei, nupi nu i suan a tanglai te do tu in kuankhia hi.
-Holy-Bible---Chin-Thado---Chongthu-Bible	022	SOL	006	013	Zailom: Hung kile in, hung kile kit tan, O Shulam nungahnu. Hung kinung heijin, hung kit in, i-kimuto kit theina diuvin.
+Holy-Bible---Chin-Thado---Chongthu-Bible	022	SOL	006	013	Hung kile in, hung kile kit tan, O Shulam nungahnu. Hung kinung heijin, hung kit in, ikimuto kit theina diuvin.
 Holy-Bible---Chin-Thado---Chongthu-Bible	064	3JO	001	014	Ajeh chu nangma toh kimaitoa kimuto vah ding kakinemin ahi. Chuphat leh kimaitoa ikihoulim ding ahi.
 Holy-Bible---Chin-Thado---Chongthu-Bible	066	REV	012	018	Chujouvin dragon chu twikhanglen pam'a chun adingin ahi.
 Holy-Bible---Chin-Thaiphum---Thai-Phum-Bible	064	3JO	001	014	Palang kâhmo roi pawiteh buet touh hoi buet touh lawk kâpan han telah ngaihawi hoi ka o.
@@ -14946,6 +14946,10 @@ Holy-Bible---Tharu-Rana---Rana-Tharu-Bible	064	3JO	001	014	मोकै आस�
 Holy-Bible---Tharu-Rana---Rana-Tharu-Bible	066	REV	012	018	और बौ अजगर समुंदर के किनारे ठाड़गौ।
 Holy-Bible---Tsakhur---Tsakhur-Bible	009	1SA	020	042	Yonatanee Davuduk'le eyhen: – Vas yugna yəq vuxhena. Zınay ğu Rəbbine doyule sana-sang'us k'ın g'assır, uvhuynniy: Rəbb yizdeyiy yiğne, yişde uşaxaaşine yı'q'neenar gırgıne gahbışisda Şahad vorna.
 Holy-Bible---Tsakhur---Tsakhur-Bible	020	PRO	031	025	
+Holy-Bible---Tswana---Setswana-Bible	042	LUK	017	036	
+Holy-Bible---Tswana---Setswana-Bible	044	ACT	008	037	
+Holy-Bible---Tswana---Setswana-Bible	044	ACT	015	034	
+Holy-Bible---Tswana---Setswana-Bible	044	ACT	024	007	
 Holy-Bible---Tswana---Setswana-Freedom-Bible	042	LUK	017	036	
 Holy-Bible---Turkish---Open-Basic-Turkish	064	3JO	001	014	Yakında seni görmeyi umut ediyorum. O zaman yüz yüze konuşacağız.
 Holy-Bible---Turkish---Open-Basic-Turkish	066	REV	012	018	Ejderha gidip deniz kenarında dikilip durdu.

@@ -2,12 +2,12 @@
 BIBLE	INDEX	BOOK	CHAPTER	VERSE	MAP	FLAG
 # File Accuracy: Contact publisher with corrections to file format or content
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
-# File Date: 12/22/2026 04:28:58
+# File Date: 12/23/2026 03:25:20
 # File Generator: ABCMS (alpha)
 # File Location: https://resources.AionianBible.org
 # File Name: BOOKSCHAPTERS.txt
 # File Purpose: Supporting resource for the Aionian Bible project
-# File Size: 4169175     
+# File Size: 4169430     
 Holy-Bible---Abureni---Abureni-Bible	041	MAR	009	044	MISSING	MID
 Holy-Bible---Abureni---Abureni-Bible	041	MAR	009	046	MISSING	MID
 Holy-Bible---Ahirani---Ahirani-Bible	047	2CO	001	014	MISSING	MID
@@ -45498,7 +45498,7 @@ Holy-Bible---Polish---Jakub-Wujek-Bible	007	JDG	012	015	MISSING	END*
 Holy-Bible---Polish---Jakub-Wujek-Bible	007	JDG	021	025	MISSING	END*
 Holy-Bible---Polish---Jakub-Wujek-Bible	010	2SA	008	018	MISSING	END*
 Holy-Bible---Polish---Jakub-Wujek-Bible	010	2SA	013	039	MISSING	END*
-Holy-Bible---Polish---Jakub-Wujek-Bible	012	2KI	021	026	MISSING	END*
+Holy-Bible---Polish---Jakub-Wujek-Bible	012	2KI	021	023	MISSING	MID
 Holy-Bible---Polish---Jakub-Wujek-Bible	013	1CH	011	047	MISSING	END*
 Holy-Bible---Polish---Jakub-Wujek-Bible	013	1CH	020	008	MISSING	END*
 Holy-Bible---Polish---Jakub-Wujek-Bible	014	2CH	025	028	MISSING	END*
@@ -45527,8 +45527,8 @@ Holy-Bible---Polish---Jakub-Wujek-Bible	046	1CO	010	033	MISSING	END*
 Holy-Bible---Polish---Jakub-Wujek-Bible	047	2CO	009	015	MISSING	END*
 Holy-Bible---Polish---Jakub-Wujek-Bible	051	COL	001	029	MISSING	END*
 Holy-Bible---Polish---Jakub-Wujek-Bible	054	1TI	005	025	MISSING	END*
-Holy-Bible---Polish---Jakub-Wujek-Bible	058	HEB	003	018	MISSING	MID
-Holy-Bible---Polish---Jakub-Wujek-Bible	058	HEB	003	019	MISSING	END-SEQ*
+Holy-Bible---Polish---Jakub-Wujek-Bible	058	HEB	003	013	MISSING	MID
+Holy-Bible---Polish---Jakub-Wujek-Bible	058	HEB	003	019	MISSING	END*
 Holy-Bible---Polish---Open-Access-Word-of-Life	040	MAT	023	014	MISSING	MID
 Holy-Bible---Polish---Open-Access-Word-of-Life	041	MAR	006	036	MISSING	MID
 Holy-Bible---Polish---Open-Access-Word-of-Life	041	MAR	006	049	MISSING	MID
@@ -58291,6 +58291,10 @@ Holy-Bible---Tsikimba---Tsikimba-Bible	003	LEV	024	011	MISSING	MID
 Holy-Bible---Tsikimba---Tsikimba-Bible	008	RUT	001	002	MISSING	MID
 Holy-Bible---Tsikimba---Tsikimba-Bible	033	MIC	003	003	MISSING	MID
 Holy-Bible---Tsishingini---Tsishingini-Bible	009	1SA	025	003	MISSING	MID
+Holy-Bible---Tswana---Setswana-Bible	042	LUK	017	036	MISSING	MID
+Holy-Bible---Tswana---Setswana-Bible	044	ACT	008	037	MISSING	MID
+Holy-Bible---Tswana---Setswana-Bible	044	ACT	015	034	MISSING	MID
+Holy-Bible---Tswana---Setswana-Bible	044	ACT	024	007	MISSING	MID
 Holy-Bible---Tswana---Setswana-Freedom-Bible	042	LUK	017	036	MISSING	MID
 Holy-Bible---Turkish---Open-Basic-Turkish	040	MAT	017	021	MISSING	MID
 Holy-Bible---Turkish---Open-Basic-Turkish	040	MAT	018	011	MISSING	MID

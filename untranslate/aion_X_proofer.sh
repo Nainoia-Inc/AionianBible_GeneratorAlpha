@@ -8,6 +8,20 @@ system("cat Holy-Bible*.messages > BIBLE-PROOF.messages");
 
 $NEWBIBLES = array(
 "Holy-Bible---Chinese---BOGUS",
+"Holy-Bible---Dutch---Contemporary-Statenvertaling",
+"Holy-Bible---Dutch---Simple-Statenvertaling",
+"Holy-Bible---Gaanda---Gaanda-Bible",
+"Holy-Bible---German---Joseph-Franz-Allioli",
+"Holy-Bible---Icelandic---Icelandic-316",
+"Holy-Bible---Italian---Freedom-Bible",
+"Holy-Bible---Nahali---Nahali-Bible",
+"Holy-Bible---Polish---Jakub-Wujek-Bible",
+"Holy-Bible---Russian---Freedom-Bible",
+"Holy-Bible---Spanish---Torres-Amat-Bible",
+"Holy-Bible---Tai---Tay-Bible",
+"Holy-Bible---Tswana---Setswana-Bible",
+"Holy-Bible---Tswana---Setswana-Freedom-Bible",
+"Holy-Bible---Yale---Yale-Bible",
 );
 
 // BUILD PROOFER

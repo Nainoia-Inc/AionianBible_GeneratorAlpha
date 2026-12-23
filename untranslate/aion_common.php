@@ -262,7 +262,8 @@ function AION_FILE_DATABASE_PUT( $database, $source, $destiny, $allbibles ) {
 		}
 		// construct the online Bible file
 		$langeng = "<span lang='en' class='eng'>";
-		$langfor = "<span lang='".$database[$version[C_BIBLE]][T_VERSIONS]['LANGUAGECODEISO']."' class='".$database[$version[C_BIBLE]][T_VERSIONS]['LANGUAGECSS']."'>";
+		$langrtl = ($database[$version[C_BIBLE]][T_VERSIONS]['RTL'] ? " dir='rtl'" : "");
+		$langfor = "<span lang='".$database[$version[C_BIBLE]][T_VERSIONS]['LANGUAGECODEISO']."' class='".$database[$version[C_BIBLE]][T_VERSIONS]['LANGUAGECSS']."'{$langrtl}>";
 		
 		// Amazon and Lulu links
 		$L_AMAZON		= (empty($version[C_AMAZON])	|| $version[C_AMAZON]=='NULL'		? "" : "https://www.amazon.com/dp/".$version[C_AMAZON]);
@@ -3612,17 +3613,17 @@ function AION_LOOP_HTMS($source, $destiny, $destiny2) {
 	$grandmarker['BIBLE_COUNT']	= $grandtotal['BIBLE_COUNT']-558;
 	$grandmarker['LANG_COUNT']	= $grandtotal['LANG_COUNT']-333;
 	$grandmarker['BOOK_OT']		= $grandtotal['BOOK_OT']-10343;
-	$grandmarker['BOOK_NT']		= $grandtotal['BOOK_NT']-12778;
-	$grandmarker['CHAP_TOTAL']	= $grandtotal['CHAP_TOTAL']-371632;
-	$grandmarker['VERS_TOTAL']	= $grandtotal['VERS_TOTAL']-9964731;
-	$grandmarker['VERS_AION']	= $grandtotal['VERS_AION']-112152;
+	$grandmarker['BOOK_NT']		= $grandtotal['BOOK_NT']-12781;
+	$grandmarker['CHAP_TOTAL']	= $grandtotal['CHAP_TOTAL']-371705;
+	$grandmarker['VERS_TOTAL']	= $grandtotal['VERS_TOTAL']-9967764;
+	$grandmarker['VERS_AION']	= $grandtotal['VERS_AION']-112199;
 	$grandmarker['VERS_QUES']	= $grandtotal['VERS_QUES']-511;
 	$grandmarker['LONG']		= $grandtotal['LONG']-2600;
 	$grandmarker['CHAP_NO']		= $grandtotal['CHAP_NO']-192;
-	$grandmarker['VERS_NO']		= $grandtotal['VERS_NO']-7617;
+	$grandmarker['VERS_NO']		= $grandtotal['VERS_NO']-7615;
 	$grandmarker['VERS_EX']		= $grandtotal['VERS_EX']-1099;
 	$grandmarker['FIXED']		= $grandtotal['FIXED']-15502;
-	$grandmarker['NOTFIXED']	= $grandtotal['NOTFIXED']-60637;
+	$grandmarker['NOTFIXED']	= $grandtotal['NOTFIXED']-60641;
 	$grandmarker['CHAP_RE']		= $grandtotal['CHAP_RE']-12497;
 	$grandmarker['REVE_NO']		= $grandtotal['REVE_NO']-809;
 	$grandmarker['REVE_EX']		= $grandtotal['REVE_EX']-718;

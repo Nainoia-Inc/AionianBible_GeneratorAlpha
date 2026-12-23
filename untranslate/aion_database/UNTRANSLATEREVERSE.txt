@@ -1,6 +1,6 @@
 # File Name: UNTRANSLATEREVERSE.txt
-# File Size: 12815181    
-# File Date: 12/22/2026 02:15:19
+# File Size: 12816073    
+# File Date: 12/22/2026 21:58:21
 # File Purpose: Supporting resource for the Aionian Bible project
 # File Location: https://resources.AionianBible.org
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
@@ -131030,6 +131030,9 @@ Holy-Bible---Polish---Jakub-Wujek-Bible	011	1KI	022	050	011	1KI	022	051
 Holy-Bible---Polish---Jakub-Wujek-Bible	011	1KI	022	051	011	1KI	022	052
 Holy-Bible---Polish---Jakub-Wujek-Bible	011	1KI	022	052	011	1KI	022	053
 Holy-Bible---Polish---Jakub-Wujek-Bible	011	1KI	022	053	011	1KI	022	054
+Holy-Bible---Polish---Jakub-Wujek-Bible	012	2KI	021	024	012	2KI	021	023
+Holy-Bible---Polish---Jakub-Wujek-Bible	012	2KI	021	025	012	2KI	021	024
+Holy-Bible---Polish---Jakub-Wujek-Bible	012	2KI	021	026	012	2KI	021	025
 Holy-Bible---Polish---Jakub-Wujek-Bible	016	NEH	012	035	016	NEH	012	034
 Holy-Bible---Polish---Jakub-Wujek-Bible	016	NEH	012	036	016	NEH	012	035
 Holy-Bible---Polish---Jakub-Wujek-Bible	016	NEH	012	037	016	NEH	012	036
@@ -134166,6 +134169,11 @@ Holy-Bible---Polish---Jakub-Wujek-Bible	044	ACT	014	028	044	ACT	014	027
 Holy-Bible---Polish---Jakub-Wujek-Bible	046	1CO	003	021	046	1CO	003	020
 Holy-Bible---Polish---Jakub-Wujek-Bible	046	1CO	003	022	046	1CO	003	021
 Holy-Bible---Polish---Jakub-Wujek-Bible	046	1CO	003	023	046	1CO	003	022
+Holy-Bible---Polish---Jakub-Wujek-Bible	058	HEB	003	014	058	HEB	003	013
+Holy-Bible---Polish---Jakub-Wujek-Bible	058	HEB	003	015	058	HEB	003	014
+Holy-Bible---Polish---Jakub-Wujek-Bible	058	HEB	003	016	058	HEB	003	015
+Holy-Bible---Polish---Jakub-Wujek-Bible	058	HEB	003	017	058	HEB	003	016
+Holy-Bible---Polish---Jakub-Wujek-Bible	058	HEB	003	018	058	HEB	003	017
 Holy-Bible---Polish---Jakub-Wujek-Bible	066	REV	012	018-SKIP	066	REV	012	018-SKIP
 Holy-Bible---Polish---Open-Access-Word-of-Life	064	3JO	001	014-SKIP	064	3JO	001	014-SKIP
 Holy-Bible---Polish---Open-Access-Word-of-Life	064	3JO	001	014	064	3JO	001	015
@@ -155872,6 +155880,10 @@ Holy-Bible---Tsakhur---Tsakhur-Bible	032	JON	002	007	032	JON	002	008
 Holy-Bible---Tsakhur---Tsakhur-Bible	032	JON	002	008	032	JON	002	009
 Holy-Bible---Tsakhur---Tsakhur-Bible	032	JON	002	009	032	JON	002	010
 Holy-Bible---Tsakhur---Tsakhur-Bible	032	JON	002	010	032	JON	002	011
+Holy-Bible---Tswana---Setswana-Bible	042	LUK	017	036-SKIP	042	LUK	017	036-SKIP
+Holy-Bible---Tswana---Setswana-Bible	044	ACT	008	037-SKIP	044	ACT	008	037-SKIP
+Holy-Bible---Tswana---Setswana-Bible	044	ACT	015	034-SKIP	044	ACT	015	034-SKIP
+Holy-Bible---Tswana---Setswana-Bible	044	ACT	024	007-SKIP	044	ACT	024	007-SKIP
 Holy-Bible---Tswana---Setswana-Freedom-Bible	042	LUK	017	036-SKIP	042	LUK	017	036-SKIP
 Holy-Bible---Turkish---Open-Basic-Turkish	064	3JO	001	014-SKIP	064	3JO	001	014-SKIP
 Holy-Bible---Turkish---Open-Basic-Turkish	064	3JO	001	014	064	3JO	001	015

@@ -205,11 +205,11 @@ function AION_LOOP_PDF_POD($source, $destiny) {
 		'q_pdfoo'	=> FALSE,	// TRUE = do One Online PDFs
 		'q_pdfjo'	=> FALSE,	// TRUE = do John PDFs
 		'q_epubc'	=> TRUE,	// TRUE = do ePub and covers
-		//'include'	=> "/Holy-Bible---.*(Sanskrit---Tamil-Script).*---Aionian-Edition\.noia$/",
+		'include'	=> "/Holy-Bible---.*(Tswana---Setswana-Bible).*---Aionian-Edition\.noia$/",
 		//'include'	=> "/Holy-Bible---.*(Contemporary-Staten|Torres-Amat).*---Aionian-Edition\.noia$/",
 		//'include'	=> "/Holy-Bible---.*(Aruamu-Bible|Aionian-Bible|New-Arabic-Bible|Spanish---Free-for-the-World).*---Aionian-Edition\.noia$/",
 		//'include'	=> "/Holy-Bible---Spanish---Free-for-the-World---Aionian-Edition\.noia$/",
-		'include'	=> "/---Aionian-Edition\.noia$/",
+		//'include'	=> "/---Aionian-Edition\.noia$/",
 		'database'	=> $database,
 		'destiny'	=> $destiny,
 		'verses66'	=> $verses66,

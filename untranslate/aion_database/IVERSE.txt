@@ -1,6 +1,6 @@
 # File Name: IVERSE.txt
-# File Size: 1276205     
-# File Date: 12/22/2026 04:40:23
+# File Size: 1276529     
+# File Date: 12/23/2026 03:40:01
 # File Purpose: Supporting resource for the Aionian Bible project
 # File Location: https://resources.AionianBible.org
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
@@ -4658,9 +4658,9 @@ Holy-Bible---Tsishingini---Tsishingini-Bible	EXO-013-017
 Holy-Bible---Tsishingini---Tsishingini-Bible	MAR-010-045		
 Holy-Bible---Tsishingini---Tsishingini-Bible	ROM-001-001		
 Holy-Bible---Tsishingini---Tsishingini-Bible	MAT-028-019		
-Holy-Bible---Tswana---Setswana-Bible	JOH-003-016		
+Holy-Bible---Tswana---Setswana-Bible	JOH-003-016	Johane 3:16	Gonne Modimo o ratile lefatshe mo a bileng a ntsha Morwawe yo o tsetsweng a le esi gore mongwe le mongwe yo o dumelang mo go ena a se ka a nyelela, mme a nne le botshelo jwa bosakhutleng.
 Holy-Bible---Tswana---Setswana-Bible	GEN-003-024		
-Holy-Bible---Tswana---Setswana-Bible	LUK-023-034		
+Holy-Bible---Tswana---Setswana-Bible	LUK-023-034	Luka 23:34	Jesu a re, “Rre, ba itshwarele, gonne ga ba itse se ba se dirang.” Ba tshela bola go kgaogana diaparo tsa gagwe.
 Holy-Bible---Tswana---Setswana-Bible	REV-021-002		 
 Holy-Bible---Tswana---Setswana-Bible	HEB-011-008		
 Holy-Bible---Tswana---Setswana-Bible	EXO-013-017		

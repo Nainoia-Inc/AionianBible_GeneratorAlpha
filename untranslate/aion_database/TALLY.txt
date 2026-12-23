@@ -1,6 +1,6 @@
 # File Name: TALLY.txt
 # File Size: 32349       
-# File Date: 12/22/2026 02:15:19
+# File Date: 12/22/2026 21:58:21
 # File Purpose: Supporting resource for the Aionian Bible project
 # File Location: https://resources.AionianBible.org
 # File Copyright: Creative Commons Attribution 4.0 International, 2018-2026
@@ -529,7 +529,7 @@ Holy-Bible---Tongan---Revised-West-Version	31102	31102	31102
 Holy-Bible---Tsakhur---Tsakhur-Bible	7002	7002	7004
 Holy-Bible---Tsikimba---Tsikimba-Bible	1149	1149	1149
 Holy-Bible---Tsishingini---Tsishingini-Bible	1929	1929	1929
-Holy-Bible---Tswana---Setswana-Bible	1749	1749	1749
+Holy-Bible---Tswana---Setswana-Bible	4782	4782	4786
 Holy-Bible---Tswana---Setswana-Freedom-Bible	3778	3778	3779
 Holy-Bible---Turkish---Open-Basic-Turkish	7899	7899	7901
 Holy-Bible---Turkish---Turkish-Bible	30238	30238	30239
